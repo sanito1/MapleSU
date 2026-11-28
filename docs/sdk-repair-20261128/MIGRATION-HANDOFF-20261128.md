@@ -4,13 +4,15 @@
 
 直接交下一位 Agent：中文全文 `CONTINUATION-PROMPT-zh-CN-20261128.md`；同编号英文全文 `CONTINUATION-PROMPT-en-20261128.md`。用户全部硬约束按 R01–R38 对应。原 465 个 ID 逐条索引在 `execution-20261128/requirements/ORIGINAL-ID-INDEX-20261128.md`，完整原账和验收正文继续保留。
 
+最新只读更正与补包规则：`docs/sdk-repair-20261128/MIGRATION-READONLY-UPDATE-20261128.md`。新 main 文档优先；冻结 09ad 基包保原字节，本轮六文档和 r5 原件由增量补包承载。
+
 ## 当前四个并列事实
 
 | 链段 | 本次真实证据 | 限定与下一步 |
 |---|---|---|
 | SDK 生产 Root 回传 | `CURRENT-ROOT-TASK`：一次原生产通道运行 `id -u` 为 0，完整 id 为 uid=0，128.361ms | 证明该次生产 Root 通道与回传；不替代目标应用授权后标准 SU |
 | 当前 UID 表 | `UID-CMD23`：28.406ms、scopeCurrent=true；Root0/read-19999 errno11/close0；command23 completed/status-11 EAGAIN，outer/readback phase5 | 首个有完整回执的业务错误是 UID Exchange。没有成功的 revision/schema/count；不要解释为空表、未授权或未安装 |
-| 当前 factory | `CURRENT-FACTORY`：command30 有效104B，status-116 ESTALE，flags3=initialized+bound；未 started/published/closed，installationFlags/fence=0，两个generation全0；13hooks/targetQualified1，start/target/cleanupError均0 | 当前 matching host 无有效 active installation 登记。原因仍需原 INSTALLATION_READ、protected xattrs、helper marker 与 BEGIN 配对。SDK -19997/ERR_MODULE_ROOT_KEY 是 ESTALE 映射，不是缺手动Key证据 |
+| 当前 factory | `CURRENT-FACTORY`：command30 有效104B，status-116 ESTALE，flags3=initialized+registry gateway bound；未 started/published/closed，installationFlags/fence=0，两个generation全0；13hooks/targetQualified1，start/target/cleanupError均0 | 104B 不含 installation.host/active/revision/dev-inode；有效 active 登记不足是结合当前源码的待证推导，bound 不证 installation 绑定。先用普通 authenticated Owner command28/action1/232B 补字段；SDK -19997/ERR_MODULE_ROOT_KEY 是 ESTALE 映射，不是缺手动Key证据 |
 | 普通未授权应用标准 SU 入口 | `STANDARD-SU-FINAL`：独立 testUID10499 前台一次真实 exec `/system/bin/su`，命令 `/system/bin/id -u`；exec errno2 ENOENT、未启动su、未超时，outer200.902ms/inner0.761ms | 本次确实到exec；该UID未grant，因此这是普通未授权入口基线，不授授权后SU失败资格。r3 `R3-BIND-REJECTED` 在bind前停下，独立保留 |
 
 四者合并说明用户授权主故障尚未闭合，不能概括为 Root 全坏或全部已修。原 durable decision、pending、UID mirror、当前 factory 与目标应用实际 Root 效果仍逐段验。
@@ -31,7 +33,7 @@
 
 当前短链为：`get_su_uid_profiles → m061 Root/read/close → m053 owner_runtime_profiles → m023 uid_readback_current(handle0,current_host) → command23 → factory view_begin → EAGAIN`。command22同样消费已启动factory，不启动它。真正启动producer为 `helper_boot::boot_child → initialize_core → VendorAttempt::begin → MAPLESU_VENDOR_BEGIN → msu_installation_vendor → msu_su_runtime_post_fs_data`；`msu_su_runtime_post_fs_data_event`没有实际caller，不当真实producer。
 
-command30把当前分歧收窄到active installation登记。当前namespace的null-path helper读取已通过：1,784,952B，SHA256 `070f5a4813c623237aa28392cf2d8768347e4d494761a91d492910122f987b29`，50.488ms。helper存在不证明active登记或BEGIN。下一步用现有受保护来源/生产只读合同，配对 `INSTALLATION_READ`、`trusted.maplesu.install.v1`、`trusted.maplesu.install.host.v1` 和 helper safe/work/duplicate/completed/capability/fail/log；先解释当前登记为什么为空，再改真实producer/consumer。不要自动重放helper、HotLoad或未知submitted事务。
+command30 将范围限定在当前 installation 状态与 runtime 启动配对，尚未直接读出 active/host。`liveKernelSourceBound=false` 保留；startError0 不证明从未 BEGIN。当前 null-path helper 读取为 1,784,952B、SHA256 `070f5a4813c623237aa28392cf2d8768347e4d494761a91d492910122f987b29`、50.488ms；r4 staged helper 为 1,789,992B、SHA256 `f751bd3fc5bcf87c3def4c4ad572ad18cfe2779fda59063bdba9c65420b23d7d`。只证不同代。下一步使用普通 authenticated Owner 的 command28/action1/232B 纯读，再同轮配对两个 protected xattr 与 helper 原标记；helper/vendor 同名 READ 可 enroll、写 host guard、stale/revoke，排除出观察入口。r4 缺该 Java/JNI getter，最小同 bridge target 的 test-only overlay 仍 NOT_IMPLEMENTED_NOT_BUILT_NOT_RUN，需新同代 app/test。不得启动 helper、清 guard、reconcile 或重放未知事务；精确合同见最新只读更正。
 
 `CURRENT-ROOT-TASK` 已用一次生产Root读取原routing任务：signed record真实为targetMode=LITE、partition=init_boot、state=REBOOT_REQUESTED，boot属于历史而非当前；它不是当前auto SDK提交回执。legacy位置read status1不证明文件缺失。当前boot auto guard解释idle三guard OR，但仍为UNKNOWN_SUBMISSION；不清guard，不reconcile、不安装、不刷写、不授权重放。
 
@@ -47,7 +49,7 @@ command30把当前分歧收窄到active installation登记。当前namespace的n
 | SDK legacy/keyless gate | 原真实exit7/29和raw177/83保留；独立R5同归档PASS；contract TOCTOU修前2红→14绿，整库/双ABI35旧符号probe及标准135依赖通过 | 主机gate不等于新cleanSDK；需后继完整双clean及正式同代来源 |
 | 独立Owner Refresh | `REFRESH-HOST`：旧22/3→22/0 ASan/UBSan；完整lifecycle双AndroidABI语法通过，各54原警告；仅legacy保pre-commit cmd22 | 此分支只对显式Refresh，不是当前HotLoad首因；未链接、未入r4SDK/包、无设备Refresh资格 |
 | 普通模式状态读取 | 原Root观察路径修复已落，旧真实8/7；green依赖准备错保留，后继green准备但执行0 | `ROOT-OBSERVATION`，SERVICE/持久Rootservice及原错误保留未整体结案 |
-| UI r6 | 正方形大卡恢复1:1，按钮移卡外；两主题WarningCard移到状态后，保原回调/小卡/三卡。4源已落，20输入drift0，静态/patch/diffcheck通过 | 编译、测试、r4入包、修后截图/点击全false。需下一同代包实际验两主题三布局/触区/滚动/底栏/缩放/窄屏；Settings原错完整，详情过长和底栏遮挡仍待验 |
+| UI r6 | 正方形大卡恢复1:1最小高度、大字体可增长，按钮移卡外；两主题WarningCard移到状态后，保原回调/小卡/三卡。4源已落，20输入drift0；原4/7文字下限仍兼容，静态不授设备通过 | 编译、测试、r4入包、修后截图/点击全false。补独立图卡/footer几何、Ultra组件失败顺序及Settings点击；fixture底栏0dp不覆盖真实底栏。两主题三布局/滚动/缩放/窄屏和详情完整仍待实际产品页验证 |
 | 真正boot | sourceSupport导出及support限定主机结果保留；存储原件核出BSS/真实对象，未把零区当空闲 | protected producer、RO/NX、早期hold/release、carrier/resident、metadata业务consumer和support连续放置均未闭合；metadata候选未应用/NOT_RUN |
 
 219项统一回归仍NOT_RUN；当前live与旧候选因command30后继不同，要新建当前代输入后执行，不覆写旧绿。465完整原验收全部NOT_RUN；两份原主文档、80/20、119/90/142/50KPN/64均保原ID。
@@ -72,7 +74,7 @@ command30把当前分歧收窄到active installation登记。当前namespace的n
 
 本次main为source-only修复检查点，存在尚未编译/入当前包/实机验收的后继源码；不是正式Release。历史无关未提交回退、删除和其他工作状态由private ZIP保全，不混入本轮提交，也不覆盖他人修改。
 
-Git main推送、ZIP文件名/总SHA、manifest缺口/完整性与远端绑定以主线最终交付回执为准。本文写入时不代替这些外部动作，也不假称迁移包已完整。
+基包 `MapleSU_Transfer_20261128.zip` 已冻结为提交 `09ad9c68eef396a30df65fd8cef925cc440dec97`，1,891,937,326B，SHA256 `f5598eb3e30d419a63f168f0cbdb581f579f11fea74f56abc4c3b32b3340ed35`。它的 source/checksums/bundle 保留 09ad 绑定。补包 `MapleSU_Transfer_20261128_Update.zip` 解压顶层 `MapleSU-Transfer-20261128-Update/` 记为 `UPDATE_ROOT`，以 `UPDATE-MANIFEST.json`、`repository/MapleSU-main-update.bundle` 和最终主线回执绑定新 main。新文档优先，基包旧文档及旧 HANDOFF SHA 仅属历史检查点；校验/显式恢复命令见最新只读更正，离线 Git 按补包 README。新提交/push/补包总 SHA 不预填。
 
 ## 新设备精确开始步骤
 
@@ -104,7 +106,7 @@ rg -n 'captureOwnerScope|readCurrentSuRuntime|readInstalledHelper|currentUidRead
 rg -n 'CARD_ASPECT_RATIO|ThemeHomeStatus|WarningCard' manager/src/main/java/com/maplesu/core
 ```
 
-先读 `RUNTIME-PAIRING` 和四份当前raw，说明active登记首次丢在哪里；再按真实source/载体和helper原合同修复。选定分支闭合后，重验受影响消费者与真实目标授权SU；不一开始重跑数百窄回归。所有原验收仍按原procedure/expected最终结算。
+先读最新只读更正、`RUNTIME-PAIRING` 和四份当前raw；先以普通 Owner 232B 补未输出字段，再按同轮 record/host guard/helper 标记区分首因，修对应真实 producer/consumer。选定分支闭合后，重验受影响消费者与真实目标授权SU；不一开始重跑数百窄回归。所有原验收仍按原procedure/expected最终结算。
 
 ## 必须保留的原入口与边界
 

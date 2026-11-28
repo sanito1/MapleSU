@@ -2,21 +2,23 @@
 
 检查点：2026-11-28。本检查点已收最后设备事实，仍未宣称 Root/授权、正式包、真正 boot 或完整原验收通过。仓库根记为 `REPO_ROOT`，迁移包解压根记为 `TRANSFER_ROOT`；先读 `docs/sdk-repair-20261128/MIGRATION-HANDOFF-20261128.md` 的最终检查点与逻辑键映射。
 
+最新限定先读 `docs/sdk-repair-20261128/MIGRATION-READONLY-UPDATE-20261128.md`。`UPDATE_ROOT` 为补包根；09ad 基包保原字节，新 main 文档优先，补包 manifest/最终回执绑定新提交。r5 仅重复只读基线，无新生产或验收晋升。
+
 可直接复制以下正文交下一位 Agent。
 
 本次main为source-only修复检查点，后继源码是否编译、入包与设备通过各自记账；它不是正式Release。历史无关未提交工作状态只保private迁移，不覆盖或混入本轮提交。
 
 ## 本检查点实际状态
 
-以 `MIGRATION-HANDOFF-20261128.md` 的四事实为起点：SDK生产Root一次id0；UID表command23 EAGAIN；command30有效104B但factory status-116 ESTALE、仅initialized+bound且active installation未登记；独立未授权testUID10499标准su真实exec ENOENT。它们不等于Root全坏或已修好，目标授权后SU仍未通过。r4main/test已同签名实装，main SHA584076bff48e50dd799553b19799a862645944a6d6b5ca3f7a60f36ee8a2c5d1，test SHA3cd2594c9172b2ab53bdb129a8b6b4853c2ce8bd3e9004b26a09f4d27c9c4abd；冷启动1402ms，boot未变。
+以 `MIGRATION-HANDOFF-20261128.md` 的四事实为起点：SDK生产Root一次id0；UID表command23 EAGAIN；command30有效104B但factory status-116 ESTALE、仅initialized+registry gateway bound、未started/published；104B不含installation.host/active/revision/dev-inode，active登记不足仍属源码待证推导；独立未授权testUID10499标准su真实exec ENOENT。它们不等于Root全坏或已修好，目标授权后SU仍未通过。r4main/test已同签名实装，main SHA584076bff48e50dd799553b19799a862645944a6d6b5ca3f7a60f36ee8a2c5d1，test SHA3cd2594c9172b2ab53bdb129a8b6b4853c2ce8bd3e9004b26a09f4d27c9c4abd；冷启动1402ms，boot未变。
 
-当前helper原getter读取成功不证明active/BEGIN；原signed任务实际LITE/init_boot/REBOOT_REQUESTED/历史boot，不是当前autoSDKreceipt。先核原INSTALLATION_READ/xattr/helpermarker，查UNKNOWN_SUBMISSION，不重放。Owner gate12/4→12/0及loader15/3→15/0只是冻结代主机资格；219仍NOT_RUN。后继Refresh22/3→22/0、UIr6正方卡及卡外按钮未入r4；mirror候选未应用。Release/两clean/真正boot/465完整验收全部继续pending。
+当前helper原getter读取成功不证明active/BEGIN；原signed任务实际LITE/init_boot/REBOOT_REQUESTED/历史boot，不是当前autoSDKreceipt。先用普通authenticated Owner command28/action1/232B补字段，再配对当前xattr/helpermarker；Root/helper会话不适用，helper/vendor同名READ可enroll/写host guard/stale撤销，排除出观察入口。r4缺该JNI，最小同bridge test-only方案仍NOT_IMPLEMENTED_NOT_BUILT_NOT_RUN，需新同代app/test。查UNKNOWN_SUBMISSION，不重放。Owner gate12/4→12/0及loader15/3→15/0只是冻结代主机资格；219仍NOT_RUN。后继Refresh22/3→22/0、UIr6正方卡及卡外按钮未入r4；mirror候选未应用。UI预检未证4/7文字下限失配；待补独立图卡/footer几何、Ultra失败Settings点击及真实底栏/窄屏字号。Release/两clean/真正boot/465完整验收全部继续pending。
 
 ## 全部执行要求
 
 **R01.** 直接开展生产修复。完整理解需求后建立可验证目标，开启 Team 并按文件或职责明确分工；共享工作区保留他人修改。持续完成已授权工作，交付具体可复核结果，不仅交计划或概括“已修复”。
 
-**R02.** 先读原入口：docs/development/SDK-COMPLETE-REPAIR-DEVELOPMENT-20261128.md；该路径实际缺失，已核对原件为 docs/sdk-repair-20261128/SDK-COMPLETE-REPAIR-DEVELOPMENT-20261128.md，不造同名副本。再读 README.md、CURRENT-STATUS.md、inputs/SDK-REFACTOR-REQUIREMENTS.md、inputs/SDK-REFACTOR-PROGRESS.md、inputs/DEVELOPMENT-MATRIX.json、inputs/REQUIREMENTS-LEDGER.jsonl 及其列出的完整原文。本文所有这些路径均相对仓库根。
+**R02.** 先读原入口：docs/development/SDK-COMPLETE-REPAIR-DEVELOPMENT-20261128.md；该路径实际缺失，已核对原件为 docs/sdk-repair-20261128/SDK-COMPLETE-REPAIR-DEVELOPMENT-20261128.md，不造同名副本。再读 docs/sdk-repair-20261128/README.md、docs/sdk-repair-20261128/CURRENT-STATUS.md、docs/sdk-repair-20261128/inputs/SDK-REFACTOR-REQUIREMENTS.md、docs/sdk-repair-20261128/inputs/SDK-REFACTOR-PROGRESS.md、docs/sdk-repair-20261128/inputs/DEVELOPMENT-MATRIX.json、docs/sdk-repair-20261128/inputs/REQUIREMENTS-LEDGER.jsonl 及其列出的完整原文。本文所有这些路径均相对仓库根。
 
 **R03.** 最终目标：旧版刷真正 boot 后环境识别及全部原功能正常，升级后持续检查不到。固定真实旧正常 A 与新失败 B，找首次分歧，从实际生产源码恢复原能力，完成完整 SDK 与 Manager 配套、同代正式包及真实设备验收。
 

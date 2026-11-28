@@ -153,3 +153,13 @@ r4同签名main/test都已实装并核SHA/fullUID10498/10499，boot未变；main
 Owner gate冻结15源同12测试旧12/4→12/0；loader完整3源同15测试旧15/3→15/0；219统一仍NOT_RUN。独立Refresh22/3→22/0及双ABI完整TU语法通过，但未入r4SDK；UIr6四源已恢复正方形大卡/按钮移卡外，编译/测试/r4入包/修后截图点击均未执行；mirror候选仅scratch。真正boot存储与metadata、完整功能/UI/环境、两clean和Release仍pending。
 
 旧正文/r2/r3逐字保留，原21局部证据、r3manifest和465完整原验收账不变；465仍全部NOT_RUN，完整原项通过0。原长草稿/119引用及raw原件均保private迁移前像。Gitmain提交推送、ZIP与manifest总SHA由主线最终交付回执证明，不在此先行声称完成。2026-11-27T18:15:46Z原边界保持，正常产品Debug动作已有用户直接交办；不自动重提旧专用observer/procattr/SELinux动作。
+
+---
+
+## 2026-11-28 r5：只读更正优先，基包与补包分代
+
+最新更正与精确补包接口见 `docs/sdk-repair-20261128/MIGRATION-READONLY-UPDATE-20261128.md`；本段优先于上文 r4 的过强 active 登记结论，旧正文及原 raw 保字节。command30 的 104B 仅直接给出 ESTALE、initialized+registry gateway bound、未 started/published 及原零值；不含 installation.host/active/revision/dev-inode。bound 不证明 installation 绑定，startError0 不证明从未 BEGIN；liveKernelSourceBound=false 保留。有效 active 登记不足仍待普通 authenticated Owner command28/action1/232B 与当前 record/host guard/helper 配对。helper/vendor 同名 READ 可 enroll、写 host guard 或 stale/revoke，不作纯观察入口，不执行 helper、不清 guard、不 reconcile、不重放 UNKNOWN_SUBMISSION。
+
+r4 缺该 Owner READ JNI；同 bridge target test-only overlay 与新同代 app/test 仅为 NOT_IMPLEMENTED_NOT_BUILT_NOT_RUN 方案。live/staged helper SHA 不同只证代际差异。UI 静态预检未证原4/7文字下限失配；图卡/footer独立几何、Ultra失败入口/Settings点击、真实底栏及窄屏字号仍待验。r5只读基线确认boot及main/test SHA与r4相同，deviceWrites0/rootRequests0；无新生产、构建、安装、授权、镜像动作或验收晋升。四事实仍并列，目标授权SU、219联合、Release、两clean、真正boot及465完整原验收继续pending/NOT_RUN，完整原项通过0。
+
+基包 MapleSU_Transfer_20261128.zip 固定09ad9c68eef396a30df65fd8cef925cc440dec97，SHA f5598eb3e30d419a63f168f0cbdb581f579f11fea74f56abc4c3b32b3340ed35，保原字节。新main文档优先；MapleSU_Transfer_20261128_Update.zip 的 UPDATE-MANIFEST.json、增量bundle及最终主线回执绑定新提交和r5原件。旧基包文档/旧HANDOFF清单SHA不覆盖本轮六文档。原465账、21局部、r3清单与2026-11-27T18:15:46Z边界均保持。
