@@ -1,0 +1,20 @@
+{
+  "schema": "maplesu-current-status-r3-validation/1",
+  "validatedUtc": "2026-11-28T09:59:33.601279+00:00",
+  "passed": true,
+  "originalLinesPreserved": 21,
+  "originalBytesPreserved": 2827,
+  "r2BytesPreserved": 17364,
+  "referencesVerified": 103,
+  "r3ReferencesVerified": 52,
+  "originalIdCount": 465,
+  "scopedEvidenceRecords": 21,
+  "newScopedRecords": 6,
+  "fullOriginalStatusCounts": {
+    "NOT_RUN": 465
+  },
+  "originalEvidencePrefixPreserved": true,
+  "deviceSerialAbsentFromPublicOutputs": true,
+  "productActionsStartedByThisBranch": 0,
+  "currentStatusSha256": "d62bbbe77631b5d6d43ab3086463c64fa20011e8c6a0d67987ef53476dbb147c"
+}

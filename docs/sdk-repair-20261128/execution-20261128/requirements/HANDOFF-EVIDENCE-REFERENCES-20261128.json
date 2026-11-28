@@ -1,0 +1,263 @@
+{
+  "schema": "maplesu-handoff-relocatable-evidence/1",
+  "recordedUtc": "2026-11-28T12:52:40.483052+00:00",
+  "status": "CHECKPOINT_WITH_EXPLICIT_REMAINING_WORK",
+  "fullOriginalItemsAccepted": 0,
+  "references": [
+    {
+      "id": "R4-PAIR",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r4/PAIRED-DEBUG-DELIVERY.json",
+      "transferLogicalKey": "private.evidence/build-pairing/debug-r4/PAIRED-DEBUG-DELIVERY.json",
+      "bytes": 13063,
+      "sha256": "b3eedac6303dd0d36564910d95df109bd806666f26f364bfece332dfbd512cbc",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "R4-MAIN-AUDIT",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r4/apk-audit-r1/RESULT.json",
+      "transferLogicalKey": "private.evidence/build-pairing/debug-r4/apk-audit-r1/RESULT.json",
+      "bytes": 105622,
+      "sha256": "98c812f8071baf54c1488e72485d8ef2af102bc0ad34306b25975a893a6ed7ca",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "R4-MAIN-SOURCE",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r4/DEBUG-SOURCE-SNAPSHOT.json",
+      "transferLogicalKey": "private.evidence/build-pairing/debug-r4/DEBUG-SOURCE-SNAPSHOT.json",
+      "bytes": 5663761,
+      "sha256": "af1d09fc4e5cd15dac7bab4c2760a18da530dab8f531c403ed767dd5964b798b",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "R4-MAIN-DEVICE",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r4/product-r4/INSTALL.json",
+      "transferLogicalKey": "private.evidence/device-debug-r4/product-r4/INSTALL.json",
+      "bytes": 39375,
+      "sha256": "c3cce56a2cefdf4f379430653c489b7dc1026ae42ca04fee53432a387dfbbf47",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "R4-LAUNCH",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r4/product-r4/LAUNCH.json",
+      "transferLogicalKey": "private.evidence/device-debug-r4/product-r4/LAUNCH.json",
+      "bytes": 170428,
+      "sha256": "2ce55070ffdd8f5ce22ba24a55665384584e1ad387d5701e5bec09e3ff364f47",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "R4-TEST-INSTALL",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r4/test-apk-install-r1/RESULT.json",
+      "transferLogicalKey": "private.evidence/device-debug-r4/test-apk-install-r1/RESULT.json",
+      "bytes": 3045,
+      "sha256": "d47bc5cc9b1c919e2d35daa33cdfa860facdbce4748e65194fcfb605b36741ef",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CURRENT-FACTORY",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r4/runtime-status-r1/receipt-0.stdout",
+      "transferLogicalKey": "private.evidence/device-debug-r4/runtime-status-r1/receipt-0.stdout",
+      "bytes": 3306,
+      "sha256": "f344c01a7a0a494c2f8a5f278f267f4d79b8a7e4d6e6ddc503156ee8414f8d01",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CURRENT-HELPER",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r4/installed-helper-r1/receipt-0.stdout",
+      "transferLogicalKey": "private.evidence/device-debug-r4/installed-helper-r1/receipt-0.stdout",
+      "bytes": 3344,
+      "sha256": "8304a5b604bee986fc2ad02d3371fbca49039dd0e00cf62f7defe8637aba6696",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CURRENT-ROOT-TASK",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r4/install-receipts-r1/receipt-0.stdout",
+      "transferLogicalKey": "private.evidence/device-debug-r4/install-receipts-r1/receipt-0.stdout",
+      "bytes": 11518,
+      "sha256": "874092929373e6fe0af65ddb948912d5fc1fcb85e8eba4a65020c2f3c122795c",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "STANDARD-SU-FINAL",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r4/standard-su-activity-r1/final-receipt-0.stdout",
+      "transferLogicalKey": "private.evidence/device-debug-r4/standard-su-activity-r1/final-receipt-0.stdout",
+      "bytes": 928,
+      "sha256": "1a850b12d41066d60772cd53935b161da1b379fda186303168e702ab9360fef6",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "STANDARD-SU-COLLECTION",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r4/standard-su-activity-r1/FINAL-COLLECTION.json",
+      "transferLogicalKey": "private.evidence/device-debug-r4/standard-su-activity-r1/FINAL-COLLECTION.json",
+      "bytes": 777,
+      "sha256": "16e68bb03a8b0da8831627ecc6e6175615fcc29cd70fd0d290b5e7c96e9dab3a",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "UID-CMD23",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r3/uid-read-r1/receipt-0.stdout",
+      "transferLogicalKey": "private.evidence/device-debug-r3/uid-read-r1/receipt-0.stdout",
+      "bytes": 1657,
+      "sha256": "2ec476d4c03936090e1c1345d6edd0aef1d8c8ebffdcf995e5bf29293c8de8e1",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "R3-BIND-REJECTED",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/device-debug-r3/standard-su-r1/receipt-recovered-0.stdout",
+      "transferLogicalKey": "private.evidence/device-debug-r3/standard-su-r1/receipt-recovered-0.stdout",
+      "bytes": 369,
+      "sha256": "70808cb7b78dd985d2b7b596f48204a3ea7a69f91696156b8a13fd8901b18120",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "RUNTIME-PAIRING",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/uid-native-delivery/runtime-start-pairing-r3/AUDIT.md",
+      "transferLogicalKey": "private.evidence/uid-native-delivery/runtime-start-pairing-r3/AUDIT.md",
+      "bytes": 7045,
+      "sha256": "ce4e3b1ad30ec358edf80c6886c22c32ddea0cddb873e7e60864c3bb711a27b7",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "RUNTIME-PAIRING-SOURCE",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/uid-native-delivery/runtime-start-pairing-r3/SOURCE-AND-RAW.json",
+      "transferLogicalKey": "private.evidence/uid-native-delivery/runtime-start-pairing-r3/SOURCE-AND-RAW.json",
+      "bytes": 18203,
+      "sha256": "7c561223cef03179029272871b241cfe2db6249bc2e87539ce67a0c03ee9b9ee",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "OWNER-DEADLINE-HOST",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/manager-su-detail-r1/EXECUTION-CHECKPOINT-owner-deadline-r1.json",
+      "transferLogicalKey": "private.evidence/manager-su-detail-r1/EXECUTION-CHECKPOINT-owner-deadline-r1.json",
+      "bytes": 20903,
+      "sha256": "cdf09af6632f505b9dde120c9f7f0ba5e23234594a0dbe6b9684f1e8c683308a",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "OWNER-HOST",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/authorization-detail/owner-root-health-gate/applied-r1/DELIVERY-host-verified-r1.md",
+      "transferLogicalKey": "private.evidence/authorization-detail/owner-root-health-gate/applied-r1/DELIVERY-host-verified-r1.md",
+      "bytes": 3757,
+      "sha256": "51f9f5068185eda32738a91de6eff3368d2c60e6fedbd29540c79a654a1b94af",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "REFRESH-HOST",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/uid-native-delivery/refresh-lifecycle-r1/DELIVERY.json",
+      "transferLogicalKey": "private.evidence/uid-native-delivery/refresh-lifecycle-r1/DELIVERY.json",
+      "bytes": 24743,
+      "sha256": "677a8605693f3a893e64ad5be620097d415da4d2cd7ffe6bed6bbaf9304aaf10",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "REFRESH-HANDOFF",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/uid-native-delivery/refresh-lifecycle-r1/DELIVERY.md",
+      "transferLogicalKey": "private.evidence/uid-native-delivery/refresh-lifecycle-r1/DELIVERY.md",
+      "bytes": 4680,
+      "sha256": "2931bea7218a2bce0b2064e4dbb78d437653f2095a3f14390e374f2ccdb11f44",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "MIRROR-CANDIDATE",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/authorization-detail/mirror-uid-read-r1/RUN-REQUEST-r1.json",
+      "transferLogicalKey": "private.evidence/authorization-detail/mirror-uid-read-r1/RUN-REQUEST-r1.json",
+      "bytes": 7436,
+      "sha256": "5f26f3a77d6ca440d067865cf27b1f73a28e2f691244a7c0107e930825cd9c7e",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "MIRROR-CANDIDATE-HANDOFF",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/authorization-detail/mirror-uid-read-r1/DELIVERY-candidate-r1.md",
+      "transferLogicalKey": "private.evidence/authorization-detail/mirror-uid-read-r1/DELIVERY-candidate-r1.md",
+      "bytes": 6842,
+      "sha256": "cc58609765437fb21edc31c6c3681e594d464dbdef0a4ca169a9cb53998a85aa",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "UI-R6",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/ui/source-r6/SOURCE-CHECKPOINT.json",
+      "transferLogicalKey": "private.evidence/ui/source-r6/SOURCE-CHECKPOINT.json",
+      "bytes": 25371,
+      "sha256": "a79fa682ce2db2f72ee48a89993c7a2a8462eb16e661d0ca9e963ecad5dfc8fb",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "UI-R6-RESULT",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/ui/square-card-r6/RESULT.json",
+      "transferLogicalKey": "private.evidence/ui/square-card-r6/RESULT.json",
+      "bytes": 7487,
+      "sha256": "638087b5d989bcf224f8982a30fa554d1716e00ecdb174aeda538d31811cf693",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "UI-R6-OVERLAY",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/ui/source-r6/RESTORATION-OVERLAY.json",
+      "transferLogicalKey": "private.evidence/ui/source-r6/RESTORATION-OVERLAY.json",
+      "bytes": 1376,
+      "sha256": "f880c639ac1f490a9b8f407331d4afeaeb8cc5b33febe21f3abeb496a455fad5",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "SDK-R5",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/legacy-keyless-gate/DELIVERY.json",
+      "transferLogicalKey": "private.evidence/legacy-keyless-gate/DELIVERY.json",
+      "bytes": 4866,
+      "sha256": "2f2c9d38051ec2310d988b3b06d807f2076ab21683b2de2120062f151a45aca5",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "ROOT-OBSERVATION",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/root-return/mode-status-read-r1/DELIVERY.json",
+      "transferLogicalKey": "private.evidence/root-return/mode-status-read-r1/DELIVERY.json",
+      "bytes": 8605,
+      "sha256": "f30d96c12af5db4f18b90de702a684d7a11b760664139c5f6de28de23fbcd6fd",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "NORMAL-FINAL",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/normal/profile-current-delivery-r2/DELIVERY.md",
+      "transferLogicalKey": "private.evidence/normal/profile-current-delivery-r2/DELIVERY.md",
+      "bytes": 9655,
+      "sha256": "4ccb998521e2c975462072faefdd46817e3deb553ca88cae61dc063e9b717041",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "BOOT-METADATA",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/boot-source-metadata-r1/pending-handoff-r1/HANDOFF.json",
+      "transferLogicalKey": "private.evidence/boot-source-metadata-r1/pending-handoff-r1/HANDOFF.json",
+      "bytes": 18566,
+      "sha256": "0ad73f3c6d77768cc6fef1eee6c534ac82d12ac8e37adbe606fcbe93e077de9a",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "BOOT-STORAGE",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/ab/source-carrier-20261128/SOURCE-STORAGE-r2.json",
+      "transferLogicalKey": "private.evidence/ab/source-carrier-20261128/SOURCE-STORAGE-r2.json",
+      "bytes": 11008,
+      "sha256": "62fd2cde2f0f7e559fee8fac1018b88c5179e92fd8eb3ef4e81d68904887dc19",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "BEFORE-FINALIZATION",
+      "repoRelativePath": ".scratch/sdk-complete-repair-20261128/requirements/r4-before-finalization-20261128T124041175941Z/BASELINE.json",
+      "transferLogicalKey": "private.evidence/requirements/r4-before-finalization-20261128T124041175941Z/BASELINE.json",
+      "bytes": 5329,
+      "sha256": "e81acc62550a4824fe4ba5afe6f65f4dd2154ad3196ebd4ee766ea7713fba0a4",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "R4-APP",
+      "transferLogicalKey": "debug.r4.app",
+      "bytes": 97879018,
+      "sha256": "584076bff48e50dd799553b19799a862645944a6d6b5ca3f7a60f36ee8a2c5d1",
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "R4-TEST",
+      "transferLogicalKey": "debug.r4.test",
+      "bytes": 3169486,
+      "sha256": "3cd2594c9172b2ab53bdb129a8b6b4853c2ce8bd3e9004b26a09f4d27c9c4abd",
+      "qualifiesFullOriginalItem": false
+    }
+  ],
+  "resolution": "Repository documents use relative paths. Resolve external/private files through TRANSFER-MANIFEST.json entries.logicalKey and relativePath. Directory keys resolve to plans and restore_source.py; do not assume files form one contiguous physical directory."
+}

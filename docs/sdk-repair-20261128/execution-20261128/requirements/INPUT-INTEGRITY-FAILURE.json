@@ -1,0 +1,44 @@
+[
+  {
+    "id": "I001",
+    "axis": "acceptance",
+    "originalRecordSha256": false,
+    "portableCsvFields": true
+  },
+  {
+    "id": "I002",
+    "axis": "acceptance",
+    "originalRecordSha256": false,
+    "portableCsvFields": true
+  },
+  {
+    "id": "I003",
+    "axis": "acceptance",
+    "originalRecordSha256": false,
+    "portableCsvFields": true
+  },
+  {
+    "id": "CONSTRAINT-08",
+    "axis": "constraints",
+    "originalRecordSha256": true,
+    "fullContinuousRecord": false
+  },
+  {
+    "id": "CONSTRAINT-09",
+    "axis": "constraints",
+    "originalRecordSha256": true,
+    "fullContinuousRecord": false
+  },
+  {
+    "id": "CONSTRAINT-19",
+    "axis": "constraints",
+    "originalRecordSha256": true,
+    "fullContinuousRecord": false
+  },
+  {
+    "id": "CONSTRAINT-20",
+    "axis": "constraints",
+    "originalRecordSha256": true,
+    "fullContinuousRecord": false
+  }
+]

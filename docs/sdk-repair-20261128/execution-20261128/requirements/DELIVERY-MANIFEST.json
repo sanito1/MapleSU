@@ -1,0 +1,3448 @@
+{
+  "schema": "maplesu-requirements-delivery-manifest/1",
+  "createdUtc": "2026-11-28T10:00:04.268673+00:00",
+  "scope": "Original-ID ledger, source integrity, full-text reading, original platform-stop, source-reachability and append-only current-status receipts, and scoped host evidence",
+  "files": [
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_padding_capacity.py",
+      "bytes": 6893,
+      "sha256": "1e2b534e5b276b91381e0b1e59016c8e8e7c9684b04d94d91a7f7f876697a7ff"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_payload_capacity.py",
+      "bytes": 3092,
+      "sha256": "b9efb4aaa7868027ecf2ffa963c220f0e11872edc3eb28183b16f9d272b4c02b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PADDING-CAPACITY.json",
+      "bytes": 31263,
+      "sha256": "a177285b9b744ca0c588bc6bd3b63979b3229154275fd3c4a64671ab1e9381d8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PAYLOAD-CAPACITY.json",
+      "bytes": 3973,
+      "sha256": "f809205e32ac3845f8ec8228e2264f6680816fe68c7f109daecad6183fa18bfb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/archive-defined-symbols.log",
+      "bytes": 1861535,
+      "sha256": "6ffb8b481e4cd65934921309d9b5ee1e8610f1369928e07c61380ef2f02cec87"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/badging.log",
+      "bytes": 5785,
+      "sha256": "8756f5dad08a9b2e6dc05645f2be2d09501e528b151f484a1b7ef3efc4875cd3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/normal-deps-adbroot.log",
+      "bytes": 98348,
+      "sha256": "72c0a3600049601ee2e98f5f4b2cea2b8065c29c3daae7010f6364ce5a79e2f1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/normal-deps-jni.log",
+      "bytes": 101918,
+      "sha256": "4de90a37954b48f3de2f730d17c8e64419d698c526a5faed7e3c2dbd85f9b4e9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/normal-deps-ksu.log",
+      "bytes": 44710,
+      "sha256": "b0a82cc18cecd13156eb5b87a1d1e345b91a140d01c9ad698e784a9b369be06f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/normal-link-adbroot.log",
+      "bytes": 393,
+      "sha256": "005b66e7907039940edc79eafe152742e7313ec78c8e3523ae9da05bfb223784"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/normal-link-maplesu_ksu.log",
+      "bytes": 450,
+      "sha256": "d3f1930ad89d605383199bc55b62e7b3f584aba40d78644fb47eee2a4fe11011"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/normal-ninja-current.log",
+      "bytes": 126,
+      "sha256": "3e22d0b3fd5e2ec796f4b7c1378d10216a2e0face802c25706cfeb4a5ccfb5ce"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/RESULT.json",
+      "bytes": 94916,
+      "sha256": "66124399ae5913af46845c1daceeee12bf2222048c4fd55e3b4bdb405b31c34f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/signature.log",
+      "bytes": 1034,
+      "sha256": "df81baf9eb26c8a17311fa1388ddf5d7731cfe6455af43c2ab4bea505cfa733e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/strip-replay-libmaplesu_l3_su.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-APK-GRADLE-EXECUTION.json",
+      "bytes": 2705,
+      "sha256": "2df4bb38777a51d9f30eb9f51e5d31fbe4ef9b4565229441f270ec81dfe4c9aa"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-native-inputs-r1/EXECUTION.json",
+      "bytes": 2463,
+      "sha256": "c20cc83ef7bfddb8bb0a0ce8dac21cf2da8a7762344d99e059f889760644eb8a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-native-inputs-r1/gradle.log",
+      "bytes": 99660,
+      "sha256": "0f04b628579e84fa80e8af663d10099c3ba12f320a43580b0444256cfb8d084a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-policy-inputs-r1/gradle.log",
+      "bytes": 78923,
+      "sha256": "9b6972c6d63a72b8d0809946bc9cf264d136683627f0021ba2f8cbbc32bb019c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebugAndroidTest-online-r1/EXECUTION.json",
+      "bytes": 2698,
+      "sha256": "4b51115bfe916f0a4890e4bcfee838a1911b01d43dfad38d882c977ea58a1df4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-NATIVE-INPUTS-r1.json",
+      "bytes": 6614,
+      "sha256": "c8e26068de33a3191bf344ea197df5749b5f3822b56a23939fecabf28f6f5883"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-POLICY-INPUTS-r1.json",
+      "bytes": 715136,
+      "sha256": "13ff186d1e4add7566a05e9006d4ab02b697d6f2a4564e9cf86d340f6af3cbe2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/test-apk-audit-r1/RESULT.json",
+      "bytes": 3964,
+      "sha256": "69735fc1214e1e203daf8fd781009b18a867443a515147f37fa3ef0ba78107e9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/native-final-r2/RESULT.json",
+      "bytes": 3584,
+      "sha256": "fe70e988d1cf8f71fe513706169c3db3e1ae6a3d7b91875b2979a0a171de7238"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/native-final-r2/run.log",
+      "bytes": 1230,
+      "sha256": "3d45774204ed4f473c889870a493da5780469084ea2feb7d61d5d8f2e05e1023"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/all-deltas-2099.jsonl",
+      "bytes": 982921,
+      "sha256": "a204f51fda3af9b55b79ffa0fc1921c39e8b0a34f8c5472c831870c6f81a8efb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/archive-defined.nm.txt",
+      "bytes": 4529039,
+      "sha256": "b55973d2d36db2e766ef530d35a3b4b46227498664ed4a2ab2793a6b15805575"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/auth-scope-locations.txt",
+      "bytes": 1265,
+      "sha256": "514edf8e6b2ce8c4026965cb6492bd189499e60e1dd120e8b79f8f523dbc8bd4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/business-auth-query.txt",
+      "bytes": 7299,
+      "sha256": "061bd15b4fc04ed08d117b7e8ed421ffbbe5caa5135dd8836f0734d2dfa5e758"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/compatibility-paths.txt",
+      "bytes": 9480,
+      "sha256": "a2b3cc149f1eb50b75077bd8ba76a7793441176075c6d9f72aeccde3b21f1ec1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/contract-query-0.txt",
+      "bytes": 318,
+      "sha256": "780ec42a99180cdfe0072366d0d1455b1cf3a957bcfcd5859d335c8ce383c35d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/contract-query-1.txt",
+      "bytes": 36655,
+      "sha256": "777fb1f07ac867139562b4a8a2da0f515ef03f52ac8c67962b93016f72eafd65"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/deadline-archive-post/member-symbols.txt",
+      "bytes": 100998,
+      "sha256": "483e2d07af4b361f168f1ef1cd44ea11312e44a7bcc9af09c08b848a7cbb5ac3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/header-inventory.txt",
+      "bytes": 35980,
+      "sha256": "b8b21bfc5cf9af7abbb6ab1bff2a3a0ee76d6f9ddf7ebce3eb5b4020a77a5871"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/legacy-scope-query.txt",
+      "bytes": 22714,
+      "sha256": "b74a72acf541385cd0414f8e0c0f4f5a9036a0947d7a4ca7f88451e96f764559"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/members-83.jsonl",
+      "bytes": 49123,
+      "sha256": "ec3457ce58da0bde74329c16e26f1b30755e54643d178b39e3f701eae7797872"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/original-public-private-name-search.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/reference-defined.nm.txt",
+      "bytes": 6398428,
+      "sha256": "d9e9416923c535e5125c2a24fe3a85c1354952562070db756ca3213ec8de4a04"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/REPORT.md",
+      "bytes": 9472,
+      "sha256": "27a938af1edd4e3925a228ccdcf9f3f3614ab05bf793027074dcaddb0e0c1e2f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/RESULT.json",
+      "bytes": 30312,
+      "sha256": "77524e933a45266efef03cc95cf4e8c01625166b5cb20c1b73ba7eb72e31e0d6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/sdk-migration-38.json",
+      "bytes": 95706,
+      "sha256": "d255f3ad18cac402b0eb04286ee6747ffd47cd9d400411fa408a6d21faf7a4c4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/t-missing-44.json",
+      "bytes": 114491,
+      "sha256": "d8b129d9e36cbfc3a54e1784233e40131f6b0574b1041bf5056d7efcafd86bd8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/boot-after.log",
+      "bytes": 38,
+      "sha256": "23261e216f30f6c9ac71a6dd58a031c631fd2613642d0e0f70c1dafa9fe7dd4f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/boot-before.log",
+      "bytes": 38,
+      "sha256": "23261e216f30f6c9ac71a6dd58a031c631fd2613642d0e0f70c1dafa9fe7dd4f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/RESULT.json",
+      "bytes": 5133,
+      "sha256": "65af6edce4337e98d2eb87ffe03243f4dfdd67ef0cafd68d5bc7af860dd0299f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/sdk-snapshot-once.log",
+      "bytes": 896,
+      "sha256": "73b4650a89ef5023629d9ae79422cf11068a30c4dc8e71f14a6c5911cef7420c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/target-logcat.log",
+      "bytes": 48511,
+      "sha256": "a4f7af99a14035f39b4ec185ab9a9f6557ff82ab84d8c4f41145812f9144ec67"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/install-lifecycle/baseline-keyless/RESULT.json",
+      "bytes": 3629,
+      "sha256": "24b1f5ea3a1b3e59f77583f7fdd8c9571f03e16af9defd7b6e00da558f05b2e4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/install-lifecycle/baseline-keyless/run.log",
+      "bytes": 1151,
+      "sha256": "dfb2a40cf0ac43f382b3ef931821a6f4b18a99aba6e2800ffb1d97b6f8f8b757"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/install-lifecycle/baseline-state/RESULT.json",
+      "bytes": 2804,
+      "sha256": "b606a0952e898374e5ca334bc397d9430eb49f754a35c6b9d86fea07309e2511"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/install-lifecycle/baseline-state/run.log",
+      "bytes": 1355,
+      "sha256": "75427ee7832ec6e65c317fd96bf3bd8fddfbe9958daebd1b241a4487b7fa823b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/EXECUTOR.py.txt",
+      "bytes": 14087,
+      "sha256": "616d3356c96d702073d3d443036178589ef33fb129ca10dd8cf5274aa9f9bf2d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/main/java/dev/maplesu/manager/runtime/BoundedPageRead.kt",
+      "bytes": 3899,
+      "sha256": "ccd828e6c7321711519937e20e4d6c38284cfbaf5715a87ace19d1710a8c0647"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/main/java/dev/maplesu/manager/workmode/boot/ModeBootstrap.kt",
+      "bytes": 25621,
+      "sha256": "fb8f7685aa2b8c1f3021ed565d72666eacd3f3daa56250e1c8c8cbecc85c9828"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/main/java/dev/maplesu/manager/workmode/boot/ModeBootstrapPipeline.kt",
+      "bytes": 10259,
+      "sha256": "92cfa6efc5ee2f950d4a50c6375f2f7a85889428a9ca82901e2950e448300588"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/main/java/dev/maplesu/manager/workmode/boot/ModeBootstrapRetryState.kt",
+      "bytes": 2073,
+      "sha256": "2a786c48799a76ee736d582dac351f12694bf4fbb4a083f65acee83b85b48bad"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/main/java/dev/maplesu/manager/workmode/EnvironmentProbeDeadline.kt",
+      "bytes": 3547,
+      "sha256": "3e910168ba89bad7e1854ebc3a437074bc53c7ebfce27a110c29827cb8ff3932"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/main/java/dev/maplesu/manager/workmode/ModeRuntime.kt",
+      "bytes": 11308,
+      "sha256": "c9b024580dc80472952f81a8f9c62d2652dbe628ec6f776fe656800839c0111a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/test/java/com/maplesu/core/ui/viewmodel/HomeRecoveryRefreshContractTest.kt",
+      "bytes": 8212,
+      "sha256": "1dc108b2b43d8e7d9b82301e2d783cb09ddcf25503fab1f7af709c01e6a5a649"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapRetryAwaitTest.kt",
+      "bytes": 11373,
+      "sha256": "715d1da08f799891208d5548b74f658bfad649559ba63804252eb07b4efc0ebb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapRuntimeControlFlowTest.kt",
+      "bytes": 7431,
+      "sha256": "d265f591df2509377a39dcb18a64049b3ac19cbfa780d3b559ab536b72e8c01e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/inputs/manager/src/test/java/dev/maplesu/manager/workmode/TestFixtures.kt",
+      "bytes": 11148,
+      "sha256": "d6402c458ad317be24dbe541ab7783b67f0de00ee96d5dda671f9594e36c4832"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/junit.log",
+      "bytes": 2186,
+      "sha256": "35e361c8e50f86c93b14b203ec7957568318e76dd1bf1a4f04f50508100ec345"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/k2.log",
+      "bytes": 1001,
+      "sha256": "d0d66f908ac8d65189b6cc69c7d8173a9e3cad8f3f1e2dd4e7ec8228783da9db"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/PLAN.json",
+      "bytes": 2872506,
+      "sha256": "6d5227928fa37fc0ace2b82d8ee28ab09b563dac2da88325ffe793c17176ff6d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/diagnostic-detail-red-r2-inputfix/RESULT.json",
+      "bytes": 1817,
+      "sha256": "421154a9e6f7bf8c4876189edc92b9c6cfb8d2fc9a02b1d9f2d62d48220f3d1c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/EXECUTOR.py.txt",
+      "bytes": 14087,
+      "sha256": "616d3356c96d702073d3d443036178589ef33fb129ca10dd8cf5274aa9f9bf2d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/BoundedPageRead.kt",
+      "bytes": 3899,
+      "sha256": "ccd828e6c7321711519937e20e4d6c38284cfbaf5715a87ace19d1710a8c0647"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/bridge/NativeBridge.java",
+      "bytes": 3828,
+      "sha256": "f0bf14cd6c23c397518b0012783632fac097cb52b509c9b8b3f9e35bcff3d725"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraReceipt.kt",
+      "bytes": 10638,
+      "sha256": "e5dc8ed2bc13435498d4312cb82f855392f94f4928e4d8ee52255e32d6281503"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraRuntimeClient.kt",
+      "bytes": 29372,
+      "sha256": "dc7aab05640d3d401407aa2c22f2fa986e1545b4fee176e889afb336c931d169"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/inputs/manager/src/main/java/dev/maplesu/manager/workmode/EnvironmentProbeDeadline.kt",
+      "bytes": 3547,
+      "sha256": "3e910168ba89bad7e1854ebc3a437074bc53c7ebfce27a110c29827cb8ff3932"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/ForegroundPageLoadTest.kt",
+      "bytes": 9323,
+      "sha256": "7a9f1cccb8bbabea112a858a0723bef2419425c4001a85351361a8f5c755f21b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraSdkParallelismTest.kt",
+      "bytes": 7063,
+      "sha256": "37f72447ae53f42dd8fb5d705c281e4ebbab065129be0938b04717ca6285e97f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/javac.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/junit.log",
+      "bytes": 2091,
+      "sha256": "096af22f8eda6d955722f3a981956c1f5edffcaaeb9c1287ef6f3b216c7d3fe8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/k2.log",
+      "bytes": 2979,
+      "sha256": "db966e763ce7b0494459f9215b5a757b60f4d7bfae9030ded35ae973105cdd84"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/PLAN.json",
+      "bytes": 2870655,
+      "sha256": "4c2803865c2e03a67599f44e6eeca6d60bd45f2e51a6223f812da274221f7cd2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-current-r1/RESULT.json",
+      "bytes": 2539,
+      "sha256": "09a605b37234d58e972784195a835b3dd09cfef808f26f320f0e512f4ba68c64"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/EXECUTOR.py.txt",
+      "bytes": 14620,
+      "sha256": "67cce6cc7c657257e1d6f1c3c35dff0e4448ae12c3ffd4589828f51c83e4dc9f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/BoundedPageRead.kt",
+      "bytes": 3899,
+      "sha256": "ccd828e6c7321711519937e20e4d6c38284cfbaf5715a87ace19d1710a8c0647"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/bridge/NativeBridge.java",
+      "bytes": 3828,
+      "sha256": "f0bf14cd6c23c397518b0012783632fac097cb52b509c9b8b3f9e35bcff3d725"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraReceipt.kt",
+      "bytes": 10638,
+      "sha256": "e5dc8ed2bc13435498d4312cb82f855392f94f4928e4d8ee52255e32d6281503"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraRuntimeClient.kt",
+      "bytes": 29372,
+      "sha256": "dc7aab05640d3d401407aa2c22f2fa986e1545b4fee176e889afb336c931d169"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/EnvironmentProbeDeadline.kt",
+      "bytes": 3547,
+      "sha256": "3e910168ba89bad7e1854ebc3a437074bc53c7ebfce27a110c29827cb8ff3932"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/ForegroundPageLoadTest.kt",
+      "bytes": 9323,
+      "sha256": "7a9f1cccb8bbabea112a858a0723bef2419425c4001a85351361a8f5c755f21b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraSdkParallelismTest.kt",
+      "bytes": 7336,
+      "sha256": "1fb035f5b93c18e0e6955c6878bc65117a7db48e4636bcf62d5d142501a52654"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/javac.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/junit.log",
+      "bytes": 67,
+      "sha256": "eda2d9800b4e8bb517885bfaae86f8859de4e6cc36b877bec287e9f454262af6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/k2.log",
+      "bytes": 2979,
+      "sha256": "ae48a57b826f4da1717af1a41bda65c2f6619b1d27ef389ff35aed8efa3e3718"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/PLAN.json",
+      "bytes": 2871206,
+      "sha256": "9ee8632d110ec7ecdf7a7c8c7c2db6be676ad70293f58afc607241a862948b1c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/RESULT.json",
+      "bytes": 1806,
+      "sha256": "24e78579cd4075bda2bd6927d7c04ece3b7e5e41b7bd59089a6d35fc2395b4a6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/KernelSUApplication.kt",
+      "bytes": 41374,
+      "sha256": "d1020700a45802c554b03038c94e9d2b6046b1c405286fa63f90af9732211313"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/home/HomeMaterial.kt",
+      "bytes": 36432,
+      "sha256": "45ad0de591584f26de959e52c999995d2d0e57088cb6e0807ea00caa5b73c599"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/home/HomeMiuix.kt",
+      "bytes": 56715,
+      "sha256": "a0160600dc3a4026dfc62a3e7a0aefb30029b7359b581928c52a571f8f6c649c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/home/HomeThemeLayouts.kt",
+      "bytes": 18491,
+      "sha256": "d298929c566709dad8d84f968820dff52374e174ed54d5a8540f8f4029766d95"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/home/HomeUiState.kt",
+      "bytes": 24779,
+      "sha256": "0e17ae2c0b7b76c7d844080f9152c6732b4f3da3f7cf7f890108e3ce665e1de8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/SettingsMaterial.kt",
+      "bytes": 31730,
+      "sha256": "e4eb31ea11f61e0108034ab8d3ab36ee0cece2163132f127723cf956bf8d64bc"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/SettingsMiuix.kt",
+      "bytes": 32991,
+      "sha256": "85f02c121ad7651edd0d6347ceb48216aed09d9b3a788c3ec72849d634a7c820"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentInstallEligibility.kt",
+      "bytes": 654,
+      "sha256": "70ce584f17c9810486b0af8e73e9c51221e7ecb720fa961fbd1e4dd3da448e62"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentPanel.kt",
+      "bytes": 17889,
+      "sha256": "935ef920873e54f876c3b7cc320efe2b154d536798b795a27df50ddb08f05bdf"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentSettings.kt",
+      "bytes": 43034,
+      "sha256": "4b51e787ad9c8cddcae45a385deefbe636f0d242adb87fd469f8b5b14e4d88bd"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/viewmodel/HomeViewModel.kt",
+      "bytes": 44601,
+      "sha256": "6b1997fe1262bbcc4340586176938a2ac6409d57baedd6f01d1dece2bac09b8f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraAutoPair.kt",
+      "bytes": 3676,
+      "sha256": "d7b2f13eff9f0cfff7dc717367df96c2c973238228a84b4313f5520c255c2274"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraAutoSetupAttempt.kt",
+      "bytes": 3517,
+      "sha256": "eadcc30605617d1e6c89b5ca42706c36bc99d1ef982bd13e69124c2d4c3e8a32"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentAutoSetup.kt",
+      "bytes": 11731,
+      "sha256": "4cdb391569e933995a83ab2b1df8e9020d25ec4f4ada30863e9b5035266d1d36"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentProbe.kt",
+      "bytes": 19654,
+      "sha256": "fba655301bcb6a803f6f075586035abd116f8c748e8a9af6b11764c7c7d1a897"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentUpgrade.kt",
+      "bytes": 47207,
+      "sha256": "5cdbd139276465a56d198714f0e6b4847473c90a4884badee275e41f00c2e4a4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraPolicyBackendDeployment.kt",
+      "bytes": 6715,
+      "sha256": "0027063154c010f70e2262b9aeaa64f5337fe7f8f97702c1bf150ad01167985a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/EnvironmentCheckRunner.kt",
+      "bytes": 5305,
+      "sha256": "69fd4975deeb3422974b18efd769f13b3dd9c1ba29efc0fdb7172a19f3ad210c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/EnvironmentDetectionProjection.kt",
+      "bytes": 3619,
+      "sha256": "c1ca965733005bff2c950b54d187222f68a532908602cc8317aecd8854f97e4c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/EnvironmentResolver.kt",
+      "bytes": 22465,
+      "sha256": "fe5a2a53ae41226e97d0c161658831a80ef1bff5ce537d5faeb2068bbfe7b102"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/probes/EnvironmentProbesAdapter.kt",
+      "bytes": 14498,
+      "sha256": "dbe36536ed0b2e14d9c5b94f7749660c62f395c78aff2d747d7d1002ac1bb1b1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/probes/UltraEnvironmentAdapter.kt",
+      "bytes": 3413,
+      "sha256": "ebd5b3631dac31a0e872298b3ffc14806784f3022d3479d375d739a111d2828e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeActivationRefreshTest.kt",
+      "bytes": 3398,
+      "sha256": "dade2e633f77e9fc9175788863a3d3abc3f2ef0a7f178c3a5489b5b200dbae78"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeConfirmedAbsenceProjectionTest.kt",
+      "bytes": 5614,
+      "sha256": "45b63d024bdb2083528142e58d85a0befc759e0b7a08d705faf827341fe68aba"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeEnvironmentHealthProjectionTest.kt",
+      "bytes": 9099,
+      "sha256": "c3170de3519f6fe2ca41d7c43af5a0f79f68a823720abc4465507e8a67f2f9e0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeEnvironmentInheritanceDisplayTest.kt",
+      "bytes": 10477,
+      "sha256": "a690e8367a14d68803b5dc87e07ca95a6b181f698900bdabd6d9f740319d7dee"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeReadinessDisplayContractTest.kt",
+      "bytes": 12295,
+      "sha256": "1edc208ad11c6cd188000d8279609f48afaa7fe766d14a8c11ae873250cbdbb3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeRuntimeRecognitionWiringTest.kt",
+      "bytes": 6875,
+      "sha256": "76f444098644f3dd5ad2e137b9396b4a8289003fdcd89fee63c3a182471e0485"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeSilentRefreshTest.kt",
+      "bytes": 13876,
+      "sha256": "b29dc282de348682c5ece7c39cdb9b802e552d56fc3c156ff257224e9f785c5a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeTabCacheDisplayTest.kt",
+      "bytes": 10844,
+      "sha256": "74eba3f72237e1df0e447129cf3d79c579c61c36a3b5b9f6fde6c1f8b58b8839"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeUiStateLiteHiddenNormalizationTest.kt",
+      "bytes": 3112,
+      "sha256": "0361d9c37eec8fce914f0979e290ab76b0aa5a5b4ef7434d682c0cabea56443a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeUiStateLiteStatusTest.kt",
+      "bytes": 7930,
+      "sha256": "37442768942f530f17798dc217b0cd85f42f6b76bbc841b671226cb04ed59b89"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeUltraStatusRefreshTest.kt",
+      "bytes": 14679,
+      "sha256": "1ef2f0755c9e1a415a188d8c1ad04379644aae70c0350b5093163dc4e240d651"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentDiagnosticRedactionTest.kt",
+      "bytes": 2041,
+      "sha256": "695cdc2cd7128871138c2910b38555a9a80a016f1a77f6e50af1cae7a228999d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentInstallEligibilityTest.kt",
+      "bytes": 1960,
+      "sha256": "b0acf1d21fdaf76bf00b381ac48318318e07a6eb05fa50a820d3a723f5c40674"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentInstallFailureTest.kt",
+      "bytes": 11067,
+      "sha256": "a09265f8ae315a100b2e47b169a8e9bed228c87f70273143052e37fe0e868ed6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentPanelSchedulingTest.kt",
+      "bytes": 5264,
+      "sha256": "efbd2d951b233a909a276527110f37b905fc4f2229196d5caa067cf7cc38ec97"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/viewmodel/HomeRecoveryRefreshContractTest.kt",
+      "bytes": 7656,
+      "sha256": "81029e934d2f9dee4aef97ba67d7301360736f0870de12f75f24eea192625e4b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/viewmodel/HomeRefreshSingleFlightTest.kt",
+      "bytes": 5732,
+      "sha256": "9263c175bae8cb3063757f6e1ff79934f4fb4ba890eec465a08964b62bba6b1b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/viewmodel/HomeUltraStartupRoutingContractTest.kt",
+      "bytes": 1891,
+      "sha256": "f68010592e37527d717be6e5d9c7697206b28a9164b8f8946ebea57ea6a3078e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/webui/WebUiEnvironmentOptionsTest.kt",
+      "bytes": 11103,
+      "sha256": "4e090c73eb0860c23b52e81489a10019e8c8a1b4e9b40c45de7c5d5f9d06b8c1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/installer/UltraDirectInstallPolicyTest.kt",
+      "bytes": 4651,
+      "sha256": "e58dc507948246de5dc61287a5c1b5ef8ab125686e4545283bd42922677414e2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/litehidden/HomeLiteInstalledHintTest.kt",
+      "bytes": 16949,
+      "sha256": "bb619bc5e7b162f98ee6932d5f641c9dd1b8017c79bc7bb0da504808ac447d2f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/litehidden/LiteStartupStatusPolicyTest.kt",
+      "bytes": 11473,
+      "sha256": "2d4a582479b4e182828cf669057b47e3b9b1c5c1b2424c9f6b913b6133903177"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraAutoPairReadinessTest.kt",
+      "bytes": 5189,
+      "sha256": "039a3e452112acc27f23aa4d0312b29ae641caeb933803f7085d59d2b2688e05"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraAutoSetupAttemptTest.kt",
+      "bytes": 8842,
+      "sha256": "a1b8ea908eaa18889aab27c83c8b21e2cf1f74b757871823d1f400b8c2262b82"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentInstallReadinessWiringTest.kt",
+      "bytes": 3216,
+      "sha256": "2c70dfd98a0d43f19a91144ba133456314071816f9c52b2e7994fd02d64ec5a0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentUpgradeCancellationTest.kt",
+      "bytes": 1622,
+      "sha256": "bc4704815b8c04a49830eecfcd6705dc41cb08f8303110e203c5e4e2ba0c435a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentUpgradePolicyTest.kt",
+      "bytes": 6425,
+      "sha256": "d782e1ced996cf884ed6ba9b87a2fd2f04c90b69a4cf308d633b731731d34c2d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraIdleRecoveryAttemptTest.kt",
+      "bytes": 15267,
+      "sha256": "987c89b444c853ffe3b7bd8cd50546218b452b280906ccc54321f1dd36ec5e56"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraLegacyCredentialTest.kt",
+      "bytes": 2583,
+      "sha256": "2dfab6ba0ed4124ed1d10f88e57cdbbce24bafc1e5df2c8ca43688eb0a4b6e45"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraPolicyBackendDeploymentTest.kt",
+      "bytes": 9061,
+      "sha256": "9ac8af768a5ebef06559d49185a484a75a741a2fdf22e63fecc880639ec98829"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraPolicyToolsAdmissionTest.kt",
+      "bytes": 5235,
+      "sha256": "134522d5332f6ecf7c71ed4cd30147a49ae818bf97953a36f7aa87fb7a05fca2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraProbeAdmissionTest.kt",
+      "bytes": 9690,
+      "sha256": "5a8d6973542f394dceec832a878da3a0d2f77ac342a19de16b0ef4c995a6ed39"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraProbeProtectionTest.kt",
+      "bytes": 6324,
+      "sha256": "83f36952f5ef4ccb256045dfa83a035622d970bd2bf731d75d06acc6d09429a6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraProbeRecoveryTest.kt",
+      "bytes": 2727,
+      "sha256": "a1bf872ebcb667bd5e10dd5d0607cb322aa533b0ddacea1639292ef1a2470776"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraRecoveryFingerprintTest.kt",
+      "bytes": 5597,
+      "sha256": "d70a87cd42f5329417d25f174aa081cea0aeb45f142751e8446f98f9a4543f4d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraSdkBuildUpgradeTest.kt",
+      "bytes": 36139,
+      "sha256": "15aea75a9d26524360e1da8fab67ab4101350b84c25ff6adddaba45f83703978"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraSdkFullUpgradeTest.kt",
+      "bytes": 6194,
+      "sha256": "1aa4e1343fb2dc02e6ae8b4982d56e19c8824042f7e11aa6912d616ed3777063"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraStartupAutoActivationTest.kt",
+      "bytes": 4459,
+      "sha256": "372354089babf37d1859a78d2bba81a9eca92bfa15ba9709488eca6f4c5621fa"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraStartupIdentityRecoveryTest.kt",
+      "bytes": 10302,
+      "sha256": "24035a296b6ec874e305fb75262901058b5166d0602df1e1ca6309ddebe5db4d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraStartupWarmupTest.kt",
+      "bytes": 11447,
+      "sha256": "707f8991b5e86bc9aa91ddbf2bedb9940205176db37ac84b2b183bccd6f17357"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraStatelessEnvironmentRecoveryTest.kt",
+      "bytes": 17053,
+      "sha256": "1e5894630697cd54fab4d50bb19c9b84900d78be64e12661ad2f031b41af2cfa"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/ultrakernel/UltraKernelBtfCallerInstructionTest.kt",
+      "bytes": 7356,
+      "sha256": "3d9ad65e80ed9d435cbf083431a8074c2d496dee1421e107f79847138b976c5a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/ultrakernel/UltraKernelBtfColdFlushCallerTest.kt",
+      "bytes": 6650,
+      "sha256": "e44f2b169a954df7d866210ce77662b4b4fe5c28c74e9b42640c46d889f23415"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/ultrakernel/UltraKernelRecoveryRecordTest.kt",
+      "bytes": 12347,
+      "sha256": "a87920222d322dc4e1cca43f8048e05f62dfd94518f5444ba0dc08034d8ea546"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/ultrakernel/UltraSdkMigrationNamespaceTest.kt",
+      "bytes": 2312,
+      "sha256": "8f45b340eb4e70ba9a51b3dacb9c3caa3b13e9e3f4859c4dde770184ad2adff0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapRetryAwaitTest.kt",
+      "bytes": 4585,
+      "sha256": "b3eef28c31d741ca56c3556ea53bd343b5cf9d4547a7d3b5953e2b37d2e2a22c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapRetryStateTest.kt",
+      "bytes": 5555,
+      "sha256": "7739d95e4b725b09e8e6bb03fe116fe61887935990e5cf4dc1ff7a534b3ea64f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapThreadStartTest.kt",
+      "bytes": 1995,
+      "sha256": "84c07d42ea0958c72633e576e49002f2f4e121f35e71e0dab1fb7211e0fdc9b3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/AbsenceEvidenceTest.kt",
+      "bytes": 2663,
+      "sha256": "535bda76bb896370e0db89f8732940995f7e055b7c17831da2c0e8db360e5078"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentBootUnconfirmedRecoveryTest.kt",
+      "bytes": 6300,
+      "sha256": "aa7cf63e532d5df92a7e6c8507d13eade6f447441ab416b65b31e1a8fb7fdccb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentCurrentOwnerInstallationTest.kt",
+      "bytes": 15095,
+      "sha256": "618324265749558c0f56ba0cc061da7cd50c021d5243878dd4337a04f707be06"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentDetectionProjectionTest.kt",
+      "bytes": 4700,
+      "sha256": "7a696c26f38e19be368851308a14ff7ba3b9a516c3eecae89689f8b698e908d4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentFailureReasonTest.kt",
+      "bytes": 3456,
+      "sha256": "bbc0f18f697ee71d0daee30354fb42f663e115447d15ebaa5ad7b9f01ea0dc78"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentHomeHistoryTest.kt",
+      "bytes": 2242,
+      "sha256": "6927341a0685d7d6ef7e093f8b20d3f511602f53da6757bad4be07e4fe1a08be"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentInheritanceTest.kt",
+      "bytes": 16130,
+      "sha256": "f0aa871f4c54b910a24d45d7c4a04934a091e12c5c0d5f770d25a218b854d319"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentInstallationHistoryTest.kt",
+      "bytes": 4922,
+      "sha256": "6c521fd08b729a028be1b3042b97b4299f5c3cd7e0f066036050dae1650f8d16"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/ForeignKsuEnvironmentTest.kt",
+      "bytes": 8198,
+      "sha256": "fa071d1c31d9269130cbc439ad1cf9dd2241884de6f0be554ccc0287b3563e5c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/ModeDetectionRulesTest.kt",
+      "bytes": 10135,
+      "sha256": "3db957d228b1e765e80302273d51d7ea412d4c43282f66826cb9b7621bfd1878"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/ModeRecognitionMatrixTest.kt",
+      "bytes": 14432,
+      "sha256": "4b510bfdbc6161da40715e1dbd554c0c4d14fed5e96a5027404b619b15f36f4d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/NormalRebootRecognitionTest.kt",
+      "bytes": 11096,
+      "sha256": "d6c884a96723655e96d6c9647eb7524976f2e2dc4f3e36710e18568a2e5bbc9f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/probes/KsuProbeMappingTest.kt",
+      "bytes": 3239,
+      "sha256": "5d1f06cc16c90e68b5ef34cd07f16b7886021b2e5e73f49cc4d7a3ae84d68531"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/probes/UltraRootEvidenceWiringTest.kt",
+      "bytes": 7008,
+      "sha256": "a4b9769abf85ab1a6652c51cbb1eaf032908a71a2a37b16daf847268a21992b1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/SuReadinessTest.kt",
+      "bytes": 17761,
+      "sha256": "99d22b1b262edd8b91ac2a7c32563ef27373577ee2fb7c83b430dd755a65360f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/UltraEvidenceFirstTest.kt",
+      "bytes": 4571,
+      "sha256": "d9966cd5987d0a21cc7f7dbb03180061d89863659b285a148bcd0052a7d7a0a0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/UltraInstalledCarrierDetectionTest.kt",
+      "bytes": 4096,
+      "sha256": "404d7b64b3f5536d8a4ae05ffc7b0859211cc5a1a53738efd8f6760550cd9091"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/EnvironmentProbeRunnerTest.kt",
+      "bytes": 4535,
+      "sha256": "b4f2b622135a5397c4ffbf8b5dcff2ee09b3ea1e8fb630e4377cfdb0d97328db"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/ModeRuntimeDetectionTest.kt",
+      "bytes": 2246,
+      "sha256": "ee81d5cc6691b47862f226a77a175fd8bf8fc890fd513ff24f7ae8c740a4f318"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/ModeRuntimePageGateTest.kt",
+      "bytes": 4460,
+      "sha256": "5ffe77a9e9b5e5f1fc3774714590ba516fa3e1c662a60bb08a41e19cbfd2a69e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/inputs/manager/src/test/java/dev/maplesu/manager/workmode/TestFixtures.kt",
+      "bytes": 11148,
+      "sha256": "d6402c458ad317be24dbe541ab7783b67f0de00ee96d5dda671f9594e36c4832"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/junit.log",
+      "bytes": 2915,
+      "sha256": "1ea4b75fc8bcc6a5d9d942d53fe947a72647f16aa2621a1fc3ec268c0b6091d9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/k2.log",
+      "bytes": 5510,
+      "sha256": "7bc5a12fd9f505b540f430d9740e5b05e6d76b93cd72d97db73ca66b22389db4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/PLAN.json",
+      "bytes": 2677442,
+      "sha256": "81f76ab5408270452d02a01a4a0810b4295eeae040ee35729f45c2746c343b3a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/red-r1/RESULT.json",
+      "bytes": 1620,
+      "sha256": "78f942ba0c7f5e73f155dd9335a6b86ddec05ac1cd6d567bd172229f6ad8bf69"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/EXECUTOR.py.txt",
+      "bytes": 11162,
+      "sha256": "7450ab6d2b9c88810748f8c9c47f5c1dc08e4512a40638796e6bb97a5be42f32"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentPanel.kt",
+      "bytes": 17714,
+      "sha256": "541b6afa51e4cc67954941ef6b0df13ff79022387de828e9a92e1f7eb4b0512b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/BoundedPageRead.kt",
+      "bytes": 3899,
+      "sha256": "ccd828e6c7321711519937e20e4d6c38284cfbaf5715a87ace19d1710a8c0647"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentUpgrade.kt",
+      "bytes": 47480,
+      "sha256": "76682d9e33007896f5124eee72de248df386e9fdd3d70e3d2ad6ff0b5fffabc8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/inputs/manager/src/test/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentPanelSchedulingTest.kt",
+      "bytes": 6458,
+      "sha256": "9772a7a43d7235e6c7fe498f916bb123768d9daf784ccf060cbb580662a3a35e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/inputs/manager/src/test/java/dev/maplesu/manager/runtime/BoundedPageReadTest.kt",
+      "bytes": 6347,
+      "sha256": "bda6366dbf3961b0845a782d3b180cb439e56821bfbfdf1d3fd85952da51b4a1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/junit.log",
+      "bytes": 611,
+      "sha256": "093f46685107c2e9b5b6f5b36fc351b4d063f0bdffee494c661073d9ea31b8d7"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/k2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/PLAN.json",
+      "bytes": 2868951,
+      "sha256": "54fa95ae4beef19a45e26e1da67a2ddcd9b88821e066bd67b37b12cbe434ef46"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/ui-read-lifecycle-red-r1/RESULT.json",
+      "bytes": 1613,
+      "sha256": "7368b08407a0cced65055a323f23cf45736a057be173896c6a9449f8f0ea8076"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/EXECUTOR.py.txt",
+      "bytes": 14087,
+      "sha256": "616d3356c96d702073d3d443036178589ef33fb129ca10dd8cf5274aa9f9bf2d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/DirtyfragAttempt.java",
+      "bytes": 38926,
+      "sha256": "e5480cc1d4582b808ed5879eea36356c533cac71a3b57f48c9931f15169fb03c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/DirtyfragIpSecSession.java",
+      "bytes": 4953,
+      "sha256": "3f2c4067cffa2f2741d3b13c5bf522754ce58c42b587a3583c8f4eeafd465c90"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/GhostlockAttempt.java",
+      "bytes": 13020,
+      "sha256": "1df0757934e86b5a71c9933dc97501b2aa1e3ee75653628237de1bcaf6c189e9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/GhostlockProcessState.java",
+      "bytes": 880,
+      "sha256": "08cebde37b15e9b9de8597ef39348d1c1d994741550e2c7c3cb87e3087b7a37e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/GhostlockProfiles.java",
+      "bytes": 21563,
+      "sha256": "9f3a3562582b87d93c9cccdae009c8c0d7dcc11d067e9e414d66d48c788965be"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/GhostlockWire.java",
+      "bytes": 3113,
+      "sha256": "7bed9bc8825fa9030d1156e5d78a5411a9ba214de2973f55d96c35cf15a97f59"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/JailbreakArtifacts.java",
+      "bytes": 5558,
+      "sha256": "090baa789a5bff96f63b45147add79e65f8ab067c1bdc811b71f02006a2a7512"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/JailbreakTargets.java",
+      "bytes": 3731,
+      "sha256": "648d6111fb93aca22d915109cd7f2a92e750a8d438b495b94bff933a899b099d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/LeaseProtocol.java",
+      "bytes": 13791,
+      "sha256": "e379e6f7742f699f2fb623eba8a2aa5773ddcc6cffd7308a900727c771b5fd7d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/ProviderOutputReader.java",
+      "bytes": 1121,
+      "sha256": "ac341c241a9c91bb72982e3955343ca58e6eadde646f3334b112a3761f9845d4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/android/src/main/java/dev/maplesu/manager/jailbreak/RootShellLease.java",
+      "bytes": 15745,
+      "sha256": "b61d2f76719acd7746d2ce7f63ad8b638c64a9b97ee1273eae6fe3ccb8dd4156"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/BootImage.kt",
+      "bytes": 16887,
+      "sha256": "fc9ae1b85e61940f7b6240d09c8e9fb115e74f97818c007b73c58c147a8bb30f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/Btf.kt",
+      "bytes": 13986,
+      "sha256": "df4bcce2f5bb8b899b1e799c10b2aca4be4c83c853d92559335b6222b562e6eb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/ExtractionException.kt",
+      "bytes": 817,
+      "sha256": "d2f4b0ad0a5e51d2db675b300966de797358c894999f2f3b66eee64a781d4c09"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/GhostlockExtractionPipeline.kt",
+      "bytes": 19642,
+      "sha256": "01132c5457a36ba96ba349888ddd46e4f6ac9467b9f6260d7f26411075da206a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/GhostlockNativeExtractor.kt",
+      "bytes": 4234,
+      "sha256": "b79ba0a541ed739a0206b671a151b77a5527194a9a0fee7e77ffc0a6bc3a9d95"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/GhostlockOtaFlow.kt",
+      "bytes": 6796,
+      "sha256": "78f14f82491b6f43624935da7dd5822906407318f5a8efe3d75eace845e97b4f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/GhostlockProfileGate.kt",
+      "bytes": 2598,
+      "sha256": "e8d01e35d312e8f615bbd4a5f1ea70bdec628bf352cb2276aa055f73f1a35b0f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/GhostlockProfileStore.kt",
+      "bytes": 11124,
+      "sha256": "86496a6aa4254f20aefaef439857c2eac451ac9fcd5d6209882d98a6af582933"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/Kallsyms.kt",
+      "bytes": 3302,
+      "sha256": "899aabdb42820279a10396d258e22bfee8bc3df1e96e712749c0ab3f67e2c8e7"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/KallsymsRecovery.kt",
+      "bytes": 20374,
+      "sha256": "acfa20a4819311075071660d359037b92646ee77dfeb79410837b7f9e10b9e70"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/KernelImageExtractor.kt",
+      "bytes": 282,
+      "sha256": "5057be3f92c580a5967e64ccf9034287de965b51e770bf2adb6b1e72ac106a94"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/KernelLayout.kt",
+      "bytes": 19662,
+      "sha256": "9fdb3f855cac0c7844fee4e867416e2a7a0ed9ced5f0655719ea93982eb5ea8e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/LegacyOffsetsConverter.kt",
+      "bytes": 10932,
+      "sha256": "5e7c227d51ada158002a9958f9f0182d46866943c29410b39d9bbc49d3f8ed72"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/OtaPayloadExtractor.kt",
+      "bytes": 11079,
+      "sha256": "1a288c04b9e19ace696b61eea09d74fa17615a873fd0727935b828cfccb1bc39"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/PayloadBin.kt",
+      "bytes": 8726,
+      "sha256": "14ef337cf476358801c799ea630e44ebf717b0b34da6854151b32f4835288283"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/ProfileValidator.kt",
+      "bytes": 4253,
+      "sha256": "6659a3f57a27b237341b1eb959406d7d24b6ba88eb8965a88dee881623ff7539"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/RangeSource.kt",
+      "bytes": 7222,
+      "sha256": "e644050513a7231163e095fce526f39d77ed2c6b93c7a830169bee3497d6b1d6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/extractor/src/main/kotlin/dev/maplesu/ghostlock/extract/ZipArchive.kt",
+      "bytes": 9079,
+      "sha256": "46b95ef4d7b2e403dca365ebc5f63c0334929780b6384b9bee24d98ff73ce005"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/component/ComponentKind.kt",
+      "bytes": 1296,
+      "sha256": "656e74c22d6ce79e1cc65adc3882ac5bac9d46a11a49b112b536220827cdc3e1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/HoconSupport.kt",
+      "bytes": 7686,
+      "sha256": "68ee4fc1f8a182617efc04f05288cc6019f7a1458e6054d7c4e48485cb3e6feb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/NativeProfile.kt",
+      "bytes": 33634,
+      "sha256": "202f357349db06e3daf49b5bc5f1f53a1661068734616ad494a0b4fa404586d1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/profile/ProfileExporter.kt",
+      "bytes": 8424,
+      "sha256": "e71b1662aee68c18ec7f2ef63db65a4965b15270d0699fb5a429032661de353b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/profile/ProfileMerger.kt",
+      "bytes": 5081,
+      "sha256": "fa6a7036b7bc3c81f37cfbf9c12806f83ac04a606dc55dc80f08deae1fc5dd3e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/profile/ProfileModel.kt",
+      "bytes": 1047,
+      "sha256": "ae10f830048bae85c38b2c94c69b3c2f71dbf1e9e083ccfe672ff1e557215211"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/profile/ProfileResolver.kt",
+      "bytes": 6300,
+      "sha256": "d7992f98d587590b6b03653d14810f0e026ae19cbc671aa5b24c556693373ee0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/route/MulticastConfig.kt",
+      "bytes": 1719,
+      "sha256": "2afe990e0d32e800feb8c6416d4eb89f64aba57f0d6339f176b0f7ae3c008c22"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/route/RouteConfig.kt",
+      "bytes": 808,
+      "sha256": "48bca887e65b06555a3a659ae7439830d245060a19c04d3533e4eac767dc199c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/route/RouteKind.kt",
+      "bytes": 1049,
+      "sha256": "1c04441ccefbaa5819ed61e8db33775b460e275ed2ab56cecf8120de7c47367a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/route/SelectConfig.kt",
+      "bytes": 1602,
+      "sha256": "5c7b4befcc8fc9f811e1bfe2d41ef8a2bf916f35b80ed41d922d17c6ec2878ac"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/route/TcpConfig.kt",
+      "bytes": 1350,
+      "sha256": "83fe99a6d9dbe4121f9b866a466c31ea61c769e949b4d8f5f0f57c2af0d3cd69"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/ghostlock/profile-core/src/main/kotlin/com/ghostlock/app/data/ValueModel.kt",
+      "bytes": 2795,
+      "sha256": "640e3d7ad51f48fe2a3cfd23c5ae8fab0aeede229ff90852e4d4c4f5ce4562bd"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/core/KernelMap.kt",
+      "bytes": 3168,
+      "sha256": "1b65c7c92ddfa84d3f9a6a04cf0f4717500713f1465644cefc31ebbec3be89ca"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/core/KernelProfiles.kt",
+      "bytes": 17151,
+      "sha256": "c13449a82bc455ff7e98cc160b172ebee18dcfe4fa6c290ad755e4c28727ec1b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/core/KernelRelease.kt",
+      "bytes": 6951,
+      "sha256": "d592f3bbe601d96b08b718e6e28abc44d30c2814ecec4daf1c3f3d69ee442c6b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/core/Manager.kt",
+      "bytes": 7170,
+      "sha256": "e0732d15933a91c7cf1b5b5e4746999e314ab283af8620fe6d536a2caa671d39"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/core/Payload.kt",
+      "bytes": 8314,
+      "sha256": "7c4f5f636bcf82533b1d57a9b111c69adf51180ee527effb1d8fd495c11c71ef"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/core/Shell.kt",
+      "bytes": 720,
+      "sha256": "691fa9ad2b0a3bee316d9ff8f384339b399cf37b08bb871a6e0a96a7fd4d6ce9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/core/ShizukuShell.kt",
+      "bytes": 3902,
+      "sha256": "e7b79462f433097aa0d7a8de864f935274ca6e89849f7b9089cfd5ae10435851"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/flow/Device.kt",
+      "bytes": 5097,
+      "sha256": "1b2e5b8a102b5a49f511928b36eb89499f5b66643111886dd689b17c4f2466cd"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/flow/Kallsyms.kt",
+      "bytes": 2227,
+      "sha256": "34e79c07d75638c5e3b4c4d416f5b5de2faf8bf08052ecf66ed7adb593170604"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/flow/KRead.kt",
+      "bytes": 3856,
+      "sha256": "a8110899940d850b4951eb4e29c89cf40b302a27fa4dfed79cbd099ba1b4a9d3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/flow/Plant.kt",
+      "bytes": 1800,
+      "sha256": "009b559f52ee124d4e02dc03ed666b1622d5b4a46624607003aae780f10c9f2d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/jailbreak-providers/maplesu-93260/src/main/kotlin/me/yuki/fina/adbroot/flow/RootFlow.kt",
+      "bytes": 48034,
+      "sha256": "b7b797ad28deb83328c35ec0c5fc1ade23988f13ec6acd8342442fa8fee7f3de"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/ksu/java/dev/maplesu/manager/ksu/KsuNatives.kt",
+      "bytes": 8222,
+      "sha256": "6e00cfbc27020878b325436d5e05065e21440c6a82406337002b3f43b529a53e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/ksu/java/dev/maplesu/manager/ksu/KsuNativesBackend.kt",
+      "bytes": 6320,
+      "sha256": "59c6d13d5d33b287be9a19c114e89518ff52118d6c983b39557c99e462175acb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/KernelSUApplication.kt",
+      "bytes": 41374,
+      "sha256": "d1020700a45802c554b03038c94e9d2b6046b1c405286fa63f90af9732211313"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/screen/home/HomeMaterial.kt",
+      "bytes": 36432,
+      "sha256": "45ad0de591584f26de959e52c999995d2d0e57088cb6e0807ea00caa5b73c599"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/screen/home/HomeMiuix.kt",
+      "bytes": 56018,
+      "sha256": "54fa13c1df77e1d6068fa37cb40de49ef06732b778624d1fbd8db602e503f6a0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/screen/home/HomeThemeLayouts.kt",
+      "bytes": 18626,
+      "sha256": "af4f1636a1b8c2e2ae26e8a2413fdadb46ee42c6165ac5277ef296d72f625c11"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/screen/home/HomeUiState.kt",
+      "bytes": 24779,
+      "sha256": "0e17ae2c0b7b76c7d844080f9152c6732b4f3da3f7cf7f890108e3ce665e1de8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/SettingsMaterial.kt",
+      "bytes": 31730,
+      "sha256": "e4eb31ea11f61e0108034ab8d3ab36ee0cece2163132f127723cf956bf8d64bc"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/SettingsMiuix.kt",
+      "bytes": 32991,
+      "sha256": "85f02c121ad7651edd0d6347ceb48216aed09d9b3a788c3ec72849d634a7c820"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentInstallEligibility.kt",
+      "bytes": 654,
+      "sha256": "70ce584f17c9810486b0af8e73e9c51221e7ecb720fa961fbd1e4dd3da448e62"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentPanel.kt",
+      "bytes": 18403,
+      "sha256": "19b4049ef996fb1a79c76bb83321c83d87fcd9077e142ed04e27e25c66254d0b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentSettings.kt",
+      "bytes": 43796,
+      "sha256": "387750418a400123a084d802be92726821c127752c25dea3b764f89aea4cc0c5"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/com/maplesu/core/ui/viewmodel/HomeViewModel.kt",
+      "bytes": 44418,
+      "sha256": "6474a1a6f789a6f461838087fd3b62485cb109ec86d7adee7da3fb0084dc2a60"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/modules/compat/UltraModuleInstallTransaction.kt",
+      "bytes": 27550,
+      "sha256": "05783db95c2a8a6fc8c1389be748935036447b5219b1dcbc91aae1ba209a91e1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/BoundedPageRead.kt",
+      "bytes": 3899,
+      "sha256": "ccd828e6c7321711519937e20e4d6c38284cfbaf5715a87ace19d1710a8c0647"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/RootExecutionRouter.kt",
+      "bytes": 16940,
+      "sha256": "faa68fc72ccbf003636227ddd580fcc72bd0d13f7bf4fac85a99181dddb785a7"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/bridge/NativeBridge.java",
+      "bytes": 3828,
+      "sha256": "f0bf14cd6c23c397518b0012783632fac097cb52b509c9b8b3f9e35bcff3d725"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraAutoPair.kt",
+      "bytes": 3676,
+      "sha256": "d7b2f13eff9f0cfff7dc717367df96c2c973238228a84b4313f5520c255c2274"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraAutoSetupAttempt.kt",
+      "bytes": 3517,
+      "sha256": "eadcc30605617d1e6c89b5ca42706c36bc99d1ef982bd13e69124c2d4c3e8a32"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraBootAuthorizationRestore.kt",
+      "bytes": 8986,
+      "sha256": "bde822e92e88c59ec95469a103acc55313f7d50c91d948f4b4994d7effbec62d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentAutoSetup.kt",
+      "bytes": 11731,
+      "sha256": "4cdb391569e933995a83ab2b1df8e9020d25ec4f4ada30863e9b5035266d1d36"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentInstaller.kt",
+      "bytes": 19275,
+      "sha256": "188f31c04a9294fe215d8c21080acef5d83a4ca8fdd107ced336ea4f5044f7ca"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentProbe.kt",
+      "bytes": 19687,
+      "sha256": "dc3e959c4a55ee5511f828655f02f20b82a97e25002d01120ccf42e91406ff1b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentUpgrade.kt",
+      "bytes": 47799,
+      "sha256": "20513424de57bac7bba78284b9e11e479f4c2ab9dc76325dc5f2714647f90ecf"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraPolicyBackendDeployment.kt",
+      "bytes": 6715,
+      "sha256": "0027063154c010f70e2262b9aeaa64f5337fe7f8f97702c1bf150ad01167985a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraReceipt.kt",
+      "bytes": 10638,
+      "sha256": "e5dc8ed2bc13435498d4312cb82f855392f94f4928e4d8ee52255e32d6281503"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraRuntimeClient.kt",
+      "bytes": 29372,
+      "sha256": "dc7aab05640d3d401407aa2c22f2fa986e1545b4fee176e889afb336c931d169"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/boot/ModeBootstrap.kt",
+      "bytes": 25637,
+      "sha256": "69d2f40e35fff3d9101d039eec9200a221d44fdcb33297fc3c8ca0868ed809ca"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/boot/ModeBootstrapPipeline.kt",
+      "bytes": 10448,
+      "sha256": "90511b51145cd8b5bc8aa8cd04fd95a23deaf73cfc9521c0995e987a6e2469d1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/boot/ModeBootstrapRetryState.kt",
+      "bytes": 2073,
+      "sha256": "2a786c48799a76ee736d582dac351f12694bf4fbb4a083f65acee83b85b48bad"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/DetectionRules.kt",
+      "bytes": 7791,
+      "sha256": "ce65a1845c9d51410608eba2bea8fd35a0f54fd0ac599578e75faa5e98a65f1d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/EnvironmentCheckRunner.kt",
+      "bytes": 5353,
+      "sha256": "2382bf69a4343f6cfaa8c48e89dd52ab192125b76ba3cfac3b5497174243f9bb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/EnvironmentDetectionProjection.kt",
+      "bytes": 3461,
+      "sha256": "32c9e31622f527c13c06fa870d2ac992bf6914b6433c5e9804ceac0d89595dec"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/EnvironmentResolver.kt",
+      "bytes": 22255,
+      "sha256": "fd60c1e60b6c838a4f538794de391d78043ff7c1b28dce838fd74e4d000fb1a6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/ModeDetector.kt",
+      "bytes": 11274,
+      "sha256": "623bde5e3cebd8d69b5330e58ceaa4eff05514178002bd0a68bd4da74f0f52a0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/probes/EnvironmentProbesAdapter.kt",
+      "bytes": 14468,
+      "sha256": "06634a51c88c6a55d8ce18c7105ebc226526f2ee1860afd0d718f3c9e79c3741"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/probes/ForeignKsuProbe.kt",
+      "bytes": 6641,
+      "sha256": "c1187df84cb848961815a17d6e551021e897c6952218e0b6b3da44fc8d6becc7"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/probes/KsuKernelProbeAdapter.kt",
+      "bytes": 3510,
+      "sha256": "f71c81620181d50515617e08311f7a03656b77e97a21e6430a30526b5a8121b5"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/detect/probes/UltraEnvironmentAdapter.kt",
+      "bytes": 3413,
+      "sha256": "ebd5b3631dac31a0e872298b3ffc14806784f3022d3479d375d739a111d2828e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/EnvironmentProbeDeadline.kt",
+      "bytes": 3547,
+      "sha256": "3e910168ba89bad7e1854ebc3a437074bc53c7ebfce27a110c29827cb8ff3932"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/main/java/dev/maplesu/manager/workmode/ModeRuntime.kt",
+      "bytes": 11626,
+      "sha256": "c19fb7ad57ff360ca1c64541a761d6db7532dd49e18fa717e6f377a0da55cc98"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeActivationRefreshTest.kt",
+      "bytes": 3398,
+      "sha256": "dade2e633f77e9fc9175788863a3d3abc3f2ef0a7f178c3a5489b5b200dbae78"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeConfirmedAbsenceProjectionTest.kt",
+      "bytes": 5614,
+      "sha256": "45b63d024bdb2083528142e58d85a0befc759e0b7a08d705faf827341fe68aba"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeEnvironmentHealthProjectionTest.kt",
+      "bytes": 9099,
+      "sha256": "c3170de3519f6fe2ca41d7c43af5a0f79f68a823720abc4465507e8a67f2f9e0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeEnvironmentInheritanceDisplayTest.kt",
+      "bytes": 10477,
+      "sha256": "a690e8367a14d68803b5dc87e07ca95a6b181f698900bdabd6d9f740319d7dee"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeReadinessDisplayContractTest.kt",
+      "bytes": 12469,
+      "sha256": "cd1803649b304f704b9cf29a223667253b2f67da388b4525588f4f69f8d3f97e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeRuntimeRecognitionWiringTest.kt",
+      "bytes": 6875,
+      "sha256": "76f444098644f3dd5ad2e137b9396b4a8289003fdcd89fee63c3a182471e0485"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeSilentRefreshTest.kt",
+      "bytes": 13876,
+      "sha256": "b29dc282de348682c5ece7c39cdb9b802e552d56fc3c156ff257224e9f785c5a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeTabCacheDisplayTest.kt",
+      "bytes": 10844,
+      "sha256": "74eba3f72237e1df0e447129cf3d79c579c61c36a3b5b9f6fde6c1f8b58b8839"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeUiStateLiteHiddenNormalizationTest.kt",
+      "bytes": 3112,
+      "sha256": "0361d9c37eec8fce914f0979e290ab76b0aa5a5b4ef7434d682c0cabea56443a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeUiStateLiteStatusTest.kt",
+      "bytes": 7930,
+      "sha256": "37442768942f530f17798dc217b0cd85f42f6b76bbc841b671226cb04ed59b89"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/home/HomeUltraStatusRefreshTest.kt",
+      "bytes": 14679,
+      "sha256": "1ef2f0755c9e1a415a188d8c1ad04379644aae70c0350b5093163dc4e240d651"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentDiagnosticRedactionTest.kt",
+      "bytes": 2041,
+      "sha256": "695cdc2cd7128871138c2910b38555a9a80a016f1a77f6e50af1cae7a228999d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentInstallEligibilityTest.kt",
+      "bytes": 1960,
+      "sha256": "b0acf1d21fdaf76bf00b381ac48318318e07a6eb05fa50a820d3a723f5c40674"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentInstallFailureTest.kt",
+      "bytes": 11067,
+      "sha256": "a09265f8ae315a100b2e47b169a8e9bed228c87f70273143052e37fe0e868ed6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/screen/settings/UltraEnvironmentPanelSchedulingTest.kt",
+      "bytes": 6456,
+      "sha256": "733f73addc2688b7cdfe1d2bb5e06bf31a7eac9cdcb457b44c33060d5c0b4923"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/viewmodel/HomeRecoveryRefreshContractTest.kt",
+      "bytes": 8212,
+      "sha256": "1dc108b2b43d8e7d9b82301e2d783cb09ddcf25503fab1f7af709c01e6a5a649"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/viewmodel/HomeRefreshSingleFlightTest.kt",
+      "bytes": 5732,
+      "sha256": "9263c175bae8cb3063757f6e1ff79934f4fb4ba890eec465a08964b62bba6b1b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/viewmodel/HomeUltraStartupRoutingContractTest.kt",
+      "bytes": 1891,
+      "sha256": "f68010592e37527d717be6e5d9c7697206b28a9164b8f8946ebea57ea6a3078e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/com/maplesu/core/ui/webui/WebUiEnvironmentOptionsTest.kt",
+      "bytes": 11103,
+      "sha256": "4e090c73eb0860c23b52e81489a10019e8c8a1b4e9b40c45de7c5d5f9d06b8c1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/installer/UltraDirectInstallPolicyTest.kt",
+      "bytes": 4651,
+      "sha256": "e58dc507948246de5dc61287a5c1b5ef8ab125686e4545283bd42922677414e2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/litehidden/HomeLiteInstalledHintTest.kt",
+      "bytes": 16949,
+      "sha256": "bb619bc5e7b162f98ee6932d5f641c9dd1b8017c79bc7bb0da504808ac447d2f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/litehidden/LiteStartupStatusPolicyTest.kt",
+      "bytes": 11473,
+      "sha256": "2d4a582479b4e182828cf669057b47e3b9b1c5c1b2424c9f6b913b6133903177"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/BoundedPageReadTest.kt",
+      "bytes": 6254,
+      "sha256": "4b2f1ba9518d52e263470c679ed4755b70d2b3f8c577f28a4cde4d5f8e6cf8fd"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/ForegroundPageLoadTest.kt",
+      "bytes": 9323,
+      "sha256": "7a9f1cccb8bbabea112a858a0723bef2419425c4001a85351361a8f5c755f21b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/NativeReceiptCompatibilityTest.kt",
+      "bytes": 4557,
+      "sha256": "4702baeaaabc54d5b68265ae39f70d8b0c7bc77585322e980c23498f896e1825"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraAutoPairReadinessTest.kt",
+      "bytes": 5189,
+      "sha256": "039a3e452112acc27f23aa4d0312b29ae641caeb933803f7085d59d2b2688e05"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraAutoSetupAttemptTest.kt",
+      "bytes": 8842,
+      "sha256": "a1b8ea908eaa18889aab27c83c8b21e2cf1f74b757871823d1f400b8c2262b82"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentInstallReadinessWiringTest.kt",
+      "bytes": 3216,
+      "sha256": "2c70dfd98a0d43f19a91144ba133456314071816f9c52b2e7994fd02d64ec5a0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentUpgradeCancellationTest.kt",
+      "bytes": 1622,
+      "sha256": "bc4704815b8c04a49830eecfcd6705dc41cb08f8303110e203c5e4e2ba0c435a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentUpgradePolicyTest.kt",
+      "bytes": 6425,
+      "sha256": "d782e1ced996cf884ed6ba9b87a2fd2f04c90b69a4cf308d633b731731d34c2d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraIdleRecoveryAttemptTest.kt",
+      "bytes": 15267,
+      "sha256": "987c89b444c853ffe3b7bd8cd50546218b452b280906ccc54321f1dd36ec5e56"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraLegacyCredentialTest.kt",
+      "bytes": 2583,
+      "sha256": "2dfab6ba0ed4124ed1d10f88e57cdbbce24bafc1e5df2c8ca43688eb0a4b6e45"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraPolicyBackendDeploymentTest.kt",
+      "bytes": 9061,
+      "sha256": "9ac8af768a5ebef06559d49185a484a75a741a2fdf22e63fecc880639ec98829"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraPolicyToolsAdmissionTest.kt",
+      "bytes": 5976,
+      "sha256": "52d53f462cc1c35e79b5de11431f1d71689299e8943171e80ef0c19b854b2915"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraProbeAdmissionTest.kt",
+      "bytes": 10292,
+      "sha256": "5df90c262c9271dfc3f9b62692958ee5830c7fe5317928b6a55aa96fe42fdcaf"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraProbeProtectionTest.kt",
+      "bytes": 6324,
+      "sha256": "83f36952f5ef4ccb256045dfa83a035622d970bd2bf731d75d06acc6d09429a6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraProbeRecoveryTest.kt",
+      "bytes": 2727,
+      "sha256": "a1bf872ebcb667bd5e10dd5d0607cb322aa533b0ddacea1639292ef1a2470776"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraRecoveryFingerprintTest.kt",
+      "bytes": 5597,
+      "sha256": "d70a87cd42f5329417d25f174aa081cea0aeb45f142751e8446f98f9a4543f4d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraSdkBuildUpgradeTest.kt",
+      "bytes": 36139,
+      "sha256": "15aea75a9d26524360e1da8fab67ab4101350b84c25ff6adddaba45f83703978"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraSdkFullUpgradeTest.kt",
+      "bytes": 6194,
+      "sha256": "1aa4e1343fb2dc02e6ae8b4982d56e19c8824042f7e11aa6912d616ed3777063"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraSdkParallelismTest.kt",
+      "bytes": 7336,
+      "sha256": "1fb035f5b93c18e0e6955c6878bc65117a7db48e4636bcf62d5d142501a52654"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraStartupAutoActivationTest.kt",
+      "bytes": 4459,
+      "sha256": "372354089babf37d1859a78d2bba81a9eca92bfa15ba9709488eca6f4c5621fa"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraStartupIdentityRecoveryTest.kt",
+      "bytes": 10302,
+      "sha256": "24035a296b6ec874e305fb75262901058b5166d0602df1e1ca6309ddebe5db4d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraStartupWarmupTest.kt",
+      "bytes": 11447,
+      "sha256": "707f8991b5e86bc9aa91ddbf2bedb9940205176db37ac84b2b183bccd6f17357"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/runtime/ultra/UltraStatelessEnvironmentRecoveryTest.kt",
+      "bytes": 17053,
+      "sha256": "1e5894630697cd54fab4d50bb19c9b84900d78be64e12661ad2f031b41af2cfa"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/ultrakernel/UltraKernelBtfCallerInstructionTest.kt",
+      "bytes": 7356,
+      "sha256": "3d9ad65e80ed9d435cbf083431a8074c2d496dee1421e107f79847138b976c5a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/ultrakernel/UltraKernelBtfColdFlushCallerTest.kt",
+      "bytes": 6650,
+      "sha256": "e44f2b169a954df7d866210ce77662b4b4fe5c28c74e9b42640c46d889f23415"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/ultrakernel/UltraKernelRecoveryRecordTest.kt",
+      "bytes": 12347,
+      "sha256": "a87920222d322dc4e1cca43f8048e05f62dfd94518f5444ba0dc08034d8ea546"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/ultrakernel/UltraSdkMigrationNamespaceTest.kt",
+      "bytes": 2312,
+      "sha256": "8f45b340eb4e70ba9a51b3dacb9c3caa3b13e9e3f4859c4dde770184ad2adff0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapPipelineTest.kt",
+      "bytes": 12054,
+      "sha256": "d74de67d01e8731f55defa021101a5b1a3b28d781cb8a282fc3acdbb767a9c0b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapRetryAwaitTest.kt",
+      "bytes": 11373,
+      "sha256": "715d1da08f799891208d5548b74f658bfad649559ba63804252eb07b4efc0ebb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapRetryStateTest.kt",
+      "bytes": 6008,
+      "sha256": "4aeae32e6e4b6b97afc0c6498ba169a9fdaf9920087d397fc4fffa6770675171"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapRuntimeControlFlowTest.kt",
+      "bytes": 7431,
+      "sha256": "d265f591df2509377a39dcb18a64049b3ac19cbfa780d3b559ab536b72e8c01e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/boot/ModeBootstrapThreadStartTest.kt",
+      "bytes": 1995,
+      "sha256": "84c07d42ea0958c72633e576e49002f2f4e121f35e71e0dab1fb7211e0fdc9b3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/AbsenceEvidenceTest.kt",
+      "bytes": 2663,
+      "sha256": "535bda76bb896370e0db89f8732940995f7e055b7c17831da2c0e8db360e5078"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentBootUnconfirmedRecoveryTest.kt",
+      "bytes": 6300,
+      "sha256": "aa7cf63e532d5df92a7e6c8507d13eade6f447441ab416b65b31e1a8fb7fdccb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentCurrentOwnerInstallationTest.kt",
+      "bytes": 15095,
+      "sha256": "618324265749558c0f56ba0cc061da7cd50c021d5243878dd4337a04f707be06"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentDetectionProjectionTest.kt",
+      "bytes": 4234,
+      "sha256": "461392c19963d0b23acaf279d10a426b92371710c91180d65785ba19ba220702"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentFailureReasonTest.kt",
+      "bytes": 3456,
+      "sha256": "bbc0f18f697ee71d0daee30354fb42f663e115447d15ebaa5ad7b9f01ea0dc78"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentHomeHistoryTest.kt",
+      "bytes": 2242,
+      "sha256": "6927341a0685d7d6ef7e093f8b20d3f511602f53da6757bad4be07e4fe1a08be"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentInheritanceTest.kt",
+      "bytes": 16130,
+      "sha256": "f0aa871f4c54b910a24d45d7c4a04934a091e12c5c0d5f770d25a218b854d319"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/EnvironmentInstallationHistoryTest.kt",
+      "bytes": 4922,
+      "sha256": "6c521fd08b729a028be1b3042b97b4299f5c3cd7e0f066036050dae1650f8d16"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/ForeignKsuEnvironmentTest.kt",
+      "bytes": 8198,
+      "sha256": "fa071d1c31d9269130cbc439ad1cf9dd2241884de6f0be554ccc0287b3563e5c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/ModeDetectionRulesTest.kt",
+      "bytes": 10135,
+      "sha256": "3db957d228b1e765e80302273d51d7ea412d4c43282f66826cb9b7621bfd1878"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/ModeRecognitionMatrixTest.kt",
+      "bytes": 14432,
+      "sha256": "4b510bfdbc6161da40715e1dbd554c0c4d14fed5e96a5027404b619b15f36f4d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/NormalRebootRecognitionTest.kt",
+      "bytes": 11096,
+      "sha256": "d6c884a96723655e96d6c9647eb7524976f2e2dc4f3e36710e18568a2e5bbc9f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/probes/ForeignKsuProbeTest.kt",
+      "bytes": 1633,
+      "sha256": "4f5fa967f1d0c3fea0fcd8dfd78075ab3dd2a2dcb4555aedc56c164a727d548c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/probes/KsuProbeMappingTest.kt",
+      "bytes": 4338,
+      "sha256": "2a891a3bf604103b3c5c6237d50cbfb142951c2582362eb35105096979d22a3b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/probes/UltraRootEvidenceWiringTest.kt",
+      "bytes": 7008,
+      "sha256": "a4b9769abf85ab1a6652c51cbb1eaf032908a71a2a37b16daf847268a21992b1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/SuReadinessTest.kt",
+      "bytes": 17761,
+      "sha256": "99d22b1b262edd8b91ac2a7c32563ef27373577ee2fb7c83b430dd755a65360f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/UltraColdStartDetectorTest.kt",
+      "bytes": 17562,
+      "sha256": "3479e3f79586057237bb2a8cbc9097399debf8d66411810ccd532b59ac4b3deb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/UltraEvidenceFirstTest.kt",
+      "bytes": 4571,
+      "sha256": "d9966cd5987d0a21cc7f7dbb03180061d89863659b285a148bcd0052a7d7a0a0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/detect/UltraInstalledCarrierDetectionTest.kt",
+      "bytes": 4096,
+      "sha256": "404d7b64b3f5536d8a4ae05ffc7b0859211cc5a1a53738efd8f6760550cd9091"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/EnvironmentProbeRunnerTest.kt",
+      "bytes": 5738,
+      "sha256": "6597a35348bb3adbaacd210d59ee42a90dc30c247e148993e80e98da14755037"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/ModeRuntimeDetectionTest.kt",
+      "bytes": 2246,
+      "sha256": "ee81d5cc6691b47862f226a77a175fd8bf8fc890fd513ff24f7ae8c740a4f318"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/ModeRuntimePageGateTest.kt",
+      "bytes": 4460,
+      "sha256": "5ffe77a9e9b5e5f1fc3774714590ba516fa3e1c662a60bb08a41e19cbfd2a69e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/manager/src/test/java/dev/maplesu/manager/workmode/TestFixtures.kt",
+      "bytes": 11148,
+      "sha256": "d6402c458ad317be24dbe541ab7783b67f0de00ee96d5dda671f9594e36c4832"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/inputs/third_party/t3-sdk/src/main/java/t3sdk/T3Verify.java",
+      "bytes": 48121,
+      "sha256": "2f000c080d77a866f7e4b6ffcfbd90e4b3fa47b6418e9a8eed9763a83e68621c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/javac.log",
+      "bytes": 249,
+      "sha256": "d802977e0e9ff3d82473dd36dea0618710f2efa5a934897dc8fb4cd1fdc81e54"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/junit.log",
+      "bytes": 3065,
+      "sha256": "d50c63a947daaeaedc919fd5d89a9bdb5f06e234bf01b77b90ed258d2104a4f4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/k2.log",
+      "bytes": 10437,
+      "sha256": "821a3bdc91987155cae7b5d0f8d828f17379cf31602b0cb902f382a115fb54b9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/PLAN.json",
+      "bytes": 2992059,
+      "sha256": "bef0e179210cbfebf6c18ab563b8861649a52c86f6ccc5c4d3ddfefec0696b70"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/RESULT.json",
+      "bytes": 1996,
+      "sha256": "595e87cfb92a6abe6ff4eed5d67f0542c736b56797b9c192892e8d594a539249"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/green/compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/green/RESULT.json",
+      "bytes": 836,
+      "sha256": "55c8239a03325b10228d605df6c2e95ddb3a8b0a74811de0189b20a09276ed86"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/green/tests.log",
+      "bytes": 625,
+      "sha256": "a02d5445e435ee49f306a1651d415a9fdde616f99a94edc35ba9109917c7511c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/BUILD.json",
+      "bytes": 4093,
+      "sha256": "dfb78a581a060e625b6742ef749165719557903e36a4b4619f9504b67417e4bb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/compile.log",
+      "bytes": 833,
+      "sha256": "9b986c69d49f836686f57c16495819f60cd59814c40bf2526a24349e70847526"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/DeadlineHostSmoke.java",
+      "bytes": 2050,
+      "sha256": "d59bf954dbe1b4361f375316e1a1ff85b2aa5d3524fe47dad245b11e0a7cc806"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/DELIVERY.md",
+      "bytes": 2397,
+      "sha256": "4a52a9244173645c468ffc93fdc35b13e73d7946054a7622d219367b6baaefe4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/HOST-JNI-VERIFICATION.json",
+      "bytes": 2438,
+      "sha256": "2b43e22cd296dfb800f035babae58e1996e0fa289bb819822ac847ee4b82c0a8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/host_deadline_jni.cpp",
+      "bytes": 8924,
+      "sha256": "12e8bfeaae48394153b5d0014567ff4977dbe101ae214253741f6c9f72968c0f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/maplesu_ultra_bridge.dll",
+      "bytes": 585063,
+      "sha256": "90946fc687ad929fb318d4b5636252a07be4dbd1444635fb246b61f1782184b1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/NativeBridge.java",
+      "bytes": 3828,
+      "sha256": "f0bf14cd6c23c397518b0012783632fac097cb52b509c9b8b3f9e35bcff3d725"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/smoke-0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/smoke-1.log",
+      "bytes": 47,
+      "sha256": "44e416b918d864cb96845a95ef9ffbe5f3558c467a39d4762d4d62b77cb75b66"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/SOURCE-CLOSURE.json",
+      "bytes": 2609,
+      "sha256": "e3a01f8be2131bc6d45bddeefadd6bdbf135efe88e4c6c173160c05c6dde5d21"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/red/compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/red/RESULT.json",
+      "bytes": 837,
+      "sha256": "bbf11805280dc8c50bcb03179b13c7526623f972453f133d09146d5a914ea829"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/normal/red/tests.log",
+      "bytes": 625,
+      "sha256": "2b85818de7544baa2ca7bc3ef911ea076b4a194284e4b01bd5849f6a4a4e4bf1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-integrity-run.log",
+      "bytes": 736,
+      "sha256": "1b694fbb18d62fca08246eab5473e09704f0a092fb3ce3ca6ead7b852ee2cf91"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/CURRENT-STATUS-after.md",
+      "bytes": 17364,
+      "sha256": "f114f04fb1597d3d8799abdce28ee455f2332062ec86a5e3ee8495d1dbacbd6e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/CURRENT-STATUS-before.md",
+      "bytes": 2827,
+      "sha256": "86c9eeb4788207171ce8477916792df605cc1998126dcb80a59cb3be28986f9d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/ab/ab-initboot-history/VERIFIED-HISTORY.json",
+      "bytes": 53916,
+      "sha256": "a602336cf88ea70dbea820e90bc294b82e1a98ee1d5700f22295853a8964dbae"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-SDK-EXECUTION.json",
+      "bytes": 1343,
+      "sha256": "827ee54f627593865bb19646b8199f66334848b713d9a1758ec7f3f01fe466e9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-SOURCE-SNAPSHOT.json",
+      "bytes": 4802148,
+      "sha256": "af3f8e8fc45499eb151c9e5beff1ab94a7b11557f8f2a53abed90a38b16696df"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-online-r1/EXECUTION.json",
+      "bytes": 2204,
+      "sha256": "a54011f6c5826822105465e9d9669782265d37bd510b0e4eb1692630ec805171"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-online-r1/gradle.log",
+      "bytes": 46305,
+      "sha256": "cb96a7006d1b9581cead2ba9689d93e1e323f83d21e1ffe5fdae7a131cdf8fc5"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug/EXECUTION.json",
+      "bytes": 2221,
+      "sha256": "30e4d65b33b1acffd2497b763185f6e4d2cb770ca264cb13613150d50037610f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug/gradle.log",
+      "bytes": 29498,
+      "sha256": "830868605c7ad6647b09db970241923b3ae246b2231d512e3f3a03b9dd8852a8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-ADDITIONAL-INPUTS.json",
+      "bytes": 129681,
+      "sha256": "f903498c0f2396432cfc98603f994e48087e42abc819b90f9958f6f7d14d20c3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/SDK-STAGE-EXECUTION.json",
+      "bytes": 1974,
+      "sha256": "99318c344fb384452d41e942d35d03760cb6b8566767548bd758943765343c97"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/deadline-consumers/DELIVERY.md",
+      "bytes": 2981,
+      "sha256": "5e2b3d2b80f2052845e1eb4d70882e20b618bc1eb3c9f5f4aec644b11c938fa6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/deadline-consumers/freeze-r1/SOURCE-MANIFEST.json",
+      "bytes": 7023,
+      "sha256": "03fed3d06f53164bcc761aee758a95c086f1fcf8a973cb027102cae8e871593d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/deadline-consumers/green-r1/RESULT.json",
+      "bytes": 1421,
+      "sha256": "5913018ca99161a86d09848573028872b2fc50e5ddb89d117b47c1da0c6256a7"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/deadline-consumers/root-deadline-green-r1/RESULT.json",
+      "bytes": 1441,
+      "sha256": "8f1a228cb40b84014e8bd2eb6a9f94baf28e2454423ebe957ab67c15eca7e173"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/deadline/android-current-r1/RESULT.json",
+      "bytes": 2982,
+      "sha256": "d7ecc6f17374a342c277bc57c7443b18c9a2d7242478b90e5b3d5fc09e4ee3f5"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/deadline/native-final-r2/RESULT.json",
+      "bytes": 3584,
+      "sha256": "fe70e988d1cf8f71fe513706169c3db3e1ae6a3d7b91875b2979a0a171de7238"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/deadline/NDK-RESULT-LINEAGE.md",
+      "bytes": 742,
+      "sha256": "486eb7911691d8f58507d55e4a46f8ecc277da1b6e8dc85db3540631d18a930b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/identity-lifecycle/DELIVERY-r2.md",
+      "bytes": 6954,
+      "sha256": "1ef3e9615c997d9af4b1bfd594cbf3ad4166c4d791965196ef6226614e8065ac"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/identity-lifecycle/FROZEN-INPUTS-r2.json",
+      "bytes": 8220,
+      "sha256": "cd9821277bd9646d43cc02a3360b31ab73adaf5b074dbe220e75ceb780ba8f93"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/identity-lifecycle/health-detail-followup-r2/preparation-r1/INPUTS.json",
+      "bytes": 6825,
+      "sha256": "77db5e9105b37331083a6c7ee59630fac54892776371830d996a73c3613418f7"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/identity-lifecycle/health-detail-followup-r2/preparation-r1/PREPARATION.md",
+      "bytes": 13427,
+      "sha256": "d40e8e15e310fe7d45e9f93f598412b935300aa7e5e098902f1dd4e78be8bb21"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/identity-lifecycle/health-detail-followup-r2/reproduce.log",
+      "bytes": 332,
+      "sha256": "5db6397441b113c00640a84f03b1dc0caf5cb4ffca00b386713df0050732ef49"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/identity-lifecycle/health-detail-followup-r2/RESULT.json",
+      "bytes": 19798,
+      "sha256": "f68d26ba71e856467605e0cddbca050adc015e4b463ca30487ab6c1f4eb57abd"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/manager-regression/java-deadline-hostjni-r2/RESULT.json",
+      "bytes": 1806,
+      "sha256": "24e78579cd4075bda2bd6927d7c04ece3b7e5e41b7bd59089a6d35fc2395b4a6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/PLAN.json",
+      "bytes": 2992059,
+      "sha256": "bef0e179210cbfebf6c18ab563b8861649a52c86f6ccc5c4d3ddfefec0696b70"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/manager-regression/unified-current-r2/RESULT.json",
+      "bytes": 1996,
+      "sha256": "595e87cfb92a6abe6ff4eed5d67f0542c736b56797b9c192892e8d594a539249"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/normal/current-packaged-abi/RESULT.json",
+      "bytes": 736,
+      "sha256": "2791bff8a5c7f845afd44dab0aa0d37e909b4ec326dbefab969e2490235d8cfb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/normal/current-snapshot-final-compile/RESULT.json",
+      "bytes": 6230,
+      "sha256": "6b85f414b68b3e360e81d8f919d07fe3570560d0c854432c42837ec91ed84d5f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/normal/current-snapshot-final/RESULT.json",
+      "bytes": 1134,
+      "sha256": "70c28798e4c42a464872cd744afa723d09aaf9c6d4bf4bc20749add8b1432b2d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/HOST-JNI-VERIFICATION.json",
+      "bytes": 2438,
+      "sha256": "2b43e22cd296dfb800f035babae58e1996e0fa289bb819822ac847ee4b82c0a8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/normal/host-deadline-jni-r3/SOURCE-CLOSURE.json",
+      "bytes": 2609,
+      "sha256": "e3a01f8be2131bc6d45bddeefadd6bdbf135efe88e4c6c173160c05c6dde5d21"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/normal/payload-build/CURRENT-USERLAND-RECEIPT.json",
+      "bytes": 14574,
+      "sha256": "82264344292fb8dd0e7913b99df57a28ed148e33f12a11027503cf779956f027"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/normal/payload-build/DELIVERY.md",
+      "bytes": 4370,
+      "sha256": "8d150d7dd48bddd8cbdcc53e548c1c635a29d065e648ea62390336a3cc9c7258"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/normal/snapshot-patch-chain-final/RESULT.json",
+      "bytes": 657,
+      "sha256": "cc0cc6d14aac25967e01161a6ddaa12d93ccfad4566c6afb0f5dda6c614332be"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/root-return/android-workers-shared-stream/RESULT.json",
+      "bytes": 5475,
+      "sha256": "d96cb9e190ed6041787412dee7337d1aac85944f136b6b3afb523dcc40a9e74a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/root-return/DELIVERY.json",
+      "bytes": 7113,
+      "sha256": "cde4f544854cef4e893103ce6921b5ada854968e765f639e29c54697a0533526"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/root-return/helper-shared-ring-tls-green/RESULT.json",
+      "bytes": 11520,
+      "sha256": "140b40b1c9c7e23f6bd202fc6b3794a758c2dc9c61211bb988229963292cb72d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/root-return/helper-source-shared-stream-final/RESULT.json",
+      "bytes": 2944,
+      "sha256": "39c1109399ce90dbbef0d1072c139bc1b9d0f354b670088a984473b6d13f07e3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/root-return/helper-tls-deadline-green/RESULT.json",
+      "bytes": 11821,
+      "sha256": "27368e8ba92f8aafd780acf18a6cf184f4afa58caa8389a679247b0242cd2235"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/root-return/private-workers-shared-stream/SNAPSHOT.json",
+      "bytes": 1865,
+      "sha256": "709846ee1ab1c7af2af5701f81b808b1d80a4c1e1087cf8e5c02b593605e9899"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/root-return/probe-tls-deadline-green/RESULT.json",
+      "bytes": 13840,
+      "sha256": "ee515e945216e9e5f094acff70fd2a073ba83691747964e41ae922bd5419f942"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/root-return/raw-worker-tls-shared-stream-final/RESULT.json",
+      "bytes": 4145,
+      "sha256": "066a7ad7984a1c634a95691cb8ce52e6a5695be185b08c196137026cc60ae206"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.scratch/sdk-complete-repair-20261128/ui/androidtest-compile-r4/RESULT.json",
+      "bytes": 672,
+      "sha256": "786db5d720ff47c0fdf50ced172e69f4164faebd1f3a6278a90910b510c78997"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/.tmp/user-release-20261128-r3/initboot-device-r1/TRUE-BOOT-PREPARATION.log",
+      "bytes": 1461,
+      "sha256": "15ee87c9e6a6e7bfb56eb88561c3b3c70625fac78f2602d75e767a85a9cc697d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/docs/development/ultra-keyless-20261124/SDK-API-MIGRATION.md",
+      "bytes": 16346,
+      "sha256": "c34a5bf120402a7857617295c101b9e265a1ee5b264d85a1347ce6a455862553"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/docs/sdk-repair-20261128/execution-20261128/ab/AB-INITBOOT-HISTORY-20261128.md",
+      "bytes": 12330,
+      "sha256": "c97146f94ab234d99895f52f4a6a1a9a9bbc56a5ff0420f25c4cb27757c6e6bd"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/PLATFORM-STOP-AUDIT.json",
+      "bytes": 28154,
+      "sha256": "2b07b6e0613ddf2fbcee953cda01456dbcc2c0ddd6447a6e639332bd08ad3551"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/SUMMARY.json",
+      "bytes": 806,
+      "sha256": "4b94f90336e5c38de6df89cf3569f06c43465902fad9cce18a1af913d2bedf6e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/USER-STEERING-20261128.json",
+      "bytes": 7189,
+      "sha256": "3261ade5ba0d1ec5291eb81457a7e93b89a312a78c68a0a544e26d9ecb1e71f3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/docs/sdk-repair-20261128/execution-20261128/ui/UI-PAIRING-AUDIT-20261128.md",
+      "bytes": 9474,
+      "sha256": "4a51741f4615bc168742c60e2219b7957ed233b543d90aadc7e98e75b069bf3b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/external/6e90fa64d4c11c24/build-report.json",
+      "bytes": 29549937,
+      "sha256": "8aa46ef4662bb2e63e230c4de197a98d3a2485a72b95cffe7c46a80d1fe68ad1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r2-20261128T092742725400Z/references/external/78529d38cc70d019/member-gate.json",
+      "bytes": 857566,
+      "sha256": "b282cf7cf912131aae49e3ace70bdf23817db918c6ecd40ce22fe7fc43fe5372"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/CURRENT-STATUS-after.md",
+      "bytes": 27180,
+      "sha256": "d62bbbe77631b5d6d43ab3086463c64fa20011e8c6a0d67987ef53476dbb147c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/CURRENT-STATUS-before.md",
+      "bytes": 17364,
+      "sha256": "f114f04fb1597d3d8799abdce28ee455f2332062ec86a5e3ee8495d1dbacbd6e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_padding_capacity.py",
+      "bytes": 6893,
+      "sha256": "1e2b534e5b276b91381e0b1e59016c8e8e7c9684b04d94d91a7f7f876697a7ff"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_payload_capacity.py",
+      "bytes": 3092,
+      "sha256": "b9efb4aaa7868027ecf2ffa963c220f0e11872edc3eb28183b16f9d272b4c02b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PADDING-CAPACITY.json",
+      "bytes": 31263,
+      "sha256": "a177285b9b744ca0c588bc6bd3b63979b3229154275fd3c4a64671ab1e9381d8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PAYLOAD-CAPACITY.json",
+      "bytes": 3973,
+      "sha256": "f809205e32ac3845f8ec8228e2264f6680816fe68c7f109daecad6183fa18bfb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/RESULT.json",
+      "bytes": 94916,
+      "sha256": "66124399ae5913af46845c1daceeee12bf2222048c4fd55e3b4bdb405b31c34f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-APK-GRADLE-EXECUTION.json",
+      "bytes": 2705,
+      "sha256": "2df4bb38777a51d9f30eb9f51e5d31fbe4ef9b4565229441f270ec81dfe4c9aa"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-DELIVERY.json",
+      "bytes": 986,
+      "sha256": "fe9ae5c4ce3a37e6bdc1e4dcf57b8a3140f59409d281687c6a509c16541c1a3b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-SOURCE-SNAPSHOT.json",
+      "bytes": 4802148,
+      "sha256": "af3f8e8fc45499eb151c9e5beff1ab94a7b11557f8f2a53abed90a38b16696df"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-native-inputs-r1/EXECUTION.json",
+      "bytes": 2463,
+      "sha256": "c20cc83ef7bfddb8bb0a0ce8dac21cf2da8a7762344d99e059f889760644eb8a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-policy-inputs-r1/EXECUTION.json",
+      "bytes": 2705,
+      "sha256": "2df4bb38777a51d9f30eb9f51e5d31fbe4ef9b4565229441f270ec81dfe4c9aa"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebugAndroidTest-online-r1/EXECUTION.json",
+      "bytes": 2698,
+      "sha256": "4b51115bfe916f0a4890e4bcfee838a1911b01d43dfad38d882c977ea58a1df4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-ADDITIONAL-INPUTS.json",
+      "bytes": 129681,
+      "sha256": "f903498c0f2396432cfc98603f994e48087e42abc819b90f9958f6f7d14d20c3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-NATIVE-INPUTS-r1.json",
+      "bytes": 6614,
+      "sha256": "c8e26068de33a3191bf344ea197df5749b5f3822b56a23939fecabf28f6f5883"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-POLICY-INPUTS-r1.json",
+      "bytes": 715136,
+      "sha256": "13ff186d1e4add7566a05e9006d4ab02b697d6f2a4564e9cf86d340f6af3cbe2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/test-apk-audit-r1/RESULT.json",
+      "bytes": 3964,
+      "sha256": "69735fc1214e1e203daf8fd781009b18a867443a515147f37fa3ef0ba78107e9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/all-deltas-2099.jsonl",
+      "bytes": 982921,
+      "sha256": "a204f51fda3af9b55b79ffa0fc1921c39e8b0a34f8c5472c831870c6f81a8efb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/members-83.jsonl",
+      "bytes": 49123,
+      "sha256": "ec3457ce58da0bde74329c16e26f1b30755e54643d178b39e3f701eae7797872"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/REPORT.md",
+      "bytes": 9472,
+      "sha256": "27a938af1edd4e3925a228ccdcf9f3f3614ab05bf793027074dcaddb0e0c1e2f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/RESULT.json",
+      "bytes": 30312,
+      "sha256": "77524e933a45266efef03cc95cf4e8c01625166b5cb20c1b73ba7eb72e31e0d6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/sdk-migration-38.json",
+      "bytes": 95706,
+      "sha256": "d255f3ad18cac402b0eb04286ee6747ffd47cd9d400411fa408a6d21faf7a4c4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/t-missing-44.json",
+      "bytes": 114491,
+      "sha256": "d8b129d9e36cbfc3a54e1784233e40131f6b0574b1041bf5056d7efcafd86bd8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/publication-gate/REGISTRY-BOUNDARY-FOLLOWUP.md",
+      "bytes": 13590,
+      "sha256": "319d603bb4af0141596acfeb75bcf484006b3419be4be9117af449ae9e627e61"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/publication-gate/REGISTRY-BOUNDARY-SOURCES.json",
+      "bytes": 3133,
+      "sha256": "b67e3f9df02095da57ede86a2ab79a5e7731ad25f04fad65fa347da7a96007bf"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/ab/TRUE-BOOT-PADDING-CAPACITY-20261128.md",
+      "bytes": 7137,
+      "sha256": "00de7f43faaaf3f35379a5112c2d55461a52ee684ae1211e773b781c3b0436b2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/CHECKPOINT-EVIDENCE-r3.jsonl",
+      "bytes": 13995,
+      "sha256": "0d7240286f295c666bccf6887c2a5c0db562f97693a3e2d2e19a36f83ff0d5f3"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-REFERENCES-r2.json",
+      "bytes": 52613,
+      "sha256": "62135c1b4e7751c74dcc46345221cf4c423f3652afcffde4af7053bc61412a24"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/EVIDENCE-OVERLAY.jsonl",
+      "bytes": 79327,
+      "sha256": "452ebabcef80a35636adac066f72a61b7f848f6c9d87b1b3450ecee96faf4c12"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+      "bytes": 3235273,
+      "sha256": "de48fe03350b47cf17666d593a10e0214d6e50e1c89d380a2851f0ac13a7221f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/SUMMARY.json",
+      "bytes": 806,
+      "sha256": "5e35b666fc912dca4b9107a59224bfe2ad29e3d3aeaa3887f87b629409c3a4ec"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/PREPARATION.json",
+      "bytes": 15927,
+      "sha256": "f12c9794d4f60f1644bf885a4a5de8c7242babec18ceea7b58fbb077f459a6f8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_padding_capacity.py",
+      "bytes": 6893,
+      "sha256": "1e2b534e5b276b91381e0b1e59016c8e8e7c9684b04d94d91a7f7f876697a7ff"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_payload_capacity.py",
+      "bytes": 3092,
+      "sha256": "b9efb4aaa7868027ecf2ffa963c220f0e11872edc3eb28183b16f9d272b4c02b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PADDING-CAPACITY.json",
+      "bytes": 31263,
+      "sha256": "a177285b9b744ca0c588bc6bd3b63979b3229154275fd3c4a64671ab1e9381d8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PAYLOAD-CAPACITY.json",
+      "bytes": 3973,
+      "sha256": "f809205e32ac3845f8ec8228e2264f6680816fe68c7f109daecad6183fa18bfb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-native-inputs-r1/EXECUTION.json",
+      "bytes": 2463,
+      "sha256": "c20cc83ef7bfddb8bb0a0ce8dac21cf2da8a7762344d99e059f889760644eb8a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-native-inputs-r1/gradle.log",
+      "bytes": 99660,
+      "sha256": "0f04b628579e84fa80e8af663d10099c3ba12f320a43580b0444256cfb8d084a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-policy-inputs-r1/EXECUTION.json",
+      "bytes": 2587,
+      "sha256": "48207b670bc2181e37b1691ff63bc6cd001f6c36cf9dfcd4e2b93c48e0d99281"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-NATIVE-INPUTS-r1.json",
+      "bytes": 6614,
+      "sha256": "c8e26068de33a3191bf344ea197df5749b5f3822b56a23939fecabf28f6f5883"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-POLICY-INPUTS-r1.json",
+      "bytes": 715136,
+      "sha256": "13ff186d1e4add7566a05e9006d4ab02b697d6f2a4564e9cf86d340f6af3cbe2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/REPORT.md",
+      "bytes": 9472,
+      "sha256": "27a938af1edd4e3925a228ccdcf9f3f3614ab05bf793027074dcaddb0e0c1e2f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/RESULT.json",
+      "bytes": 30312,
+      "sha256": "77524e933a45266efef03cc95cf4e8c01625166b5cb20c1b73ba7eb72e31e0d6"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/sdk-migration-38.json",
+      "bytes": 95706,
+      "sha256": "d255f3ad18cac402b0eb04286ee6747ffd47cd9d400411fa408a6d21faf7a4c4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/after-settings-uid-logcat.stdout.txt",
+      "bytes": 8477,
+      "sha256": "e7e3528f5929bc728bb0dd2816b7033458432f241a2f3ac1911cb2db06f7bb3a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/at-five-seconds.png",
+      "bytes": 1491905,
+      "sha256": "c146856eeedb53877abf1fd94de65d5301b88eb6d53afe33916a283f2eb41ba9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/at-nine-seconds.png",
+      "bytes": 1490532,
+      "sha256": "6a64b906de0a62833150e050f8e145443d58910d59e4db11d5f906fd86917b0a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/b-health-banner.json",
+      "bytes": 10266,
+      "sha256": "be9936ec83d2541fe9f6e3441459ab96ecee69bf98cd4a96b036e39e66febb71"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/b-health-banner.png",
+      "bytes": 398356,
+      "sha256": "1eeb4c29ccd4bc4c641b5b8dc80f8922597c9cc94fd5f25edcc0312fca7044ed"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/b-return-home.json",
+      "bytes": 5571,
+      "sha256": "346ee03515c80f458428ab8f09e0633c4aa78e47efac3de4989ca01b1083cc7c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/b-return-home.png",
+      "bytes": 1473205,
+      "sha256": "15abcc4ec37c97593eafbfd0463301469ea9d9aa2111f71b2973c7aea07fa461"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/BASELINE-ASSESSMENT.json",
+      "bytes": 4431,
+      "sha256": "e4c838a7476881702ec04c197ef9313b3755642bde6bc02ac1b93267732ad0a2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/BASELINE.json",
+      "bytes": 159068,
+      "sha256": "dd274f929882473e1a7f041f24ed4da2671585c3fcb6364b0558999a3b0d5a08"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/before-package-details.stdout.txt",
+      "bytes": 25473,
+      "sha256": "1a7fa209752bcd6375b08e83414a76f6e8cb66828266da9ff8c170e35863d8c8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/before-uid.stdout.txt",
+      "bytes": 1085,
+      "sha256": "065e652cfe4f3b21a09a091f64d04aefaecedf63e3fe56d1feddf29ef665f170"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/candidate-signature.stdout.txt",
+      "bytes": 1034,
+      "sha256": "df81baf9eb26c8a17311fa1388ddf5d7731cfe6455af43c2ab4bea505cfa733e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/default-launch.stdout.txt",
+      "bytes": 215,
+      "sha256": "746b962f069e6e59302f3ed0854d56efb79f66c38c1cc1833414a60fbcbf8862"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/first-frame.png",
+      "bytes": 946425,
+      "sha256": "6477cf2b2ea060cc3f7a06f31feb2448c20fc8d56edab9e524ff7b30793a2b45"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/first-session-logcat.stdout.txt",
+      "bytes": 68471,
+      "sha256": "91d723624221af9b6bbc33ad2b1a485ca76d66a5fcc6c46024456339accaa8c5"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/first-session-video.stderr.txt",
+      "bytes": 93,
+      "sha256": "73a8634e73a742437a9217ffd3ca00edf853021c9f1b8318e1f8c7d87d9fc86d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/.scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/installation-and-first-session-logcat.stdout.txt",
+      "bytes": 81275,
+      "sha256": "0fd9b3e5ff0493dcf1c6275cb4ec8f1433416607feb919fe0c55e9d7d6c2e1e5"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/docs/sdk-repair-20261128/execution-20261128/ab/TRUE-BOOT-PADDING-CAPACITY-20261128.md",
+      "bytes": 7137,
+      "sha256": "00de7f43faaaf3f35379a5112c2d55461a52ee684ae1211e773b781c3b0436b2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-preparation-20261128T094254731747Z/references/docs/sdk-repair-20261128/execution-20261128/ab/TRUE-BOOT-PADDING-CAPACITY-20261128.sha256",
+      "bytes": 105,
+      "sha256": "b15fca90b1850661a826720b1f47b6d2d6e6622cf2fddf2a7bc907450acdabb9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/first-integrity-run.log",
+      "bytes": 982,
+      "sha256": "e668652a83d4377e1bd06dc899cd8b7267ab6b1425fda148862e6883eac62c0f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/control/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/control/stdout.log",
+      "bytes": 735,
+      "sha256": "eb997627e3eaadcb30c5a3b4f24e81d42b9a51b196acf46dbdd1043ab3e3af50"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/original-id-deleted-with-valid-transport/stderr.log",
+      "bytes": 468,
+      "sha256": "022c0d72b32e7cb5a458bdb855fb9fe31de8622076aa2df902fa286dca72a014"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/original-id-deleted-with-valid-transport/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/portable-bytes-tampered/stderr.log",
+      "bytes": 491,
+      "sha256": "c3322541673acb6f945818aa51ac10a4023686faa38ff2c596f364dde2cbc663"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/portable-bytes-tampered/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/RESULT.json",
+      "bytes": 8120,
+      "sha256": "addba1af33c9eeb6d762af5921358a97a17d6b5c60be78e317ea290cd5199692"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/title-tampered-with-valid-transport/stderr.log",
+      "bytes": 558,
+      "sha256": "23a3845bbc209bc94be294129041cdf3828a63db2c4fbb07290e81e82cdfd52e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/title-tampered-with-valid-transport/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/PLATFORM-STOP-THREAD-EXTRACT.json",
+      "bytes": 10176,
+      "sha256": "75a7f57fc44418812245cc3f3752c4d9900acd814c0842077103515ed2eae561"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/IDENTITY-DEFAULT-STARTUP-SOURCE-TRACE.json",
+      "bytes": 18492,
+      "sha256": "6695b9dd167642c94c1dd3baef3d3676e48266efb3839c755afd45943b086b61"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/ORIGINAL-R8-FLASH.json",
+      "bytes": 2895,
+      "sha256": "cceedb4a5f9cb65bd88b9c3e75c2faafbbca062f87e04bd08d504eaea7b825e1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/ORIGINAL-R8-PROBE-EXECUTION.json",
+      "bytes": 3744,
+      "sha256": "7372b09ca7d6e6ea13d7020e6ac93f44fd480d79bb12a058085bf28664ca7386"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/ORIGINAL-SUCCESSOR-PLATFORM-STOP.json",
+      "bytes": 1008,
+      "sha256": "ba7b4062e325ffdc70af87bf1a60c3866d7e1177f5857dc92168c4930733bedc"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/RECOVERY-20261127T182653Z.json",
+      "bytes": 5114,
+      "sha256": "426bcf8323db22992e9ff2fe512a64f7829d8507323a55e3d4efb238cc5a0148"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/AndroidManifest.xml",
+      "bytes": 13974,
+      "sha256": "f6789eafeb2c6e2525d015e79b8ae54542e85b976930dee38887fd571c5b62f2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/com/maplesu/core/KernelSUApplication.kt",
+      "bytes": 41374,
+      "sha256": "d1020700a45802c554b03038c94e9d2b6046b1c405286fa63f90af9732211313"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/com/maplesu/core/ui/viewmodel/HomeViewModel.kt",
+      "bytes": 44418,
+      "sha256": "6474a1a6f789a6f461838087fd3b62485cb109ec86d7adee7da3fb0084dc2a60"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/modules/ModuleToolDeployment.kt",
+      "bytes": 21471,
+      "sha256": "49eb8dcd1e8ebafc45c60e6662d235861dcec98b7251921b92871fb8fb7a0758"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/runtime/RuntimeBootReceiver.kt",
+      "bytes": 1599,
+      "sha256": "0f35610bdd4e4e41ff74474f58cd5ff983ecba077a8aa4289e6753f13bf1e9bb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraApplicationStartup.kt",
+      "bytes": 351,
+      "sha256": "49f4ee09d7dd1cc550e946a159ba327a3241e51c4ff99092ae119d990c21e45e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentAutoSetup.kt",
+      "bytes": 11731,
+      "sha256": "4cdb391569e933995a83ab2b1df8e9020d25ec4f4ada30863e9b5035266d1d36"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentInstaller.kt",
+      "bytes": 19275,
+      "sha256": "188f31c04a9294fe215d8c21080acef5d83a4ca8fdd107ced336ea4f5044f7ca"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentProbe.kt",
+      "bytes": 19687,
+      "sha256": "dc3e959c4a55ee5511f828655f02f20b82a97e25002d01120ccf42e91406ff1b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraIdentityRecovery.kt",
+      "bytes": 5747,
+      "sha256": "f9203d40092a82bd1867c8b72a7b42439421f493ebaded8823b157a9c5bfdf8b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraPolicyBackendDeployment.kt",
+      "bytes": 6715,
+      "sha256": "0027063154c010f70e2262b9aeaa64f5337fe7f8f97702c1bf150ad01167985a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraRuntimeClient.kt",
+      "bytes": 29372,
+      "sha256": "dc7aab05640d3d401407aa2c22f2fa986e1545b4fee176e889afb336c931d169"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraStartupWarmup.kt",
+      "bytes": 3174,
+      "sha256": "711fd88b7ac94665c5898cfbed9bcc177a1598734580d98257e2781b8a8ea2f2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/workmode/boot/ModeBootReceiver.kt",
+      "bytes": 2618,
+      "sha256": "06d287d2d8ad70ff859f07046b6c1f316760be2543639c7b71fa381fd4f89d4d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/manager/src/main/java/dev/maplesu/manager/workmode/boot/ModeBootstrap.kt",
+      "bytes": 25637,
+      "sha256": "69d2f40e35fff3d9101d039eec9200a221d44fdcb33297fc3c8ca0868ed809ca"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/runtime/maplesu-sdk/sdk/include/maplesu_storage_worker_private.h",
+      "bytes": 3912,
+      "sha256": "77ce748f13e88093812b8e98c80cf39d1c7b25083d1e0683969b163213788e7a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/runtime/maplesu-sdk/sdk/src/maplesu/install/bootstrap_state.cpp",
+      "bytes": 4537,
+      "sha256": "48d682786d05c5ecdcc464545aed7aa2c9d0ae6ed6ad3ddd731a481344c545cf"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/runtime/maplesu-sdk/sdk/src/maplesu/maplesu_environment_state.cpp",
+      "bytes": 107,
+      "sha256": "12986561b208659037f42d103f82b17a048be250c83a342788eaae318b71d456"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/runtime/maplesu-sdk/sdk/src/module/idx070/module_root.cpp",
+      "bytes": 28796,
+      "sha256": "4b1b81f9e4a917548d6d5b90e1096a2cfa86dc2436dde01776cd5c127c976335"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/runtime/ultra/boot/environment_state.cpp",
+      "bytes": 5246,
+      "sha256": "8b76374811eda4a65b214a7a65b883c75d7ec05474f7884510b0a6cc9b23ec3e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/runtime/ultra/bridge/manager_owner_identity.h",
+      "bytes": 5803,
+      "sha256": "92d74b07d5e93201eced5b6b5c2f3428de13896dbe4230e368794968a50ccf1b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/runtime/ultra/bridge/manager_owner_root_probe.cpp",
+      "bytes": 20822,
+      "sha256": "581f72607cc1588e27bdfa50189bcf05e0e8603096fe3c39a96c45cb4f4314d7"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/runtime/ultra/bridge/native_lib_ultra.cpp",
+      "bytes": 134617,
+      "sha256": "2caea184e947c1281b8adea1080bfc7b21380fc99a46bf36cbb36cc5c9d01c04"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/current-source-inputs/runtime/ultra/identity/kernel/manager_management.c",
+      "bytes": 187507,
+      "sha256": "ea6f66f7adc5d80d3e985923fbcbaadbf633cff9a188717422bb01a1d7057d71"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/PLATFORM-STOP-AUDIT.json",
+      "bytes": 28154,
+      "sha256": "2b07b6e0613ddf2fbcee953cda01456dbcc2c0ddd6447a6e639332bd08ad3551"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/source-audit-20261128T090125686797Z/PLATFORM-STOP-AUDIT.md",
+      "bytes": 3546,
+      "sha256": "68be40f7c2b2d5b0614d0d627f357e294a9b75a0acc1b1d8a8061cc96d5c5c25"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/platform-stop/SOURCE-BINDINGS.json",
+      "bytes": 2880,
+      "sha256": "a04e928f65101046e97e29e2cd9f97ca57b360445e0f1b2165ed0b328b6c84df"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095422362758Z/DELIVERY-MANIFEST.json",
+      "bytes": 152143,
+      "sha256": "1c25a9f580d773976d1e22379a7e89057fb57c9717eedb5c39f989a6103fcf16"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095422362758Z/EVIDENCE-OVERLAY.jsonl",
+      "bytes": 65332,
+      "sha256": "80c4f8925c22b89e206757da9569f6da53f1da006a04cf1ebed5e2c85b1083b4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095422362758Z/ID-INDEX.csv",
+      "bytes": 85610,
+      "sha256": "1bfd06938d777945d202340da98feea4a3403509873cb89135a6240ad23e57d1"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095422362758Z/REQUIREMENTS-EXECUTION.jsonl",
+      "bytes": 3162968,
+      "sha256": "f94cca298ea03c0991cbe6dc9cce6a5d2ff2354c7846e99b91a61266a855a27c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095422362758Z/SUMMARY.json",
+      "bytes": 806,
+      "sha256": "4b94f90336e5c38de6df89cf3569f06c43465902fad9cce18a1af913d2bedf6e"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095609719834Z/DELIVERY-MANIFEST.json",
+      "bytes": 152143,
+      "sha256": "1c25a9f580d773976d1e22379a7e89057fb57c9717eedb5c39f989a6103fcf16"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095609719834Z/EVIDENCE-OVERLAY.jsonl",
+      "bytes": 77409,
+      "sha256": "fc13375ea1b01fd584ab906a5135774cdeae0d77e201196331435381575d400d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095609719834Z/ID-INDEX.csv",
+      "bytes": 87136,
+      "sha256": "258edc423cded3619431b62d0fad2d55090829026e038fb4cff9963045885067"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095609719834Z/REQUIREMENTS-EXECUTION.jsonl",
+      "bytes": 3222161,
+      "sha256": "0968343f486a009ce29ef68a4ecf0c2fdb54c196ecf7d1aad07f3bc8e3911722"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/r3-evidence-before-20261128T095609719834Z/SUMMARY.json",
+      "bytes": 806,
+      "sha256": "fc793d8de356ed842301ed959a61277957c0f919efe2e167cc878b145a03a0f0"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/AUDIT-4001-8336-INDEX.md",
+      "bytes": 12510,
+      "sha256": "8516224f60a30024e665f491fd7e6c45e7fc11e2e6d99650fa8e6411777c63b5"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/AUDIT-4001-8336-RANGES.jsonl",
+      "bytes": 22841,
+      "sha256": "2e37f2516c9ddb8a6f4fc9997603731d39ce37f803f5ca1aabcfec1fbcb1ee50"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/AUDIT-4001-8336-READING-RECEIPT.json",
+      "bytes": 55220,
+      "sha256": "b895a907cdb0471272051370d91da6bd1cfeff47cf8b3d2fc39fd012e7fff2a8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/FINDINGS.md",
+      "bytes": 14540,
+      "sha256": "ec4d6a93f48407385350d2ef65f84ffb91d8c35ef016589f5803b277b3559d7a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/ORIGINAL-ENTRY-INDEX.json",
+      "bytes": 214175,
+      "sha256": "2908733007b9fe6990756fd797a6f32e50d3692ba7af99d2576d400822165432"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/READING-RECEIPT.json",
+      "bytes": 12360,
+      "sha256": "45a5aec0d750dc2bcb0ae74cfbcb4d7f4260ae20fe4416828c31187d4db478c2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/ACCEPTANCE-DETAIL-DELTA-original-reader-20261128.md",
+      "bytes": 10028,
+      "sha256": "1ab48ca18c457f376bfa3d5ab80ca5c7f3143bf299cf6680d47863ac37739718"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/ACCEPTANCE-FULL-READ-RECEIPT-original-reader-20261128.json",
+      "bytes": 6547,
+      "sha256": "c93d98009bea41889ddbd718067a0a392e577e2c09c5ae27596d8adebfa5d4d4"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/AUDIT-RANGE-DIFF-INDEX-original-reader-20261128.md",
+      "bytes": 5114,
+      "sha256": "fa4378c1b025faf03147c1f2e1c2987342c35d921f0e4e24e3ad85a9b56bab4b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/AUDIT-RANGE-FULL-READ-RECEIPT-original-reader-20261128.json",
+      "bytes": 7103,
+      "sha256": "6868e0741713240f9b6b74c44093365f6d3837bdcc5fe407f55737f160cb339d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/AUDIT-READ-CHECKPOINT-original-reader-20261128.json",
+      "bytes": 1850,
+      "sha256": "f4572d617504ac76832d1fb8191f948267ba47e91457ba0e0eab559d84b0c8fd"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/FULL-READ-RECEIPT-original-reader-20261128.json",
+      "bytes": 14967,
+      "sha256": "b57e74af9f636b1ca34a5383d8ff94f1aba9461fd4c62ed8aca2bba6300acd54"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/SUPPLEMENTAL-FULL-READ-RECEIPT-original-reader-20261128.json",
+      "bytes": 9472,
+      "sha256": "41fe2fe19128b88c4d6c797380fd29930003e3387257263646c56b3e0d82cd4a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/existing-root-vendor/compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/existing-root-vendor/RESULT.json",
+      "bytes": 4837,
+      "sha256": "8d25ef8dc8b9a0eee463119a70d751172abe1dc4c9659de745213163c3abbc40"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/existing-root-vendor/run.log",
+      "bytes": 65,
+      "sha256": "95de945a46414d53b237b7edc11302bea5f5c1201beaad6f4c8991aebf97ca4d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/green-shared-receipt/compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/green-shared-receipt/RESULT.json",
+      "bytes": 7083,
+      "sha256": "fa4fd0a69bc71dd017af5ac228d2d97f3983c117ca4812f1f74285e93314c8e2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/green-shared-receipt/run-0.log",
+      "bytes": 123,
+      "sha256": "26e02bbedfb840edd02e34b44f64343fa0fae523617ebc6a19f0ca544cb87a8b"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/green-shared-receipt/run-1.log",
+      "bytes": 123,
+      "sha256": "783261368dfae5921c3ccc94c582c48ca6d5c277e43a5eb306ffaa0d0ce50a4f"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/green-shared-receipt/run-2.log",
+      "bytes": 123,
+      "sha256": "f54d96b5916ef9967ddf489fd233e9eea95d9c4456ff5827b41332785a4003dc"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/green-shared-receipt/run-3.log",
+      "bytes": 123,
+      "sha256": "6b37d629be90beaae00ff171e59b442bd3925fee10495b57c1663708b3fae981"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/green-shared-receipt/run-4.log",
+      "bytes": 123,
+      "sha256": "4d52114e6a3fbc37c631fea0f88490c318f80ddcab3802d399e4c0c248ec77ea"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/green-shared-receipt/run-5.log",
+      "bytes": 125,
+      "sha256": "3fb07204e1bc290e14f4103986ba065cdb0435f95f09aa2b027ba54e87abc301"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/green-shared-receipt/run-6.log",
+      "bytes": 127,
+      "sha256": "023e350fb740cee7c8606d8f7f031fa040cd6fca89e70636a7ec416f08f675c8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/red-baseline/compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/red-baseline/RESULT.json",
+      "bytes": 7020,
+      "sha256": "b4ce04102f116be891f84b1e8058ecb8e70078f1830a728f3a2d7d3416ab605c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/red-baseline/run-0.log",
+      "bytes": 123,
+      "sha256": "79d34049b77210ef0de1f705c5654b5d241b6c87b8626cb31ea72efc14410822"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/red-baseline/run-1.log",
+      "bytes": 123,
+      "sha256": "fb53e0ceef144786d1a201bad2909c9cc930323939347ba1d96784a7b36d3771"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/red-baseline/run-2.log",
+      "bytes": 124,
+      "sha256": "56493ae49ccffbc9878113b35050b8683221a247b12d820c792f25d991169e81"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/red-baseline/run-3.log",
+      "bytes": 123,
+      "sha256": "c826f09eafa4c67347de6d1b72daa9ad5d897da9ec9aa632b0e0cc6f831d4b79"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/red-baseline/run-4.log",
+      "bytes": 520,
+      "sha256": "125a570652091d5d94fca337338e63a28864e63a9a53bc509d2e4452c34f4e53"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/red-baseline/run-5.log",
+      "bytes": 125,
+      "sha256": "f6ea0c3eb299d3327de1d326d88e2cef5672628a53ebb29ccfd5549a148f15ab"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/root-return/red-baseline/run-6.log",
+      "bytes": 127,
+      "sha256": "b676721c50c4acc68894deb3e72b4d5296a07e55d688291a710a1720d5e9877d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/at-five-seconds.png",
+      "bytes": 1491905,
+      "sha256": "c146856eeedb53877abf1fd94de65d5301b88eb6d53afe33916a283f2eb41ba9"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/at-nine-seconds.png",
+      "bytes": 1490532,
+      "sha256": "6a64b906de0a62833150e050f8e145443d58910d59e4db11d5f906fd86917b0a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/b-health-banner.json",
+      "bytes": 10266,
+      "sha256": "be9936ec83d2541fe9f6e3441459ab96ecee69bf98cd4a96b036e39e66febb71"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/b-return-home.json",
+      "bytes": 5571,
+      "sha256": "346ee03515c80f458428ab8f09e0633c4aa78e47efac3de4989ca01b1083cc7c"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/BASELINE-ASSESSMENT.json",
+      "bytes": 4431,
+      "sha256": "e4c838a7476881702ec04c197ef9313b3755642bde6bc02ac1b93267732ad0a2"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/BASELINE.json",
+      "bytes": 159068,
+      "sha256": "dd274f929882473e1a7f041f24ed4da2671585c3fcb6364b0558999a3b0d5a08"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/first-frame.png",
+      "bytes": 946425,
+      "sha256": "6477cf2b2ea060cc3f7a06f31feb2448c20fc8d56edab9e524ff7b30793a2b45"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/first-session-logcat.stdout.txt",
+      "bytes": 68471,
+      "sha256": "91d723624221af9b6bbc33ad2b1a485ca76d66a5fcc6c46024456339accaa8c5"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/at-five-seconds.png",
+      "bytes": 1454294,
+      "sha256": "17519b880254786830904c382ab13d02e980043ac1c57ce29a666c22a619fdaa"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/at-nine-seconds.png",
+      "bytes": 1452708,
+      "sha256": "26a5ca9c3ef7de7fb249cb56c4243337d85a88cb1bfdfeb1466f06b594b5cceb"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/FIRST-DEBUG-OBSERVATION.json",
+      "bytes": 5052,
+      "sha256": "0e4a194e047a3d0dc256515e9fb89e3f9f0f3632e300b8ead6943be70c71968a"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/first-frame.png",
+      "bytes": 521394,
+      "sha256": "dbd553c8d753da4d6a0ac750d1bee1529e44391ab80b067a6f3625bad1b2a21d"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/first-session-logcat.stdout.txt",
+      "bytes": 75951,
+      "sha256": "1cbc7f20642080c905b864c982ec8bf72cdc40fe1c8fb117b9529ca2a22193a8"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/INSTALL.json",
+      "bytes": 39762,
+      "sha256": "6dbf3e96ea48d593f7ce7c0737732caee451936cf962085ecb146bcaf46d0a32"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/installation-and-first-session-logcat.stdout.txt",
+      "bytes": 90001,
+      "sha256": "27e82d1b6a57a20802934495aa26f2de8a222aa5c447a195abb5810fc24c9a30"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/LAUNCH.json",
+      "bytes": 174977,
+      "sha256": "bcb8e3e547d6f4d1bcafcc71f08d6e4f736be9ce9d7467b519862f37110f7668"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/CURRENT-STATUS.md",
+      "bytes": 27180,
+      "sha256": "d62bbbe77631b5d6d43ab3086463c64fa20011e8c6a0d67987ef53476dbb147c"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/ab/TRUE-BOOT-PADDING-CAPACITY-20261128.md",
+      "bytes": 7137,
+      "sha256": "00de7f43faaaf3f35379a5112c2d55461a52ee684ae1211e773b781c3b0436b2"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/add_checkpoint_evidence_r3.py",
+      "bytes": 8782,
+      "sha256": "e33dd240c0fc2112ab62568e82ff06534bd1dea6d0badff9f6d1ef10b9317677"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/append_current_status_r2.py",
+      "bytes": 23770,
+      "sha256": "23bfb746d78832671011cd7ae17aa53b4bccdcb73e8f6140fc893c4f5d1a2451"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/append_current_status_r3.py",
+      "bytes": 15806,
+      "sha256": "57c4bb5aaeebdb3afebe1cc59e74216234dc1297c24caff5b06e2cd2df8f09f3"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/APPLICABILITY-RULES.json",
+      "bytes": 32849,
+      "sha256": "66d351528e209c04bcade8fd4138f93f78f77ea27152fe9b13134e8e3f8c4c05"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/build_ledger.py",
+      "bytes": 16016,
+      "sha256": "e9757306a08142421c9c46a4b24738da0e2ce4dc9d844c7cc06d1f22fa1389e5"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/build_platform_stop_audit.py",
+      "bytes": 16963,
+      "sha256": "8059e9982b44238ef3e4027c9a80d5ad00f882da7d1002df190750d81ac3f14c"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/build_reading_coverage.py",
+      "bytes": 7698,
+      "sha256": "bd42e5460b94109bbf382d188aeb8a32e8d28172346c28cfc7b0f9190121f50c"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CHECKPOINT-EVIDENCE-r3.jsonl",
+      "bytes": 13995,
+      "sha256": "0d7240286f295c666bccf6887c2a5c0db562f97693a3e2d2e19a36f83ff0d5f3"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/collect_current_evidence.py",
+      "bytes": 8259,
+      "sha256": "cb7db4242de6b16c8484401b0c8be772833d00ddc4b8d7cf1954e48865ba9329"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/collect_current_status_r3_inputs.py",
+      "bytes": 6842,
+      "sha256": "b61429727f7681b2d45e98a56017cae01d74edaf8d52e6f58bc24dda2a9679b0"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-r2.diff",
+      "bytes": 15371,
+      "sha256": "a8106239116cb31e35088bfda8f08ffb678ec4a47a252a89070bb9679d952a8d"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-r3.diff",
+      "bytes": 10790,
+      "sha256": "f7c1894b0054cdd4303ebc10a850d02aa2da1b125377c11f0a2c642508199ff8"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-REFERENCES-r2.json",
+      "bytes": 52613,
+      "sha256": "62135c1b4e7751c74dcc46345221cf4c423f3652afcffde4af7053bc61412a24"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-REFERENCES-r3.json",
+      "bytes": 25396,
+      "sha256": "78f9ba75ad93cb00af141f3994b1fb6376631398872488900492c66d3f3d6004"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-VALIDATION-r2.json",
+      "bytes": 571,
+      "sha256": "853ef3103785292f95a2b6376aedcd9927e7e4d7cef2dae726ffc7a7ac9b291c"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-VALIDATION-r3.json",
+      "bytes": 646,
+      "sha256": "716ace300a990453b17b1db6e07d696e10ce832805b8ac305a042a10eec8c618"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/EVIDENCE-OVERLAY.jsonl",
+      "bytes": 79327,
+      "sha256": "452ebabcef80a35636adac066f72a61b7f848f6c9d87b1b3450ecee96faf4c12"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/freeze_delivery_manifest.py",
+      "bytes": 6174,
+      "sha256": "5a4982e692e28d314a8788947cf85853c67ad2b93d0b11b791e71494394f9067"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/ID-INDEX.csv",
+      "bytes": 87446,
+      "sha256": "b0d727b9ee7c7f7f4d7442221211b2e78839eba066cff6da04f5ef9cc67ca0dd"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/INPUT-INTEGRITY-FAILURE.json",
+      "bytes": 881,
+      "sha256": "65379e2eb540b70843da4e54f2318cc48ddd405cc9f0defa5f6a182a2985122b"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/INPUT-INTEGRITY.json",
+      "bytes": 101927,
+      "sha256": "f35f8023b6ba655c525fad20cb2db13fdd2186febf0e94f0ecd7fa2a130d0f56"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/INPUT-SOURCE-VARIANTS.json",
+      "bytes": 14081,
+      "sha256": "adfca55e0d33d1367c2e1328632a295381462693a171d6098d0c17eac0099bcc"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/INTEGRITY-VALIDATION.json",
+      "bytes": 344,
+      "sha256": "da9a0931494c854b2689dcfb7b4d80f4efb4c14f01bf9a6c5239f3b0ade51c1d"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/PLATFORM-STOP-AUDIT.json",
+      "bytes": 28154,
+      "sha256": "2b07b6e0613ddf2fbcee953cda01456dbcc2c0ddd6447a6e639332bd08ad3551"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/PLATFORM-STOP-AUDIT.md",
+      "bytes": 3546,
+      "sha256": "68be40f7c2b2d5b0614d0d627f357e294a9b75a0acc1b1d8a8061cc96d5c5c25"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/READING-COVERAGE.json",
+      "bytes": 18499,
+      "sha256": "c7fff2e2bec3a7919be257048b995ea650e42ffb318aced59298453cf4d3e4b1"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/README.md",
+      "bytes": 8091,
+      "sha256": "3d09dc8b561cc91ad98b3f29a249c8e105433483876505c81af3b086b682b919"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+      "bytes": 3235273,
+      "sha256": "de48fe03350b47cf17666d593a10e0214d6e50e1c89d380a2851f0ac13a7221f"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/SUMMARY.json",
+      "bytes": 806,
+      "sha256": "5e35b666fc912dca4b9107a59224bfe2ad29e3d3aeaa3887f87b629409c3a4ec"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/UI-ORIGINAL-ID-ANCHORS.json",
+      "bytes": 20852,
+      "sha256": "2b147b41a7fb71bf3486fb4588c5340d920ff14b5f62d42a952985ea66f1bb3d"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/USER-STEERING-20261128.json",
+      "bytes": 7189,
+      "sha256": "3261ade5ba0d1ec5291eb81457a7e93b89a312a78c68a0a544e26d9ecb1e71f3"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/validate_current_status_r2.py",
+      "bytes": 3343,
+      "sha256": "8b8f3e0405e6b0dd3647270cf8e094bf480f40f895b9fce3332224d56134ea50"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/validate_current_status_r3.py",
+      "bytes": 4113,
+      "sha256": "705f3beff6e64367675905b69746c7e9df3c3589883381601dc85b571608f252"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/validate_ledger_integrity.py",
+      "bytes": 6706,
+      "sha256": "21a70213208ef83e33692756aed2f24e8020484da75af7f473f465028040c42f"
+    }
+  ],
+  "matrixOriginalSources": [
+    {
+      "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+      "bytes": 218872,
+      "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+    },
+    {
+      "path": "docs/SDK-REFACTOR-REGRESSION-SUPPLEMENT.md",
+      "bytes": 23495,
+      "sha256": "207c06ba8b5c4468b0520c31361273faa32c7ff1917cb67502d08213be0cfefc"
+    },
+    {
+      "path": "docs/parallel/2026-11-17/evidence/mainline-integration/requirement-source-audit/AUDIT.md",
+      "bytes": 778880,
+      "sha256": "035b4b6405c193dfd98f1920e842b8875fbcbe7711fe0eaeb1d4d0d30f84a5c3"
+    }
+  ],
+  "portableInputFiles": [
+    {
+      "path": "docs/sdk-repair-20261128/inputs/SDK-REFACTOR-REQUIREMENTS.md",
+      "bytes": 218872,
+      "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19",
+      "expectedBytes": 218872,
+      "expectedSha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/SDK-REFACTOR-PROGRESS.md",
+      "bytes": 263035,
+      "sha256": "bc9b643a60b6a37db02754534a2ca1b3317bcfbb85b3716363357a0b6cdfef46",
+      "expectedBytes": 263035,
+      "expectedSha256": "bc9b643a60b6a37db02754534a2ca1b3317bcfbb85b3716363357a0b6cdfef46",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/DEVELOPMENT-MATRIX.json",
+      "bytes": 1114639,
+      "sha256": "5d15d3c940fae47aa6fb46cd09a315a4131604396edd441597b14c82a4414cb2",
+      "expectedBytes": 1114639,
+      "expectedSha256": "5d15d3c940fae47aa6fb46cd09a315a4131604396edd441597b14c82a4414cb2",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/KEYLESS-DEVELOPMENT.md",
+      "bytes": 45862,
+      "sha256": "eabd44ebb0e4b86bd4113614c3f41195d4d23f93e1882e89048a2cd642e07771",
+      "expectedBytes": 45862,
+      "expectedSha256": "eabd44ebb0e4b86bd4113614c3f41195d4d23f93e1882e89048a2cd642e07771",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/ACCEPTANCE.csv",
+      "bytes": 30780,
+      "sha256": "99cdab0d871bea92a5fd6541e9e7d28d0bba38964cee1b6b3d2499c26145635d",
+      "expectedBytes": 30780,
+      "expectedSha256": "99cdab0d871bea92a5fd6541e9e7d28d0bba38964cee1b6b3d2499c26145635d",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FEEDBACK-ISSUES.md",
+      "bytes": 63640,
+      "sha256": "c2fd95238902d8bf75b71ce17f2aba7b45225cf638fc4dbdb2310b211487ee7a",
+      "expectedBytes": 63640,
+      "expectedSha256": "c2fd95238902d8bf75b71ce17f2aba7b45225cf638fc4dbdb2310b211487ee7a",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FEEDBACK-ACTION.md",
+      "bytes": 18504,
+      "sha256": "8d1df8486253b168cc03f54328c2cbe8e75204c3a0144ba2befba04b80033397",
+      "expectedBytes": 18504,
+      "expectedSha256": "8d1df8486253b168cc03f54328c2cbe8e75204c3a0144ba2befba04b80033397",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/REQUIREMENTS-LEDGER.jsonl",
+      "bytes": 1092758,
+      "sha256": "9cf968f8767c86ef9d32abab2de998a30c313f5d54cccfe1d4abce13e6468ef8",
+      "expectedBytes": 1092758,
+      "expectedSha256": "9cf968f8767c86ef9d32abab2de998a30c313f5d54cccfe1d4abce13e6468ef8",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/ORIGINAL-ID-CHECKS.json",
+      "bytes": 18801,
+      "sha256": "3fd46e35ad179ea034f76b0c2ddb62bf831cc87caff2e71106b2f4a5b6a1fae2",
+      "expectedBytes": 18801,
+      "expectedSha256": "3fd46e35ad179ea034f76b0c2ddb62bf831cc87caff2e71106b2f4a5b6a1fae2",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/ORIGINAL-HASH-COVERAGE.json",
+      "bytes": 24401,
+      "sha256": "c936642c7b25522ea2c39ec5bd3312f017830d9b96de3e9a2e52db10157bbd4e",
+      "expectedBytes": 24401,
+      "expectedSha256": "c936642c7b25522ea2c39ec5bd3312f017830d9b96de3e9a2e52db10157bbd4e",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/ORIGINAL-ID-SCOPE-MAP.json",
+      "bytes": 9890,
+      "sha256": "1053f9e3798053ba7ba3d9e4b3328cf4a7c1408aa3a2c8e0af9dad9723eff189",
+      "expectedBytes": 9890,
+      "expectedSha256": "1053f9e3798053ba7ba3d9e4b3328cf4a7c1408aa3a2c8e0af9dad9723eff189",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/CONTINUOUS-CONDITIONS.json",
+      "bytes": 82503,
+      "sha256": "a4a3ed5cd917262cb209553252ed2f4d8fe0a80270494a3b03a7c5cd6158c7c6",
+      "expectedBytes": 82503,
+      "expectedSha256": "a4a3ed5cd917262cb209553252ed2f4d8fe0a80270494a3b03a7c5cd6158c7c6",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FEEDBACK-ORIGINAL.json",
+      "bytes": 29436,
+      "sha256": "f2f60b80429660f72e9e3363d0dfbde168f445db86dce74d2c7f5994b517ba8c",
+      "expectedBytes": 29436,
+      "expectedSha256": "f2f60b80429660f72e9e3363d0dfbde168f445db86dce74d2c7f5994b517ba8c",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/KPATCH-NEXT-FUNCTION-MATRIX.json",
+      "bytes": 56417,
+      "sha256": "9399d8c97b19e6e8280797f2bf36d781921161daea7112774337b9c28c884145",
+      "expectedBytes": 56417,
+      "expectedSha256": "9399d8c97b19e6e8280797f2bf36d781921161daea7112774337b9c28c884145",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/REQUIREMENT-SOURCE-AUDIT.json",
+      "bytes": 1225480,
+      "sha256": "294d3067a712f0405bb1d8db0dbb3f0bbb7262a6e68e870dab8b731e0ad7f378",
+      "expectedBytes": 1225480,
+      "expectedSha256": "294d3067a712f0405bb1d8db0dbb3f0bbb7262a6e68e870dab8b731e0ad7f378",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FINAL-REQUIREMENTS-REVIEW.md",
+      "bytes": 7760,
+      "sha256": "3651cb95eeec9bef34c7337e66c65f651f52e0e6ccb525a2f9d997e61614efab",
+      "expectedBytes": 7760,
+      "expectedSha256": "3651cb95eeec9bef34c7337e66c65f651f52e0e6ccb525a2f9d997e61614efab",
+      "matchesPortableInput": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FINAL-REQUIREMENTS-REVIEW.json",
+      "bytes": 129161,
+      "sha256": "3b248060de1918c049ac536a0c71c9ea1cc432db82e600644a4e988f10770662",
+      "expectedBytes": 129161,
+      "expectedSha256": "3b248060de1918c049ac536a0c71c9ea1cc432db82e600644a4e988f10770662",
+      "matchesPortableInput": true
+    }
+  ],
+  "summary": {
+    "schema": "maplesu-repair-execution-overlay/1",
+    "date": "2026-11-28",
+    "rows": 465,
+    "axisCounts": {
+      "requirements": 119,
+      "feedback": 90,
+      "acceptance": 142,
+      "kpatchNextFunctions": 50,
+      "constraints": 20,
+      "conditionGroups": 20,
+      "additionalConditions": 12,
+      "currentWork": 12
+    },
+    "original80": 80,
+    "continuousIncludedIn465": 64,
+    "fullOriginalItemsAcceptedThisRun": 0,
+    "fullOriginalStatusCounts": {
+      "NOT_RUN": 465
+    },
+    "scopedEvidenceRecords": 21,
+    "inputIntegrity": "17 portable input hashes and all ordered IDs verified; seven direct-comparison source variants explicitly retained and independently explained",
+    "productOrDevicePassInferred": false,
+    "platformStop": "2026-11-27T18:15:46Z; blocked authorization/SELinux action is not re-submitted."
+  },
+  "fullTextCoverage": "READING-COVERAGE.json",
+  "platformStopAudit": "PLATFORM-STOP-AUDIT.json",
+  "currentStatusCheckpoint": "CURRENT-STATUS-REFERENCES-r3.json",
+  "priorCurrentStatusCheckpoints": [
+    "CURRENT-STATUS-REFERENCES-r2.json"
+  ],
+  "historicalDigestGapCount": 32,
+  "sourceVariantCount": 7,
+  "residuals": [
+    "32 declared historical raw-record digests remain preserved but not independently rederived.",
+    "Historical 5.2.0 normal production boot A has strengthened original artifact and five-read binding; its original APK file, fullUID, complete firmware pairing and all original feature acceptance remain gaps.",
+    "Scoped host receipts do not qualify complete original requirements, formal SDK/APK, actual boot, device UI or latency acceptance.",
+    "Shared production inputs continue to change; rerun build_ledger.py to refresh per-receipt source drift before using this snapshot."
+  ],
+  "qualifiesFullOriginalItem": false,
+  "platformStopPreserved": "2026-11-27T18:15:46Z"
+}

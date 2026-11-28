@@ -1,0 +1,836 @@
+{
+  "dimensions": {
+    "carrier": {
+      "values": [
+        "boot",
+        "init_boot-only",
+        "boot+init_boot-paired"
+      ],
+      "rule": "boot具有实际内核；init_boot-only按自身ramdisk及已实现的同代内核桥生产，不把配对写boot设成通用前提。配对仅用于明确迁移/恢复写集合。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/installer/InstallTargetPartition.kt",
+        "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraInitBootTargetResolver.kt"
+      ]
+    },
+    "kernelFamily": {
+      "values": [
+        "5.10",
+        "5.15",
+        "6.1",
+        "6.6",
+        "6.12",
+        "6.18",
+        "non-KMI",
+        "Linux4.x-assessment"
+      ],
+      "rule": "六族逐实际KMI/ABI记录；5.10/5.15 legacy与CFI配置单列；non-KMI与Linux4.x不由版本门放宽推成支持。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraKernelManagerClaimPayload.kt",
+        "docs/ULTRA-INIT-BOOT-KMI-ASSESSMENT-2026-11-24.md"
+      ]
+    },
+    "layout": {
+      "values": [
+        "target-BTF",
+        "no-BTF-accessor",
+        "wrong-BTF",
+        "malformed-BTF"
+      ],
+      "rule": "输入来自目标事实；无BTF只采用已有只读语义验证路径。发行组件资格元数据不等同分析参考整镜像。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraKernelPlan.kt",
+        "runtime/maplesu-sdk/sdk/src/module_base/module_base_kernel_btf_resolver.cpp"
+      ]
+    },
+    "imageState": {
+      "values": [
+        "stock",
+        "current-patched",
+        "5.2.0-patched",
+        "supported-older-SDK",
+        "third-party-patched",
+        "corrupt"
+      ],
+      "rule": "已补图先识别其实际格式和可恢复范围；原厂、PRE与第三方图分别证明，未知修改不当空洞。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraKernelOriginalRecovery.kt",
+        "manager/src/main/java/dev/maplesu/manager/installer/StockOriginalResolver.kt"
+      ]
+    },
+    "backup": {
+      "values": [
+        "exact-stock-present",
+        "PRE-only",
+        "third-party-source-only",
+        "absent"
+      ],
+      "rule": "原厂恢复要求对应原厂证据；缺完整备份仍按已实现精确恢复分路，不统一阻断文件修补或模式导航。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/installer/StockOriginalResolver.kt"
+      ]
+    },
+    "mode": {
+      "values": [
+        "Normal",
+        "Ultra",
+        "Normal-to-Ultra",
+        "Ultra-to-Normal",
+        "temporary-jailbreak"
+      ],
+      "rule": "每个模式验证实际后端；切换当前boot与待重启新boot分开；临时态不当第三持久模式。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/workmode/WorkMode.kt",
+        "manager/src/main/java/dev/maplesu/manager/workmode/service/ModeSwitchFacade.kt"
+      ]
+    },
+    "pageSize": {
+      "values": [
+        "4K",
+        "16K",
+        "64K"
+      ],
+      "rule": "按实际镜像/配置及组件ABI证明；未取得对应目标样本保持待验。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraInitBootTargetResolver.kt"
+      ]
+    },
+    "cfi": {
+      "values": [
+        "none",
+        "kcfi",
+        "legacy-lto-cfi"
+      ],
+      "rule": "目标实际符号、回调签名与CFI绑定均满足才适用；不得仅删除CFI门。",
+      "source": [
+        "runtime/ultra/boot/init-bridge/package_catalog.py",
+        "runtime/ultra/identity/kernel/manager_task_profile_runtime.c"
+      ]
+    },
+    "slot": {
+      "values": [
+        "A-current",
+        "B-current",
+        "inactive-explicit",
+        "non-AB"
+      ],
+      "rule": "slotSuffix及实际节点回读；界面不从候选/猜测推断已安装载体。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/installer/InstallTargetPartition.kt"
+      ]
+    },
+    "installState": {
+      "values": [
+        "first-install",
+        "same-version-upgrade",
+        "cross-version-upgrade",
+        "pm-clear",
+        "same-sign-reinstall-new-fullUID",
+        "manager-never-opened"
+      ],
+      "rule": "身份、源版本、实际component与生命周期独立登记；旧session不得在新安装身份继续使用。",
+      "source": [
+        "runtime/ultra/identity/kernel/manager_installation_state.c",
+        "manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentProbe.kt"
+      ]
+    },
+    "identity": {
+      "values": [
+        "ManagerOwner",
+        "EarlyHelper",
+        "authorized-SU-app",
+        "Root-tool-non-Manager",
+        "ordinary-ungranted-app",
+        "sharedUID",
+        "secondary-user"
+      ],
+      "rule": "以真实fullUID、签名安装来源及当前任务核权，UID0不冒认Manager；观察到安装身份不声明PMS零窗口线性化。",
+      "source": [
+        "runtime/ultra/identity/kernel/manager_management.c",
+        "runtime/ultra/identity/kernel/manager_owner_watch.c"
+      ]
+    },
+    "appAbi": {
+      "values": [
+        "arm32-application",
+        "arm64-application"
+      ],
+      "rule": "32位应用兼容与32位内核支持分开；仅arm64设备记录32位能力缺口。",
+      "source": [
+        "docs/SDK-REFACTOR-REQUIREMENTS.md",
+        "runtime/maplesu-sdk/sdk/src/payload/su"
+      ]
+    },
+    "authorization": {
+      "values": [
+        "grant",
+        "deny",
+        "revoke",
+        "repeat",
+        "package-update",
+        "UID-reuse",
+        "persistent-reboot"
+      ],
+      "rule": "持久主体与在途行为按现有合同区分，新请求依当前资格判断。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraAuthorization.kt",
+        "runtime/ultra/identity/kernel/manager_management.c"
+      ]
+    },
+    "concurrency": {
+      "values": [
+        "single",
+        "threads",
+        "fork",
+        "exec",
+        "duplicate-click",
+        "cancel",
+        "timeout",
+        "late-reply",
+        "owner-retire-inflight"
+      ],
+      "rule": "同一request/task/attempt及已产生effects可关联；错误/丢回执不重放变更。",
+      "source": [
+        "runtime/maplesu-sdk/sdk/src/kernel_request/module_base_kernel_request.cpp",
+        "manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraRuntimeClient.kt"
+      ]
+    },
+    "theme": {
+      "values": [
+        "Material",
+        "Miuix"
+      ],
+      "rule": "只作用于实际页面/交互，内核、原生ABI及镜像校验不做无意义主题乘积。",
+      "source": [
+        "manager/src/main/java/com/maplesu/core/ui/webui/WebUIMaterial.kt",
+        "manager/src/main/java/com/maplesu/core/ui/webui/WebUIMiuix.kt"
+      ]
+    },
+    "moduleSet": {
+      "values": [
+        "zero-modules",
+        "same-generation-native",
+        "historical-native-ABI",
+        "fixed-script-M01-M08",
+        "official-Zygisk-Next",
+        "fixed-LSPosed",
+        "official-KPatch-Next"
+      ],
+      "rule": "逐包固定SHA、版本、依赖和声明能力。历史ELF、脚本ZIP、KernelPatch KPM三类不得互相替代。",
+      "source": [
+        "docs/SDK-REFACTOR-REGRESSION-SUPPLEMENT.md",
+        "manager/src/main/java/dev/maplesu/manager/ModuleArchiveInspector.java"
+      ]
+    },
+    "moduleLifecycle": {
+      "values": [
+        "install",
+        "action",
+        "update-from-visible-entry",
+        "enable",
+        "disable",
+        "uninstall-before-reboot",
+        "cancel-removal",
+        "reboot-finish",
+        "failure-retry"
+      ],
+      "rule": "实际回调、目录、bootstrap/catalog、运行效果和列表一致；Pending仅表示真实待完成。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/modules/MapleSuModuleBackend.kt",
+        "manager/src/main/assets/maplesu/modules/boot.sh"
+      ]
+    },
+    "bootState": {
+      "values": [
+        "first-cold-no-Manager",
+        "locked",
+        "unlocked",
+        "three-cold-boots",
+        "duplicate-event",
+        "real-failure-protection",
+        "half-install"
+      ],
+      "rule": "单boot单调时序证明实际事件生产与调度；页面启动不补跑错过阶段。",
+      "source": [
+        "runtime/maplesu-sdk/sdk/src/helper/helper_boot.cpp",
+        "runtime/maplesu-sdk/sdk/src/helper/helper_session.cpp"
+      ]
+    },
+    "webHost": {
+      "values": [
+        "inline-WebView",
+        "standalone-Activity",
+        "loopback-HTTP-native",
+        "existing-proxy"
+      ],
+      "rule": "按模块实际webroot/SDK/代理声明选择；各原有入口、Intent/深链/快捷方式只测实际支持路由。",
+      "source": [
+        "manager/src/main/java/com/maplesu/core/ui/webui/WebUiSessionHost.kt",
+        "manager/src/main/java/dev/maplesu/manager/modules/webui/ModuleWebUiPlan.kt"
+      ]
+    },
+    "webLifecycle": {
+      "values": [
+        "cold-open",
+        "warm-open",
+        "back-reopen",
+        "background",
+        "rotation",
+        "process-recreate",
+        "renderer-death",
+        "port-conflict",
+        "module-generation-change"
+      ],
+      "rule": "真实页面/服务/子进程/回调清理，不以空白、吞异常或统一外部跳转结算。",
+      "source": [
+        "manager/src/main/java/com/maplesu/core/ui/webui/WebUIResourceCleanup.kt",
+        "manager/src/main/java/com/maplesu/core/ui/webui/WebUiSessionHost.kt"
+      ]
+    },
+    "metadataEncoding": {
+      "values": [
+        "xz-chunks-v1",
+        "gzip-chunks-v1-compat"
+      ],
+      "rule": "保留全部decoded语义、chunk/aggregate/native长度与SHA；限额内解码，损坏/超限负例保持失败。",
+      "source": [
+        "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraKernelManagerClaimPayload.kt",
+        "scripts/build-ultra-manager-claim.py",
+        "scripts/verify-release-apk.py"
+      ]
+    }
+  },
+  "domains": {
+    "kernel": {
+      "name": "内核身份与逐操作权限",
+      "entries": [
+        {
+          "path": "runtime/ultra/identity/kernel/manager_management.c",
+          "line": 139,
+          "anchor": "msu_management_",
+          "role": "命令核权与会话派发"
+        },
+        {
+          "path": "runtime/ultra/identity/kernel/manager_owner_watch.c",
+          "line": 16,
+          "anchor": "msu_",
+          "role": "安装身份事件与定向撤销"
+        },
+        {
+          "path": "runtime/ultra/identity/kernel/manager_resident_host.c",
+          "line": 29,
+          "anchor": "msu_",
+          "role": "resident 请求与退役"
+        }
+      ],
+      "inputBoundary": "受保护安装来源、包签名、fullUID、真实 task/mm/exec/cred、epoch 与在途生命周期；公开部署标识不授予资格。",
+      "minimum": "沿现有 resident/owner/watch 派发修复实际权限缺口，保全 ABI、CFI、在途排空和定向撤销。",
+      "positive": "合法 Manager、EarlyHelper、已 Root 工具按各自实际操作执行；同签升级与新 fullUID 重装恢复合法身份。",
+      "negative": "错签、UID 重用、跨用户、公开帧复制、失效会话及旧 Key 重放均不借权；无关主体不被全局清空。",
+      "device": "同签更新/重装、进程退出、安装变化与在途请求并发；绑定真实 fullUID、boot_id、设备及最终 APK。",
+      "dimensions": [
+        "identity",
+        "appAbi",
+        "installState",
+        "authorization",
+        "concurrency"
+      ],
+      "dependencies": [
+        "sdk",
+        "boot",
+        "manager"
+      ]
+    },
+    "sdk": {
+      "name": "SDK 接口与请求传输",
+      "entries": [
+        {
+          "path": "runtime/maplesu-sdk/sdk/src/kernel_request/module_base_kernel_request.cpp",
+          "line": 18,
+          "anchor": "module_base_kernel_request",
+          "role": "所选 SDK 请求实现"
+        },
+        {
+          "path": "runtime/ultra/authorization/request_protocol.h",
+          "line": 18,
+          "anchor": "MAPLESU_REQUEST_PROTOCOL_VERSION",
+          "role": "共享 wire 定义"
+        },
+        {
+          "path": "runtime/ultra/bridge/sdk_call_scope.cpp",
+          "line": 118,
+          "anchor": "Scope",
+          "role": "JNI 请求范围与资源回收"
+        }
+      ],
+      "inputBoundary": "版本/长度/命令/完整返回码、32/64 位参数、指针范围、线程/fork/exec、取消/超时和已产生 effects。",
+      "minimum": "复用当前免 Key 请求与生命周期实现，同批适配公开头、真实选源、bridge 和消费者，保留原始错误。",
+      "positive": "全部公共 API 与实际命令有编译及执行回执；合法线程、fork 子请求独立建立和关闭会话。",
+      "negative": "畸形长度、未知命令、失效主体、资源耗尽、丢回执及 cleanup 二次错误不变成成功或重放变更。",
+      "device": "真实命令消费者并发调用，关联 JNI→SDK→内核→wait/cleanup 的 request 与原始数值码。",
+      "dimensions": [
+        "appAbi",
+        "identity",
+        "concurrency",
+        "authorization"
+      ],
+      "dependencies": [
+        "kernel",
+        "manager"
+      ]
+    },
+    "images": {
+      "name": "目标镜像、动态布局与正向修补",
+      "entries": [
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraKernelFlow.kt",
+          "line": 109,
+          "anchor": "prepareTarget",
+          "role": "目标镜像修补入口"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraKernelBuilder.kt",
+          "line": 4,
+          "anchor": "build",
+          "role": "生产修补与完整回读"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraKernelPlan.kt",
+          "line": 16,
+          "anchor": "class UltraKernelPlan",
+          "role": "目标写入计划"
+        },
+        {
+          "path": "image-core/src/main/java/dev/maplesu/image/UltraInitBootProducer.java",
+          "line": 16,
+          "anchor": "class UltraInitBootProducer",
+          "role": "独立 ramdisk 载体生产"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/ultrakernel/UltraInitBootTargetResolver.kt",
+          "line": 13,
+          "anchor": "object UltraInitBootTargetResolver",
+          "role": "init_boot 实际目标分路"
+        }
+      ],
+      "inputBoundary": "目标 boot/单文件 init_boot/配对输入、真实 kernel/ramdisk、BTF/访问器、KMI/页大小/CFI、压缩/AVB与原始修改来源。",
+      "minimum": "由目标自身事实解析布局并正向生成最小修改；重补先识别既有修改，保留逆记录、容器边界与回读，运行时不分析打包参考整图。",
+      "positive": "逐真实去重镜像完成修补→回读→再修补→恢复；可支持的 init_boot-only 不要求额外写 boot。",
+      "negative": "截断/损坏 BTF、错误组件/签名/压缩边界及未知第三方修改返回具体首错，原输入和非目标分区保持完整。",
+      "device": "匹配固件首次及连续冷启，绑定最终图 SHA、写集合、当前槽位、内核/SDK 回执和真实 SU；容器通过与可启动分别验收。",
+      "dimensions": [
+        "carrier",
+        "kernelFamily",
+        "layout",
+        "imageState",
+        "backup",
+        "mode",
+        "pageSize",
+        "cfi"
+      ],
+      "dependencies": [
+        "sdk",
+        "install",
+        "boot",
+        "integration"
+      ]
+    },
+    "install": {
+      "name": "安装、迁移、备份与恢复",
+      "entries": [
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/installer/InstallTargetPartition.kt",
+          "line": 17,
+          "anchor": "enum class InstallPartition",
+          "role": "载体与分区选择"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/installer/NativeInstallSequence.kt",
+          "line": 15,
+          "anchor": "commit",
+          "role": "最小写集合、回读与补偿"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/installer/StockOriginalResolver.kt",
+          "line": 28,
+          "anchor": "resolveForRestore",
+          "role": "原厂与自有修改恢复分级"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/ksu/KsuInstallProducer.kt",
+          "line": 51,
+          "anchor": "KsuInstallProducer",
+          "role": "Normal 实际 ksud 参数生产"
+        }
+      ],
+      "inputBoundary": "文件修补/Root 直接安装、boot/init_boot 当前与非当前槽、有无真实原厂备份/PRE/第三方图、提交前后取消与断连。",
+      "minimum": "从真实入口进入目标解析与执行，按最小写集合提交并回读；正常 Pending 续接原任务，显式恢复区分真正原厂与仅移除自有改动。",
+      "positive": "首次、同版本重装、跨版升级、第三方已授 Root 迁移、双载体切换和永久卸载按已实现合同完成。",
+      "negative": "短写/中断、身份变化、错误 PRE/签名、提交后丢回执不假成功、不重放提交，不把缺完整备份统一变成前置阻断。",
+      "device": "真实 UI/Binder/RootService 全链；保存 PRE/候选/写后分区 SHA、task_id、槽位与必要重启后结果。",
+      "dimensions": [
+        "carrier",
+        "imageState",
+        "backup",
+        "mode",
+        "slot",
+        "installState",
+        "concurrency"
+      ],
+      "dependencies": [
+        "images",
+        "sdk",
+        "manager",
+        "boot"
+      ]
+    },
+    "boot": {
+      "name": "helper、冷启与安全模式",
+      "entries": [
+        {
+          "path": "runtime/maplesu-sdk/sdk/src/helper/helper_boot.cpp",
+          "line": 368,
+          "anchor": "helper_run_boot",
+          "role": "真实启动事件派发"
+        },
+        {
+          "path": "runtime/maplesu-sdk/sdk/src/helper/helper_session.cpp",
+          "line": 153,
+          "anchor": "helper_session_begin",
+          "role": "同 boot 状态及保护"
+        },
+        {
+          "path": "runtime/maplesu-sdk/sdk/src/helper/bootstrap_runtime.cpp",
+          "line": 92,
+          "anchor": "initialize_core",
+          "role": "核心与模块初始化次序"
+        }
+      ],
+      "inputBoundary": "首次冷启/连续重启、零模块/固定模块、Manager 从未启动、锁定/解锁、重复事件、half-install 与真实失败保护。",
+      "minimum": "沿现有 early→post-fs-data→post-mount→service→boot-completed 生产与消费链闭合，保留原目标 argv/env 和真实保护语义。",
+      "positive": "同一 boot 单调事件序列、各阶段身份/环境/次数与固定 KSU 对齐；Manager 未启动也完成 SU、模块及卸载收尾。",
+      "negative": "Manager 缺 prefs/短暂未就绪不误入安全模式；重复阶段不重放副作用，故障/半安装/崩溃锁保留真实错误并可恢复。",
+      "device": "每组先零模块且不打开 Manager 首次冷启，再固定模块连续冷启；记录 boot_id、pstore/ramoops、阶段时序与实际 Root。",
+      "dimensions": [
+        "carrier",
+        "kernelFamily",
+        "installState",
+        "moduleSet",
+        "bootState"
+      ],
+      "dependencies": [
+        "kernel",
+        "sdk",
+        "install",
+        "su",
+        "modules"
+      ]
+    },
+    "su": {
+      "name": "传统 SU、授权与任务 profile",
+      "entries": [
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraAuthorization.kt",
+          "line": 7,
+          "anchor": "UltraAuthorization",
+          "role": "授权读写与 scope"
+        },
+        {
+          "path": "runtime/ultra/identity/kernel/manager_task_state.c",
+          "line": 54,
+          "anchor": "msu_",
+          "role": "任务凭据与 seccomp/profile"
+        },
+        {
+          "path": "runtime/maplesu-sdk/sdk/src/maplesu_core/maplesu_su_auth.cpp",
+          "line": 4,
+          "anchor": "maplesu",
+          "role": "所选 SU 授权实现"
+        }
+      ],
+      "inputBoundary": "真实 32/64 位普通应用、fullUID/多用户/sharedUID、允许/拒绝/撤权、传统 su/su -c/交互、fork/exec 及 Manager 死亡。",
+      "minimum": "保全 UID 持久授权与现有任务会话，传统 SU 和 SDK root 同批使用免 Key 路径；未授权普通应用不新增全局机制。",
+      "positive": "授权应用真实 uid/euid0、argv/env/exit/stdout/stderr 与 profile 正确；Manager 关闭及冷启后仍可用。",
+      "negative": "拒绝/撤权、错签更新、UID 重用、跨任务句柄复制及降权后请求不借权；任务变更失败保留已完成 effects。",
+      "device": "真实独立 32 位和 64 位普通应用分别取 SU 与交互回执；内部 shim 和 arm64 Manager JNI 不代替 32 位应用。",
+      "dimensions": [
+        "appAbi",
+        "authorization",
+        "identity",
+        "installState",
+        "concurrency",
+        "mode"
+      ],
+      "dependencies": [
+        "kernel",
+        "sdk",
+        "boot",
+        "manager"
+      ]
+    },
+    "modules": {
+      "name": "模块生命周期与 KSU 脚本",
+      "entries": [
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/modules/ModuleModeRouter.kt",
+          "line": 70,
+          "anchor": "class ModuleBackendRouter",
+          "role": "模式与真实后端选择"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/modules/MapleSuModuleBackend.kt",
+          "line": 68,
+          "anchor": "MapleSuModuleBackend",
+          "role": "模块状态与原生回调"
+        },
+        {
+          "path": "manager/src/main/assets/maplesu/modules/boot.sh",
+          "line": 6,
+          "anchor": "post-fs-data",
+          "role": "脚本阶段执行"
+        }
+      ],
+      "inputBoundary": "固定原包/同代原生模块/历史 ABI、安装/action/更新/禁用/启用/撤销/卸载、boot 收尾、并发回调及属性/策略声明。",
+      "minimum": "保留脚本与原生模块独立路由；沿当前 callback、private/global/staging/bootstrap/catalog 修真实首错与生命周期，使用当前模式后端。",
+      "positive": "逐固定 ZIP 完成全生命周期，脚本时序/返回值/真实功能与列表状态一致；在线更新后直接卸载。",
+      "negative": "callback/子进程失败、更新中卸载、重复/并发请求及历史 ABI 不兼容保留原码和真实 Pending，不假 Removed。",
+      "device": "固定 ZIP SHA 与 module_id/version；分别安装、实际功能、更新、WebUI、禁用及不打开 Manager 的开机卸载收尾。",
+      "dimensions": [
+        "moduleSet",
+        "moduleLifecycle",
+        "mode",
+        "installState",
+        "concurrency",
+        "bootState"
+      ],
+      "dependencies": [
+        "sdk",
+        "install",
+        "boot",
+        "webui",
+        "manager"
+      ]
+    },
+    "webui": {
+      "name": "WebUI 全宿主与 JS 桥",
+      "entries": [
+        {
+          "path": "manager/src/main/java/com/maplesu/core/ui/webui/WebUIBridge.kt",
+          "line": 16,
+          "anchor": "createHttpModuleWebView",
+          "role": "WebView宿主、对话框及文件选择"
+        },
+        {
+          "path": "manager/src/main/java/com/maplesu/core/ui/webui/WebUiBridgeDispatcher.kt",
+          "line": 16,
+          "anchor": "WebUiBridgeDispatcher",
+          "role": "桥命令派发"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/modules/webui/ModuleWebUiSessions.kt",
+          "line": 4,
+          "anchor": "ModuleWebUiSessions",
+          "role": "模块会话与宿主隔离"
+        }
+      ],
+      "inputBoundary": "内联/独立 Activity/loopback HTTP/既有代理、脚本 webroot/原生 SDK、官方 JS io/pm 与全部嵌套方法、资源/origin/页面生命周期。",
+      "minimum": "按固定上游实际 API 清单逐接口接通 loader→服务→桥→回调→退出；保持脚本与原生原契约及两个皮肤。",
+      "positive": "各宿主真实页面与关键交互、exec/spawn 输出、文件/包查询、下载/Intent/深链均返回实际结果。",
+      "negative": "取消、超时、端口冲突、旧模块 generation、服务退出、渲染进程失效及旋转重建不重复命令、不串模块、不吞异常。",
+      "device": "月虹两个原包及官方 Next WebUI逐宿主/双主题验收，记录 WebView 版本、渲染/命令结果与原闪退场景。",
+      "dimensions": [
+        "webHost",
+        "theme",
+        "mode",
+        "moduleLifecycle",
+        "webLifecycle",
+        "concurrency"
+      ],
+      "dependencies": [
+        "sdk",
+        "modules",
+        "boot",
+        "manager"
+      ]
+    },
+    "parasite": {
+      "name": "寄生、隐藏与宿主恢复",
+      "entries": [
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/litehidden/ProductionHiddenModeBackend.kt",
+          "line": 139,
+          "anchor": "enableHidden",
+          "role": "真实寄生事务"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/litehidden/ProductionHiddenEnv.kt",
+          "line": 32,
+          "anchor": "ProductionHiddenEnv",
+          "role": "宿主与来源验证"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/liteweb/daemon/DaemonParasiteUnhide.kt",
+          "line": 50,
+          "anchor": "DaemonParasiteUnhide",
+          "role": "撤除及维护"
+        }
+      ],
+      "inputBoundary": "固定宿主签名/fullUID/inode、冷暖预检、attempt/lease、寄生/撤除/再寄生、清理失败/取消/重建及真实端口。",
+      "minimum": "沿当前宿主选择→同 attempt 预检→备份/注入→handover→撤除读回修失效资源，不复用陈旧 PID 或以无限重试遮盖。",
+      "positive": "DeepSeek 同宿主至少三轮寄生→真实交互→撤除→再寄生；原文件、宿主正常功能与授权均一致。",
+      "negative": "包/库变化、backup/RecoveryIdentity 清理失败、旧回调、端口冲突不误报成功；部分恢复与清理失败分别呈现且可重试。",
+      "device": "同代 APK、固定宿主版本/签名与 fullUID，逐轮记录文件 SHA、attempt/lease、阶段耗时及真实页面/SU。",
+      "dimensions": [
+        "theme",
+        "installState",
+        "identity",
+        "concurrency",
+        "webHost"
+      ],
+      "dependencies": [
+        "sdk",
+        "install",
+        "su",
+        "webui",
+        "manager"
+      ]
+    },
+    "manager": {
+      "name": "Manager 状态、JNI 与恢复路由",
+      "entries": [
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentProbe.kt",
+          "line": 22,
+          "anchor": "UltraEnvironmentProbe",
+          "role": "身份/安装/运行事实分层"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/workmode/service/ModeSwitchFacade.kt",
+          "line": 131,
+          "anchor": "ModeSwitchFacade",
+          "role": "切换真实执行路由"
+        },
+        {
+          "path": "runtime/ultra/bridge/native_lib_ultra.cpp",
+          "line": 5,
+          "anchor": "JNI",
+          "role": "当前 JNI 与错误传播"
+        }
+      ],
+      "inputBoundary": "Normal/Ultra/临时越狱、身份/安装/Running/SU/模块/Pending 分层、同签重装/清数据、scope revision 与迟到回调。",
+      "minimum": "消费真实后端事实，单向续接原任务并按 boot/activation/owner/revision 隔离缓存；更新和载体文案只使用已确认事实。",
+      "positive": "首次识别、升级、重装、恢复、后台刷新与操作结束状态一致；双主题保留滚动/搜索/筛选。",
+      "negative": "Unknown、Busy、读取失败与无更新/未安装分别显示；旧 scope 结果不回填，结果未知不触发自动回滚或再次提交。",
+      "device": "混淆签名 Release 的真实 UI/JNI全链，Manager 退出/重建/清数据/同签重装，记录状态与设备事实对应。",
+      "dimensions": [
+        "mode",
+        "theme",
+        "installState",
+        "carrier",
+        "slot",
+        "concurrency"
+      ],
+      "dependencies": [
+        "kernel",
+        "sdk",
+        "install",
+        "su",
+        "modules",
+        "webui"
+      ]
+    },
+    "integration": {
+      "name": "可维护选源、正式产物与回归交付",
+      "entries": [
+        {
+          "path": "runtime/maplesu-sdk/sdk/build.py",
+          "line": 2488,
+          "anchor": "def main",
+          "role": "SDK 构建选源"
+        },
+        {
+          "path": "scripts/build-ultra-manager-claim.py",
+          "line": 7525,
+          "anchor": "def main",
+          "role": "claim 当前选源及发布"
+        },
+        {
+          "path": "scripts/verify-release-apk.py",
+          "line": 577,
+          "anchor": "def main",
+          "role": "最终 APK 实际字节核验"
+        },
+        {
+          "path": "manager/build.gradle.kts",
+          "line": 108,
+          "anchor": "versionName",
+          "role": "正式版本与资产打包"
+        }
+      ],
+      "inputBoundary": "固定源/工具链、SDK 归档每个成员、helper/payload/backend、四 raw+两 module family、元数据编码、签名 R8 APK及实际加载。",
+      "minimum": "冻结同份真实选源和工具身份；源码→对象→归档/嵌入→APK ZIP→设备加载逐环核验，清退在功能验收后进行。",
+      "positive": "两次独立 SDK 构建可解释复现，五个消费者与公开 ABI 同代；最终 APK 5.2.1/50201 的每个组件字节及版本相符。",
+      "negative": "混代对象、旧 manifest/claim、缺项/重复资产、错误 SHA/长度/编码和组件互换均被验证器准确拒绝。",
+      "device": "安装最终签名 APK 后比对实际 SDK/helper/claim/bridge 与写入镜像身份；源码或 ZIP 通过不提升设备功能结论。",
+      "dimensions": [
+        "kernelFamily",
+        "carrier",
+        "mode",
+        "installState",
+        "metadataEncoding"
+      ],
+      "dependencies": [
+        "kernel",
+        "sdk",
+        "images",
+        "install",
+        "boot",
+        "su",
+        "modules",
+        "webui",
+        "parasite",
+        "manager"
+      ]
+    },
+    "jailbreak": {
+      "name": "临时越狱与现有交接",
+      "entries": [
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/runtime/RootExecutionRouter.kt",
+          "line": 122,
+          "anchor": "RootExecutionRouter",
+          "role": "实际 Root 通道路由"
+        },
+        {
+          "path": "manager/src/main/java/dev/maplesu/manager/workmode/WorkMode.kt",
+          "line": 12,
+          "anchor": "enum class WorkMode",
+          "role": "持久模式与临时态边界"
+        }
+      ],
+      "inputBoundary": "provider→gate→carrier/lease→SDK→实际 UID/SU，首次进入/Manager 关闭/失效/重启与持久 Normal/Ultra 交接。",
+      "minimum": "按当前 provider 的真实成功/失败及 lease 收口临时执行入口，保留原数值错误与明确交接，不用其他工具成功推导本路径。",
+      "positive": "原失败设备首次进入后传统 SU、授权与模块实际可用，退出/失效后按既有合同恢复。",
+      "negative": "provider 重启/失败、旧 lease、重复点击及 Manager 消失不假 Ready、不借旧态、不无期限等待。",
+      "device": "原 iQOO15 及报告对应设备/固件、指定 provider 与同代 APK取真实 UID、命令、模块及失败首因。",
+      "dimensions": [
+        "mode",
+        "installState",
+        "appAbi",
+        "identity",
+        "concurrency"
+      ],
+      "dependencies": [
+        "kernel",
+        "sdk",
+        "su",
+        "manager"
+      ]
+    }
+  },
+  "rules": [
+    "需求覆盖与功能验收分别记账；表中列齐条目不表示实现或设备通过。",
+    "源码实现、真实选源、正式产物、主机执行和设备效果各自保存范围；历史通过只在输入和合同相同的范围继承。",
+    "适用且未执行的完整用例为NOT_RUN；N/A须有实际源码与配置依据，不硬凑无意义笛卡尔积。",
+    "单设备、单内核、单模块通过不扩为全系列；实际kernel能力为KPM功能的必要证据，网页或脚本退出0不代替。"
+  ]
+}

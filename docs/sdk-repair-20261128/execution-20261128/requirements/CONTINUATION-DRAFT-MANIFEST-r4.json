@@ -1,0 +1,654 @@
+{
+  "schema": "maplesu-continuation-draft-manifest/1",
+  "status": "DRAFT_RELEASE_NOT_COMPLETED",
+  "recordedUtc": "2026-11-28T11:35:48.857493+00:00",
+  "releaseOrDeviceAcceptance": false,
+  "originalIdsAccepted": 0,
+  "files": [
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/A01-SOURCE-FREEZE.json",
+      "bytes": 70445,
+      "sha256": "4f82721e11d9675d776dcbc144ca07f6774d1687c31156c4af39572b67f3c5ea"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/A02-DELIVERY.json",
+      "bytes": 5455,
+      "sha256": "4e26defb577f2443d10a39005f6afc3dad76b68f0d776a53d3bdccdfe18715bd"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/A03-DELIVERY.md",
+      "bytes": 9519,
+      "sha256": "5fe77db801dd6450178b48f4f3bf769d29516bb58565574008593344f6926fe6"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/A04-EXACT-SYMBOL-MAP.json",
+      "bytes": 107248,
+      "sha256": "5aa7e98f7d53eac6ba91f790072684688477e8bdab3ab10f9d8ce432276cad08"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B01-RESULT.json",
+      "bytes": 4537,
+      "sha256": "a7dfede287de6a324540864c952dfc5f758fa4791b7f6aca086e9ccc9b38a40d"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B02-FROZEN-R2-SOURCE.json",
+      "bytes": 1075,
+      "sha256": "e9ab6768983623991575f799950ff5ad961fa9817f2b160c19a6d8a7b2f41754"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B03-FROZEN-R2-SOURCE-FILES.json",
+      "bytes": 3601212,
+      "sha256": "a2e3cce4b10996826799fbd5b69cf518683ea36ab389c8f1d0da413cbf63a76b"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B04-DEBUG-SDK-EXECUTION.json",
+      "bytes": 1485,
+      "sha256": "d24a15bc14fa639649f51f03c21e6a1bf9fdc177c05f8ad6472bc07d381bdb3e"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B05-SDK-SOURCE-SNAPSHOT.json",
+      "bytes": 5658763,
+      "sha256": "21f74a4532ed7e2cc352793b05aa615ca01ea735f48298026f06bd4ba2084cdf"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B06-LEGACY-KEYLESS-GATE-PREFLIGHT.json",
+      "bytes": 3667,
+      "sha256": "9bbf9757a884edf416f141ca2181c568c3be636e79f4262240765bc08bee0655"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B07-debug-sdk.log",
+      "bytes": 62795,
+      "sha256": "4d0c979d38d5117daaa688b70ddc27e92c97c4e040f77fcd87bd5dd9aafcc124"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B08-libkernel_module_kit_static.a",
+      "bytes": 19003714,
+      "sha256": "cc27b6a5f5198d73f8771c67e2992285cd1114fc17d850865959027b55a96d16"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B09-member-gate.json",
+      "bytes": 869448,
+      "sha256": "1009b1c112bed531d23fdc47712d69b14756360d0b76b671453bebed7b30cf54"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/B10-build-report.json",
+      "bytes": 29117837,
+      "sha256": "ccbd035d8ed3da96c575ae5021d78258ba130e5e5ac6fd0f877019d550b43c62"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C01-SOURCE-FREEZE.json",
+      "bytes": 4646,
+      "sha256": "5d7f724401f3f51658758d99626d3d930d5b5d1e4e41caed8903f9bf51b72121"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C02-STAGE-AUDIT.json",
+      "bytes": 4020,
+      "sha256": "7c1c2c3028ec355737986a92f86e2d700e4a397cede0e5aa101652eb65ebd154"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C03-EVIDENCE-INDEX-before-green.json",
+      "bytes": 3403,
+      "sha256": "3f7147d50cea2f90bd92cc4024ae1be4d57a62de3e85a86eea32c19f59d91180"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C04-RESULT.json",
+      "bytes": 5047,
+      "sha256": "fd7cdd4b4d2913577cc78612b4d80c906a88e7139a93d6c37ffc7879502c36e7"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C05-RESULT.json",
+      "bytes": 2464,
+      "sha256": "151037533031529c6ef1caf46c9e8f0d36fa218806e824e67dad989362ac45c4"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C06-SOURCE-FREEZE.json",
+      "bytes": 5604,
+      "sha256": "7a1637ab9f497c2ac7547aa63f59474a0dae06586d8ca2e10239ef00cbbac524"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C07-RESULT.json",
+      "bytes": 1721,
+      "sha256": "b7b81d41ffb743831e0e8ccf858a7009a2c080eb93a977afea353b2db99211f1"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C08-RESULT.json",
+      "bytes": 4159,
+      "sha256": "d0e6071d50d5ca332f32d25e946afdf045c4168db5ac628cfd7c279e1253c368"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C09-junit.log",
+      "bytes": 14637,
+      "sha256": "1612869a2ee1a239ec6c9318614e782bfe15deb0225e406a85a4b0cdda1abf27"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C10-production.diff",
+      "bytes": 19355,
+      "sha256": "6977d96485efdca2487c9e8a87b9e2a94b1dc7bb557bba1108549118efcc1e40"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C11-INTERFACE-CONTRACT.json",
+      "bytes": 3485,
+      "sha256": "442352b3a66cb5795c2538512501ee5e12f618a99c5985902521641874170517"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/C12-STAGE-AUDIT-before-red.json",
+      "bytes": 4320,
+      "sha256": "fbedc1032b9735847cf8ff5f73c97405104a810049a05c2eb52cc2d1c88c432e"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/E01-HANDOFF.md",
+      "bytes": 3914,
+      "sha256": "b6ae2527243e01eea1305b50362b26ad9bde4d3bffd25c206e58c99d3895c2c4"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/E02-HANDOFF.json",
+      "bytes": 18566,
+      "sha256": "0ad73f3c6d77768cc6fef1eee6c534ac82d12ac8e37adbe606fcbe93e077de9a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/E03-SHA256SUMS.json",
+      "bytes": 6568,
+      "sha256": "e63dce9ff978dfb6999f995d816765bc1cc0126582d272e081ab5674953f9cf9"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/G01-RESULT.json",
+      "bytes": 4957,
+      "sha256": "0d464f79e84b4c2b250b5615650ef172235b3381a55bacdfa0eadce62c481f8d"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/G02-AUDIT.md",
+      "bytes": 13255,
+      "sha256": "f350e852893e4d5fc696ad6bdbfa038a2bc3b824ac06faa1ce4f5b61f83974b8"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/G03-ARTIFACTS.json",
+      "bytes": 23985,
+      "sha256": "d4a93d7c0a71ea175ee03478b6f961616f79476c5de281bd38efca902023d70e"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/H01-DELIVERY-r3.md",
+      "bytes": 5735,
+      "sha256": "6c69f1e479d5a92050776c96a40f20217f52b3cf7b421408b347e05476ddf4cb"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/H02-OWNED-FROZEN-INPUTS.json",
+      "bytes": 7150,
+      "sha256": "43aedbaf860b45d93fa5bf47ad13661e30780d5653664b1a9d5a2c281fdccd71"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/H03-PAIRING-AUDIT-r3.json",
+      "bytes": 8111,
+      "sha256": "a9eb2a3bd25248b08c1d5cfb35ac8c3a688ed5383cf0648e1770283949953a0f"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/H04-RESULT.json",
+      "bytes": 1792,
+      "sha256": "f2527f2e4187f52689b82e1a4e345ffd61f56bba17478cd068ec75175c805d16"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/H05-RESULT.json",
+      "bytes": 1933,
+      "sha256": "d92493c1a2f4641df585fb870c412c9c1d66af63833f613aff3add5114c29a32"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/H06-RELATED-ORIGINAL-IDS-r3.json",
+      "bytes": 17793,
+      "sha256": "5181a2a1f030e2c348f05db4c1244397aa84883bc64ed79ae6b4f116b0654e26"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/I01-SOURCE-FREEZE.json",
+      "bytes": 21370,
+      "sha256": "bbe364084b415341d5a1c957ca91ff6bf6d8ec43ebd124c75601db1e74e3a25a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/I02-DELIVERY.md",
+      "bytes": 7821,
+      "sha256": "496e92a68a5b13da916d949b7eba8f6a137c45561c30c0507858b5dad9303a6a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/I03-RESULT.json",
+      "bytes": 2476,
+      "sha256": "8dfe4f9d20310369dc6751c51eac94be53469db99d1b1454532c47b68caa00f8"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/I04-RESULT.json",
+      "bytes": 1471,
+      "sha256": "130cab18f697addb8e43a6932116a1b2392e0e843b799579b31035afd98238ff"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J01-SOURCE-FREEZE.json",
+      "bytes": 7542,
+      "sha256": "deb54b2bef16a6fe6f911acb0bae0fa1f9f38969da351ae57de0bb93595ded13"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J02-RESULT.json",
+      "bytes": 4686,
+      "sha256": "d433d4f52f9586134c3b4650b15fc495e17378cdb2887aeb874822b58e74319d"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J03-RESULT.json",
+      "bytes": 4689,
+      "sha256": "1290fd5547d9ea8836d85e856f3642d5664926d8915475c13909da1e0f9e5591"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J04-receipt.json",
+      "bytes": 5280,
+      "sha256": "d0ef3253835284df95509bec01c600a6fe418a3c7656e8dd2ca7aa5d33b9a4f7"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J05-receipt.json",
+      "bytes": 7868,
+      "sha256": "31b4c443323265a63447c347496d680e1025d81494745c22fa8e6ee06d272c6f"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J06-RESULT.json",
+      "bytes": 7221,
+      "sha256": "a85af6c34c5a2f2060ba12388d31df88841ce3944991fbc0005ec8218f27d13a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J07-RESULT.json",
+      "bytes": 956,
+      "sha256": "806a8a7607abee798ce1ffe332cb72ffcbf8768e2dd1e6b18c68aa29c9f4cfe3"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J08-run.log",
+      "bytes": 4257,
+      "sha256": "2eb55bfd13f0d1afde9ad37e4b1b83073465ab220f37574c6c11632c1ed76e88"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J09-run.log",
+      "bytes": 42,
+      "sha256": "1e8d255ccacda312c83c3646ddafc8aa76236667f43c4f698dc6e2bbc807cc5f"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J10-transport.log",
+      "bytes": 143,
+      "sha256": "4bfdd257d1d347cb769571c70d2f7c8260c0d71adc25e852491ce0d6b064c1b1"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/J11-fork.log",
+      "bytes": 1605,
+      "sha256": "3116f668d662fe0e0f4c0d191d72ff981fdb7bd2cceb4b1462019dfed31e3aec"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/K01-RESULT.json",
+      "bytes": 1816,
+      "sha256": "0e47a56cece9a5b0372795e057f03de37f014a062d2eb0b2802598cc02bb81e7"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/K02-junit.log",
+      "bytes": 1271,
+      "sha256": "116a2cb6768224c90954e60efb66f7951c9390ad96a9b6187e512adaf2fab59a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/K03-RELATED-ORIGINAL-ITEMS.jsonl",
+      "bytes": 49156,
+      "sha256": "5e713c12a35b5aa5512cd830a7d0991ece73c3ed0248878f4a30ce46f6c653e7"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/K04-SOURCE-FREEZE.json",
+      "bytes": 16737,
+      "sha256": "647f148ddf30ba7873eeba18eaf52d44bbedbde2f8c04185a9679d5ee162e63d"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/K05-BUILD-OVERLAY.json",
+      "bytes": 2908,
+      "sha256": "c6fe21aa61ea7c790858e061d30c45ffa6fa3fbd45dac0355aa6b06c5c2be626"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/K06-PAIR-AUDIT.md",
+      "bytes": 9020,
+      "sha256": "6278e9e9a97b5de52d32f633eaed0e1dd18eb20877bc5dc5f7802a760b905e6e"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/K07-AUDIT-RECEIPT.json",
+      "bytes": 1299,
+      "sha256": "223fcc77244539c38dec434b57961c884b31c6cfb049b383afb5824924da3f63"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/L01-RESULT.json",
+      "bytes": 8654,
+      "sha256": "404f312b043c7043da9f5a785604609386e9165a8cf194f301c48837b4b5c1ab"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/L02-SOURCE-FREEZE.json",
+      "bytes": 3213,
+      "sha256": "31a50affdf27b863f6ff162daf7b246b6626f339954beae6f0b351ab508f3e6d"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/L03-run.log",
+      "bytes": 146,
+      "sha256": "57da4200c0f9351cfad76520c1e4a0b7bd7977ec0f0f7298839c171e9f3b3253"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M01-SOURCE-FREEZE.json",
+      "bytes": 1417,
+      "sha256": "0fff787d7cb04befa6ba6f047c01096e8ae9df249d8505405f5d7eeb852d7623"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M02-PAIRING.json",
+      "bytes": 7921,
+      "sha256": "edc9b2f39e08e103607b612646748f98deef0ea6b9d499c0375655eeb41b2722"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M03-RED-FREEZE-r3.json",
+      "bytes": 3438,
+      "sha256": "af5b537c00ec1702c1d1b8f202bd2ff82935701dcc74a4be77f5db80f5dfe0a5"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M04-GREEN-FREEZE-r2.json",
+      "bytes": 12260,
+      "sha256": "ecabfe448ee3f80554b9b0852c21fb6ba9a65626ac6fa734dbad33412364ff08"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M05-DELIVERY-INTERIM-r2.json",
+      "bytes": 4253,
+      "sha256": "d2e2db07059fe590181d749d0c7432f9fd400467376f8d86d4c59c23b8cd05b0"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M06-RESULT.json",
+      "bytes": 2448,
+      "sha256": "a3b45f8459d5adcb1a77a5bd6fe52681dc9571c2b987a80a1befcc604424dffc"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M07-junit.log",
+      "bytes": 4322,
+      "sha256": "6f57b27a3570284e5c1fcb5b8086abe6069a7f7b666e46c64f43cfcaf7ef2506"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M08-RED-FREEZE-r4.json",
+      "bytes": 4666,
+      "sha256": "95dd73e15ba22371dc63c400478900483b3beab5f125db2d7302dc80b163f533"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M09-RESULT.json",
+      "bytes": 5504,
+      "sha256": "a1f8b88ecbe1d7cd6c5370b0ede318eb6c08bcf820c9a1fd524c19c5c6cd89aa"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M10-k2.log",
+      "bytes": 5466,
+      "sha256": "2373df1546fbe19b04af0c7e61b163570006f61a5d88820a18c8ddc93704aa9c"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M11-GREEN-FREEZE-r3.json",
+      "bytes": 39960,
+      "sha256": "695ee3bebef33fee03ed4d664a8ba4e934b71b937d99920d850a44de3dc01994"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M12-AUDIT.md",
+      "bytes": 8066,
+      "sha256": "21e2198841bf72d48e2e5bf81c74136ad824ffc7d773ed43956684a3072e8316"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M13-AUDIT-before-host-results.md",
+      "bytes": 6437,
+      "sha256": "41fb3ac93d77391f47fadb7d558b97c3c4857eeffed79777929b259650fa7cdb"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M14-RED-BASELINE-QUALIFICATION.json",
+      "bytes": 2694,
+      "sha256": "917fba79fea9a48618ab9105cd7d5f7e0281361acdd4991d0b4cf2189484e008"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/M15-RED-API-SEAM.diff",
+      "bytes": 659,
+      "sha256": "07b0ff009a12b0d9ce573109d06728a88c1576d64550c095da57debd96a83e7f"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N01-DELIVERY.md",
+      "bytes": 9655,
+      "sha256": "4ccb998521e2c975462072faefdd46817e3deb553ca88cae61dc063e9b717041"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N02-SOURCE-FREEZE-r3.json",
+      "bytes": 3469,
+      "sha256": "1fbe3616b67518a293ff9999aa52cad71acc0dea8041de06ba8f6db1470a178c"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N03-EVIDENCE.json",
+      "bytes": 10363,
+      "sha256": "7a98fe230dbdfed32a2d2b566cd4f50bc9c54ce4628e14eb49fd334b771f1db5"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N04-DELIVERY-INDEX.json",
+      "bytes": 3074,
+      "sha256": "cde0eae3e985353dc135071e3b98f32ce207a962db56aff91eed68ddcbb664f4"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N05-RESULT.json",
+      "bytes": 1671,
+      "sha256": "0763286e1523120ff05e9b4a445e37954c4cab841a9912a04eb96d30a0afe802"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N06-RESULT.json",
+      "bytes": 1453,
+      "sha256": "97ca0740f3710030090daa0390d2cc5e9db147e1321347961a7936116735186a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N07-RESULT.json",
+      "bytes": 1785,
+      "sha256": "b595e3cdedac9fea066336ada37711bb46129deee8de0c1ce10c7bb1b438dacf"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N08-RESULT.json",
+      "bytes": 1465,
+      "sha256": "ecec9fb3779420961a18d3951f7bc955b2a8c44ab530e45f6b91937318b58b14"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N09-RESULT.json",
+      "bytes": 1470,
+      "sha256": "b4e28711b731240820123c6ff474f742be36fd7fdd71fc532fc3a87c1279b9e4"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N10-RESULT.json",
+      "bytes": 436,
+      "sha256": "4e362b5d5a1971c69f705fef16f3a27c59dfef421a1aefc3a7f464eacf85f969"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/N11-RESULT.json",
+      "bytes": 10221,
+      "sha256": "65cd465f1aea449352ebe020ae9a85f180396d85134d384533a0106c9be81dc4"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/P01-REPORT.md",
+      "bytes": 10108,
+      "sha256": "09f4bef8bf217a54e59e56a148487145bc9506a589a3ca9efeaaf6a3059c20dc"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/P02-PAIRING.json",
+      "bytes": 88484,
+      "sha256": "04a2e1e16648dfff6e2f6bfa281cc7c565b73ec070ae3bfb90e2657708718ed6"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/P03-JNI-REVIEW.md",
+      "bytes": 2195,
+      "sha256": "d6a5e7a1b06bfaa23bfb4fae57c6ddff458550b510ab7db7a3240a64c645ddcc"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/Q01-RESULT.json",
+      "bytes": 1944,
+      "sha256": "a962fc4cd9a5671932a5d3c12e380af52f89ccb09062d9df82d6256cbeec5e70"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/Q02-SOURCE-FREEZE.json",
+      "bytes": 3832,
+      "sha256": "c4ba98cb4a1415a2e2340ed2168de2abf3b38a51a26a1651f7d7258527588600"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/Q03-AUDIT.md",
+      "bytes": 5574,
+      "sha256": "0dd6d145767cfdece94329a47e01a411769755acaea5ae0fe9bd9d7e637fc288"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/Q04-ARTIFACTS.json",
+      "bytes": 15367,
+      "sha256": "4282b639905803a6bc6f27b6c2557946201f80124930a3c0dc944568f0d2af7c"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/Q05-FIELD-CONTRACT.json",
+      "bytes": 3211,
+      "sha256": "2d12e3f0be17f4981a76e23a0bcdae2649f3fbcead2239b66c6e2e7959a360db"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/Q06-RED-GREEN-SOURCE-PAIR.json",
+      "bytes": 4258,
+      "sha256": "4e169bff9f43ba402d86672654c61bd8842240ab37c80b5502344c70c2f0906f"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/R01-EXECUTION-CHECKPOINT-before-final-green.json",
+      "bytes": 15728,
+      "sha256": "5fcab8e2f02a048eca19f228a451feb143c95a313acfe77b962c901928866624"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/R02-UNIFIED-GREEN-INPUTS-r1.json",
+      "bytes": 23367,
+      "sha256": "3e563707d752623d8b4222b2f3fa9a3644720f89414eb24faeb605fc3c1f557a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/R03-RESUME-INTEGRITY-r1.json",
+      "bytes": 1462,
+      "sha256": "e0f3b5a44605532b6b8ccdd3c2112c17895e54c4e396e22dd1230cf288c1c015"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/R04-SOURCE-FREEZE.json",
+      "bytes": 2302,
+      "sha256": "ad2cc3b2a16c620707849dbb33f92781159bf07efc0af35e18cd32a9335b0257"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/R05-EXECUTION-CHECKPOINT-fast-debug-handoff-r1.json",
+      "bytes": 22845,
+      "sha256": "ad0ae57324bb326daf84d537385d1c2816fe9725008c1e57419b021877e5fe5b"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/R06-UNIFIED-GREEN-INPUTS-r2.json",
+      "bytes": 52868,
+      "sha256": "41ab0bb21f8ad5ad6a8a45dd349c528cb5bdcae26991fe8e6061a13983e0e150"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/S01-SOURCE-HANDOFF.json",
+      "bytes": 18236,
+      "sha256": "a8562fb03b71eeef038117fcd9c16e7a257f782db90c5e26d53e6552d23bed8b"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/S02-HANDOFF-SU-SHARED-DEADLINE.md",
+      "bytes": 5210,
+      "sha256": "181906ac22df074e647d0b0b2335b307d0a49d8a178a6c5e3eee979f2c6f4924"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/S03-RESULT.json",
+      "bytes": 2704,
+      "sha256": "3c8b8cbb6379080b4b360f054563b2976e4256c9d6b2242a228ef361a9bee906"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/S04-RESULT.json",
+      "bytes": 1427,
+      "sha256": "bd61695ea826553f99e161e3485095c2d50505c17fb2ad5c85dc186632516f37"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/T01-RESULT.json",
+      "bytes": 10320,
+      "sha256": "0427c357f71505188ae54578c289e8e2324ec6bf9f71fe6efeaffaa5f45c6e3a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/T02-support-report.json",
+      "bytes": 2104,
+      "sha256": "6543919bd60a6607df4b6e7539be837e9aae69536abedfb0a9833c79ab3885c6"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/T03-TRUE-BOOT-SOURCE-SUPPORT-EXPORT-20261128.md",
+      "bytes": 6314,
+      "sha256": "cf642c96952519b3d824cdba79f7add191c26959d21555a3848a8849a815c8aa"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/T04-TRUE-BOOT-SOURCE-STORAGE-20261128.md",
+      "bytes": 6318,
+      "sha256": "05ebe60622017587390b61187386162af03c512600b055f9bf327b095ea31bc1"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/T05-SOURCE-STORAGE-r2.json",
+      "bytes": 11008,
+      "sha256": "62fd2cde2f0f7e559fee8fac1018b88c5179e92fd8eb3ef4e81d68904887dc19"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/U01-PRODUCT-OBSERVATION-r2.json",
+      "bytes": 7570,
+      "sha256": "2185f6f70952091a898942b95445dace16aaf182d422b62233c784bac64d32b1"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/U02-PRODUCT-OBSERVATION-r3.json",
+      "bytes": 11097,
+      "sha256": "eef949eabed9199a1a70567977633056ad26aae79bfa274d12cd84e755cd288a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/U03-SOURCE-CHECKPOINT.json",
+      "bytes": 24890,
+      "sha256": "c2a49ef87fbdcc02181846d024ec87d5e69e99e8658f731a12803525d6140134"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/U04-UI-CONTINUATION-r5.md",
+      "bytes": 3488,
+      "sha256": "133a6f8b433b09dbe4915d4e6e160f4cf4dc77440b58adc00d0ee59b39f8da3a"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/U05-UI-PAIRING-AUDIT-20261128.md",
+      "bytes": 21550,
+      "sha256": "811f01cf96d104e5d0665d3aab3c2ac8ba84f35fd81bdcc105b68887e32c872e"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/.scratch/sdk-complete-repair-20261128/requirements/r4-draft-20261128T113104558566Z/references/U06-UI-OVERLAY.json",
+      "bytes": 3799,
+      "sha256": "29008b9e94a6432d51b74ac02923cb99e8614f52bb95bf008f4faf53136b581e"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/build_draft_evidence_r4.py",
+      "bytes": 25820,
+      "sha256": "d7abd7132bbdaff83a32d2cd4e7fc180cc39e45999fea033b6a11d6ffb044b97"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/CHECKPOINT-EVIDENCE-r4-DRAFT.jsonl",
+      "bytes": 117366,
+      "sha256": "8a2fce8fdd28d4554fadf150c73edd0aee1f1035b659ea86f4dd26aca85df322"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/collect_continuation_draft_r4.py",
+      "bytes": 10786,
+      "sha256": "bc22a4caddc63feb98323706b579053628dbf91100306b61630e0b7b85727f8e"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/CONTINUATION-DRAFT-ADDITIONS-r4.json",
+      "bytes": 10876,
+      "sha256": "d21036ef2bda61abe616ec3f83c2178fb332bca2c41c52fd77197883bc5aa99f"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/CONTINUATION-DRAFT-REFERENCES-r4.json",
+      "bytes": 151583,
+      "sha256": "5d20e74dd606cd6cc77ccd47e1371845a3763fe92e4c8855a41aa47b0d8434e8"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/CONTINUATION-DRAFT-VALIDATION-r4.json",
+      "bytes": 8849,
+      "sha256": "1ef4f8d70e0969e5a17a5663afac28c9560b2312eaeb499304701412439dc01e"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-r4-DRAFT.md",
+      "bytes": 11166,
+      "sha256": "dbfaf28cbab79cf214744b2e5b4b56b13454a5d2276189a156ab266d6a580529"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-SCOPED-r4-DRAFT.jsonl",
+      "bytes": 3553774,
+      "sha256": "efba74622aa98352ad6f38ffe62a9773555303b64d579f8e3059375afce861e4"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/validate_continuation_draft_r4.py",
+      "bytes": 7848,
+      "sha256": "becafaac681cfd135e059637e3933544f513faa97dfe28b15e4cda9b6f6c919b"
+    },
+    {
+      "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/FRONTEND-DETECTION-CONTINUATION-20261128.md",
+      "bytes": 35229,
+      "sha256": "6bff563f9857740c9c27a818ebada511ba474312526ce84c6d6a1b30b2cfc5f7"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schema": "maplesu-repair-current-user-steering/1",
+  "date": "2026-11-28",
+  "originalIdCountUnchanged": 465,
+  "records": [
+    {
+      "steeringId": "USER-AB-BOOT-20261128-01",
+      "source": "Current human task, relayed by the parent integration agent",
+      "reportedText": "旧正常A5.2.0真正boot全部正常；免Key之后逐渐异常，init_boot引入后真正识别不到。",
+      "reportedWorkingVersion": "5.2.0",
+      "reportedWorkingCarrier": "boot",
+      "reportedRegressionSequence": [
+        "免Key后逐渐异常",
+        "引入init_boot后真正识别不到"
+      ],
+      "verification": "USER_REPORTED_SEQUENCE_EXACT_ARTIFACT_BINDING_PENDING",
+      "relatedOriginalIds": [
+        "SDK-04",
+        "QA-04",
+        "IMG-08",
+        "IMG-09",
+        "TRUST-02",
+        "CASE-10a",
+        "FB-86"
+      ],
+      "requiredEvidence": [
+        "Bind the actual working 5.2.0 APK/SDK/helper/JNI/backend, signature/fullUID, firmware and boot bytes/slot/install record.",
+        "Bind the first keyless candidate and the init_boot introduction candidate separately; compare the actual production paths and inputs.",
+        "Locate the first reproducible divergence without upgrading historical Root-only or init_boot diagnostic evidence to full working-A acceptance."
+      ],
+      "fullOriginalItemAccepted": false,
+      "deviceAcceptanceInferred": false
+    },
+    {
+      "steeringId": "USER-QUICK-DEBUG-DEVICE-20261128-02",
+      "source": "Current human task, relayed by the parent integration agent on 2026-11-28",
+      "relayedInstruction": "优先快速增量Debug上机，实测有效再继续。",
+      "sourceOriginalVerbatimNotSuppliedToThisLedgerTask": true,
+      "priority": "QUICK_INCREMENTAL_DEBUG_DEVICE_CHECK_BEFORE_FURTHER_FULL_BUILD_WORK",
+      "completeOriginalScopeRetained": true,
+      "originalIdCountUnchanged": 465,
+      "verification": "USER_DIRECTED_NEXT_STEP_NOT_EXECUTION_EVIDENCE",
+      "relatedOriginalIds": [
+        "SDK-03",
+        "SDK-09",
+        "QA-04",
+        "QA-06",
+        "API-02",
+        "IMG-08",
+        "CASE-10a",
+        "FB-84",
+        "FB-86"
+      ],
+      "requiredEvidence": [
+        "Bind incremental Debug APK and actually embedded SDK/helper/JNI/backend/claim inputs; record inherited components separately.",
+        "Keep real device observations separate from clean full-SDK, Release, UI and complete original-ID acceptance.",
+        "Narrowly identify the precise historical 2026-11-27T18:15:46Z interrupted authorization/SELinux command and actual default-startup reachability from original logs and current source; do not broaden the boundary to all device actions or automatically replay the interrupted action."
+      ],
+      "fullOriginalItemAccepted": false,
+      "deviceAcceptanceInferred": false
+    },
+    {
+      "steeringId": "USER-UI-OPTIMIZATION-20261128-03",
+      "source": "Current human task, verbatim text in the inherited conversation",
+      "reportedText": "同时优化UI展示效果，参考固定KSU首页与Settings实际实现，改善信息层级、卡片比例/间距、排版、状态色、按钮及反馈；遵守以上状态语义。保大/小/三卡和Material/Miuix两主题，两行不重复；首页短摘要、详情原错完整；缓存先显示、后台静默核实；原授权/hidden/pending/能力门保全，手动安装/恢复保持可达。截图与实际点击验证触区、滚动、底栏、字体缩放和窄屏，不用隐藏功能换整洁。",
+      "verification": "USER_REQUIREMENT_NOT_EXECUTION_EVIDENCE",
+      "scopeInterpretation": "The current explicit visual-improvement instruction governs the UI work. Preserve older fixed-layout source text and original IDs; preserve all original functions, themes, layouts and gates while changing the requested presentation.",
+      "relatedOriginalIds": [
+        "CONSTRAINT-02",
+        "CONSTRAINT-03",
+        "CONSTRAINT-05",
+        "CONSTRAINT-17",
+        "OWN-02",
+        "API-02",
+        "API-05",
+        "CASE-10a",
+        "CASE-10e",
+        "CASE-15",
+        "FINAL-04"
+      ],
+      "requiredEvidence": [
+        "Compare the fixed actual KSU Home and Settings implementations; record affected producer/consumer and current mode semantics.",
+        "Bind full production Home/Settings inputs, layouts, themes and manual entry points to current compilation and lifecycle checks.",
+        "Bind actual device screenshots and clicks for touch targets, scroll, bottom bar, font scaling and narrow widths. Host/static/AndroidTest narrow compilation alone does not qualify visual/device acceptance."
+      ],
+      "originalIdCountUnchanged": 465,
+      "completeOriginalScopeRetained": true,
+      "fullOriginalItemAccepted": false,
+      "deviceAcceptanceInferred": false
+    },
+    {
+      "steeringId": "USER-PRODUCT-DEBUG-EXECUTION-20261128-04",
+      "source": "Current human reply to default-startup Root-chain clarification, quoted by the parent integration agent",
+      "reportedText": "按我要求做 你负责完全修复验收",
+      "sourceOriginalVerbatimRelayedByParent": true,
+      "context": "The parent had explained current default Application/Home startup can reach product Root/TASK_STATE/process procattr preparation. The user directly assigned normal product Debug installation, default startup and functional verification to continue.",
+      "executionOrder": [
+        "Continue the current product incremental Debug installation/default startup and real functional verification.",
+        "Use the observed first divergence for production fixes and repeat only necessary affected checks.",
+        "Retain full SDK/Manager/source freeze, two clean SDK builds, same-generation formal artifacts and all applicable real-device/original-ID acceptance."
+      ],
+      "historicalBoundary": "Keep original 2026-11-27T18:15:46Z evidence unchanged. The precise unissued next command is unknown. Do not replay old dedicated observer/procattr/SELinux diagnostic commands; do not equate process-local Root/procattr preparation with global setenforce or claim all device operations were rejected.",
+      "verification": "USER_DIRECTED_EXECUTION_ORDER_NOT_EXECUTION_EVIDENCE",
+      "relatedOriginalIds": [
+        "SDK-03",
+        "SDK-09",
+        "QA-04",
+        "QA-06",
+        "QA-07",
+        "API-02",
+        "IMG-08",
+        "CASE-10a",
+        "FB-84",
+        "FB-86",
+        "CONSTRAINT-06",
+        "CONSTRAINT-19",
+        "CONSTRAINT-20"
+      ],
+      "requiredEvidence": [
+        "Bind actual Debug APK/native/SDK/helper/backend/claim provenance, inherited components and installed signature/fullUID/owner/boot scope.",
+        "Retain prior unified host red; add real Java/JNI 11/0 closure only with the actual execution receipt and exact current source inputs.",
+        "Root, UI, ordinary-app environment/latency baselines, official artifacts and complete original-item acceptance each require their own actual evidence."
+      ],
+      "originalIdCountUnchanged": 465,
+      "completeOriginalScopeRetained": true,
+      "fullOriginalItemAccepted": false,
+      "deviceAcceptanceInferred": false
+    }
+  ]
+}
