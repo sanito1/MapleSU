@@ -1,0 +1,230 @@
+{
+  "schema": "maplesu-repair-input-source-variants/1",
+  "directComparisonDifferencesRetained": 7,
+  "records": [
+    {
+      "id": "I001",
+      "kind": "PORTABLE_EVIDENCE_PATH_NORMALIZATION",
+      "portableRecordSha256": "05bb4bb257708c44958bd0b26b68d57e948f1d00d289c3f3bfc7f5eb4c860b8c",
+      "declaredHistoricalRecordSha256": "ad51c790a5a397b8be2470bf6e22e90845a7f454480efd49ea8f832203f77519",
+      "historicalCheck": {
+        "state": "INDEPENDENT_ORIGINAL_CSV_DIGEST_MATCHED",
+        "source": {
+          "path": "docs/development/ultra-keyless-20261124/ACCEPTANCE.csv",
+          "exists": true,
+          "bytes": 30828,
+          "sha256": "43c5822dbae0bb576b9b31794ef5b6b8f1f6dedd39408994746190273045ff36"
+        },
+        "changedFields": [
+          "evidence_path"
+        ]
+      }
+    },
+    {
+      "id": "I002",
+      "kind": "PORTABLE_EVIDENCE_PATH_NORMALIZATION",
+      "portableRecordSha256": "900bbde0844dadfc2fcc1b959ff7aac91dbbbf008ebafce4abb5e237ec77b450",
+      "declaredHistoricalRecordSha256": "ef38b6b88a514989b3ecb6a549c85911d400e13e2bc606b32efe448883efb160",
+      "historicalCheck": {
+        "state": "INDEPENDENT_ORIGINAL_CSV_DIGEST_MATCHED",
+        "source": {
+          "path": "docs/development/ultra-keyless-20261124/ACCEPTANCE.csv",
+          "exists": true,
+          "bytes": 30828,
+          "sha256": "43c5822dbae0bb576b9b31794ef5b6b8f1f6dedd39408994746190273045ff36"
+        },
+        "changedFields": [
+          "evidence_path"
+        ]
+      }
+    },
+    {
+      "id": "I003",
+      "kind": "PORTABLE_EVIDENCE_PATH_NORMALIZATION",
+      "portableRecordSha256": "1075f8a1b38a6ff9efee5d134635e6a2fd5dbb8588d390a414a4b9677c78e90e",
+      "declaredHistoricalRecordSha256": "ff337732dd23a2bdb51329a32f8f23325741023792e2b0c4f4c2b72ca75146af",
+      "historicalCheck": {
+        "state": "INDEPENDENT_ORIGINAL_CSV_DIGEST_MATCHED",
+        "source": {
+          "path": "docs/development/ultra-keyless-20261124/ACCEPTANCE.csv",
+          "exists": true,
+          "bytes": 30828,
+          "sha256": "43c5822dbae0bb576b9b31794ef5b6b8f1f6dedd39408994746190273045ff36"
+        },
+        "changedFields": [
+          "evidence_path"
+        ]
+      }
+    },
+    {
+      "id": "CONSTRAINT-08",
+      "kind": "CORRECTED_CURRENT_CONSTRAINT_AND_RETAINED_OLDER_VARIANT",
+      "currentSource": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 312,
+        "originalRow": "8. 去除不必要SDK Key是必达目标：在现有通道稳定后实施身份/签名与持久授权方案，消除手动配对、重复注入和打开Manager才启动的依赖；独立评估用于确定实施方案，不能替代最终交付。",
+        "originalRowSha256": "a26aabac2e3dd5f1ea1d415b198015854c9a779d3b6b9d84d12b3e4b3872c930",
+        "recordedSha256": "f02553ff78483d0df5ae28da5c238e3794a42a4043eba69553f5633367e29fda",
+        "recordedHashBasis": [
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": false,
+        "numberedBodySha256": "f02553ff78483d0df5ae28da5c238e3794a42a4043eba69553f5633367e29fda",
+        "matchesRecorded": true
+      },
+      "continuousRecord": {
+        "id": "CONSTRAINT-08",
+        "text": "去除不必要SDK Key是必达目标：在现有通道稳定后实施身份/签名与持久授权方案，消除手动配对、重复注入和打开Manager才启动的依赖；独立评估用于确定实施方案，不得替代最终交付。",
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "line": 312,
+          "originalTextSha256": "f02553ff78483d0df5ae28da5c238e3794a42a4043eba69553f5633367e29fda"
+        },
+        "state": "CONTINUOUS_REVIEW_REQUIRED",
+        "acceptance": "所有受影响需求同时满足本约束；源码、选源、正式产物及设备效果独立核定。"
+      },
+      "currentRecordSha256": "9e2a2502c4145fb7a04b6d10a521a43e376b0fc3ac0a93579c134ce09274703c",
+      "continuousRecordSha256": "4d5145b519f7b89594e68adbf2485f23802ec7e5447713439f2461196a8d5f02",
+      "historicalOriginal": null,
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CONSTRAINT-09",
+      "kind": "CORRECTED_CURRENT_CONSTRAINT_AND_RETAINED_OLDER_VARIANT",
+      "currentSource": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 313,
+        "originalRow": "9. 开发人员按独立所有权并行，集成负责人管理需求、依赖、边界、证据和验收。不得覆盖已有未提交改动。",
+        "originalRowSha256": "148116f453a5c2a85c6decbaec2379ee70bf3261b6bd8195904687ee15ae514d",
+        "recordedSha256": "58087f23079e07c3d0feb0de730152a1986bed7e0af1408e23411b6cab7dad31",
+        "recordedHashBasis": [
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": false,
+        "numberedBodySha256": "58087f23079e07c3d0feb0de730152a1986bed7e0af1408e23411b6cab7dad31",
+        "matchesRecorded": true
+      },
+      "continuousRecord": {
+        "id": "CONSTRAINT-09",
+        "text": "组件维护按独立所有权并行，集成维护管理需求、依赖、边界、证据和验收。不得覆盖已有未提交改动。",
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "line": 264,
+          "originalTextSha256": "55a3e577bb3b55b16f54a93247a98cdad26f72d078334108cc7beb0d01d65fe3"
+        },
+        "state": "CONTINUOUS_REVIEW_REQUIRED",
+        "acceptance": "所有受影响需求同时满足本约束；源码、选源、正式产物及设备效果独立核定。"
+      },
+      "currentRecordSha256": "c775912aafefe6c90192559bc4de15c4f8802e9dee1dc5fad31858f6add2f9b6",
+      "continuousRecordSha256": "93ab0880919dd73ab790900519a80e66fc9837c353f929f9ba3237a8c5e21c76",
+      "historicalOriginal": {
+        "text": "子代理按独立所有权并行，主代理管理需求、依赖、边界、证据和验收。不得覆盖已有未提交改动。",
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "line": 264,
+          "originalTextSha256": "55a3e577bb3b55b16f54a93247a98cdad26f72d078334108cc7beb0d01d65fe3"
+        }
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CONSTRAINT-19",
+      "kind": "CORRECTED_CURRENT_CONSTRAINT_AND_RETAINED_OLDER_VARIANT",
+      "currentSource": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 325,
+        "originalRow": "19. 2026-11-17最新统筹要求覆盖此前小批次验证节奏：先完成拟交付版本全部源码、公共接口、选源与约束收口，再由唯一测试负责人统一执行受影响回归、Boot_Research单轮和匹配设备验收。禁止改一点回归一点，不以继续增加小批次、冻结包或重复归集候选代替产品集成。集成负责人统筹常驻宿主→P7身份生产端、P3完整独立回执→P4凭据生命周期、独立Ultra init_boot桥、同代正式交付四条关键链。未解除的实际停止范围明确保留，源码未变且证据有效的项目不重跑；减少测试不减最终验收。",
+        "originalRowSha256": "085b132cf390e4e74ce19f57294294d7d4e61744fcb5f75484d83a534b02278b",
+        "recordedSha256": "a12645a12f673f1dd641809b734e9123a9733e56f116e618da58f131c77314c8",
+        "recordedHashBasis": [
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": false,
+        "numberedBodySha256": "a12645a12f673f1dd641809b734e9123a9733e56f116e618da58f131c77314c8",
+        "matchesRecorded": true
+      },
+      "continuousRecord": {
+        "id": "CONSTRAINT-19",
+        "text": "2026-11-17最新统筹要求覆盖此前小批次验证节奏：先完成拟交付版本全部源码、公共接口、选源与约束收口，再由唯一测试执行统一执行受影响回归、Boot_Research单轮和匹配设备验收。禁止改一点回归一点，不以继续增加小批次、冻结包或重复归集候选代替产品集成。集成维护统筹常驻宿主→P7身份生产端、P3完整独立回执→P4凭据生命周期、独立Ultra init_boot桥、同代正式交付四条关键链。未解除的实际停止范围明确保留，源码未变且证据有效的项目不重跑；减少测试不减最终验收。",
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "line": 276,
+          "originalTextSha256": "bbe9aadb3f539c6fa331a9b2a19fd9f243faeebe174772abf5b657dd47f90ebb"
+        },
+        "state": "CONTINUOUS_REVIEW_REQUIRED",
+        "acceptance": "所有受影响需求同时满足本约束；源码、选源、正式产物及设备效果独立核定。"
+      },
+      "currentRecordSha256": "8c4e9cdd697d76b02b142c6dc001de90f2913183415f950e78cde7f41f3b7c3b",
+      "continuousRecordSha256": "d6b1c861a912375ddf3b4e52b14ca4ab18c7f6128306961ca741fb2731323cef",
+      "historicalOriginal": {
+        "text": "2026-11-17最新统筹要求覆盖此前小批次验证节奏：先完成拟交付版本全部源码、公共接口、选源与约束收口，再由唯一测试代理统一执行受影响回归、Boot_Research单轮和匹配设备验收。禁止改一点回归一点，不以继续增加小批次、冻结包或重复归集候选代替产品集成。主代理统筹常驻宿主→P7身份生产端、P3完整独立回执→P4凭据生命周期、独立Ultra init_boot桥、同代正式交付四条关键链。未解除的实际停止范围明确保留，源码未变且证据有效的项目不重跑；减少测试不减最终验收。",
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "line": 276,
+          "originalTextSha256": "bbe9aadb3f539c6fa331a9b2a19fd9f243faeebe174772abf5b657dd47f90ebb"
+        }
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CONSTRAINT-20",
+      "kind": "CORRECTED_CURRENT_CONSTRAINT_AND_RETAINED_OLDER_VARIANT",
+      "currentSource": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 327,
+        "originalRow": "20. 当前阶段出口依次为：TRUST-02真实宿主/发布位置和producer实际交付，或准确记录具体停止交点；已选源合成一套主线，保留P2改动并清楚列未合入路径；Boot_Research按内容去重仅跑一轮、逐图记录真实成功与首错；产出同代SDK/helper/payload/backend/APK，在匹配设备证明“修补→未打开Manager冷启动自动安装→Manager识别→实际Root/SU”。源码缺口与自动审批停止分别记账，不将尚未实施的架构误写成审批拒绝。状态见`主线集成`（开发证据未随公开快照分发：`SDK-REFACTOR-INTEGRATION.md`）。",
+        "originalRowSha256": "9bfc7eeed85b82d96e61a2a8824e5b33ab97611dbc53e08c878b978e6528716d",
+        "recordedSha256": "28f1189d0bc2777cc791083950ab4a006a0fa45eb8db0f8d3c4ee97255cbc7fa",
+        "recordedHashBasis": [
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": false,
+        "numberedBodySha256": "28f1189d0bc2777cc791083950ab4a006a0fa45eb8db0f8d3c4ee97255cbc7fa",
+        "matchesRecorded": true
+      },
+      "continuousRecord": {
+        "id": "CONSTRAINT-20",
+        "text": "当前阶段出口依次为：TRUST-02真实宿主/发布位置和producer实际交付，或准确记录具体停止交点；已选源合成一套主线，保留P2改动并清楚列未合入路径；Boot_Research按内容去重仅跑一轮、逐图记录真实成功与首错；产出同代SDK/helper/payload/backend/APK，在匹配设备证明“修补→未打开Manager冷启动自动安装→Manager识别→实际Root/SU”。源码缺口与自动审批停止分别记账，不将尚未实施的架构误写成审批拒绝。状态见[主线集成](SDK-REFACTOR-INTEGRATION.md)。",
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "line": 278,
+          "originalTextSha256": "258a52d0886c304b93f9b435721069bdbbb904fdb80c5b7dfb9bfdcf89507076"
+        },
+        "state": "CONTINUOUS_REVIEW_REQUIRED",
+        "acceptance": "所有受影响需求同时满足本约束；源码、选源、正式产物及设备效果独立核定。"
+      },
+      "currentRecordSha256": "9784c84b1dc248b536ea16b158d9d919aa2c14a079ab4e091413532428f442fe",
+      "continuousRecordSha256": "d3871224d9147b6362737337226f6089fb3b8b123f558c063ff6dc115071bc11",
+      "historicalOriginal": {
+        "text": "当前阶段出口依次为：TRUST-02真实宿主/发布位置和producer实际交付，或准确记录具体停止交点；已选源合成一套主线，保留P2改动并清楚列未合入路径；Boot_Research按内容去重仅跑一轮、逐图记录真实成功与首错；产出同代SDK/helper/payload/backend/APK，在匹配设备证明“修补→未打开Manager冷启动自动安装→Manager识别→实际Root/SU”。源码缺口与自动审批停止分别记账，不将尚未实施的架构误写成审批拒绝。状态见[主线集成](SDK-REFACTOR-INTEGRATION.md)。",
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "line": 278,
+          "originalTextSha256": "258a52d0886c304b93f9b435721069bdbbb904fdb80c5b7dfb9bfdcf89507076"
+        }
+      },
+      "qualifiesFullOriginalItem": false
+    }
+  ],
+  "rule": "Portable byte integrity, current source text and historical digests have separate bases; no original input is rewritten."
+}

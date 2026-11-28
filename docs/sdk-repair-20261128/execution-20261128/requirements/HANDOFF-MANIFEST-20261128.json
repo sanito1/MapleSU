@@ -1,0 +1,54 @@
+{
+  "schema": "maplesu-handoff-documents-manifest/1",
+  "recordedUtc": "2026-11-28T12:53:43.622922+00:00",
+  "status": "SOURCE_ONLY_HANDOFF_CHECKPOINT",
+  "fullOriginalItemsAccepted": 0,
+  "files": [
+    {
+      "repoRelativePath": "docs/sdk-repair-20261128/MIGRATION-HANDOFF-20261128.md",
+      "bytes": 13734,
+      "sha256": "07ccde7dcc1d18ec642007e461c83e82944cda27f1139b0c67e6b475e9fd8dd7"
+    },
+    {
+      "repoRelativePath": "docs/sdk-repair-20261128/CONTINUATION-PROMPT-zh-CN-20261128.md",
+      "bytes": 14253,
+      "sha256": "56c22619f0ffb171cab8017005af675982a5645073800511b41400fd236f8f7b"
+    },
+    {
+      "repoRelativePath": "docs/sdk-repair-20261128/CONTINUATION-PROMPT-en-20261128.md",
+      "bytes": 18644,
+      "sha256": "fbe3d89642ac62279ac3023112790cd44f2c16a5f2f77e31a2d69813d1535e97"
+    },
+    {
+      "repoRelativePath": "docs/sdk-repair-20261128/FRONTEND-DETECTION-CONTINUATION-20261128.md",
+      "bytes": 994,
+      "sha256": "f57a10cc13516fda1ff845897edf20b3edd201f7196d45067cae96c6a8a66040"
+    },
+    {
+      "repoRelativePath": "docs/sdk-repair-20261128/execution-20261128/requirements/ORIGINAL-ID-INDEX-20261128.md",
+      "bytes": 15536,
+      "sha256": "2d1f4bbd4883568d1d08740ef937886bf894357a18d46487b12f45b3e23ed896"
+    },
+    {
+      "repoRelativePath": "docs/sdk-repair-20261128/execution-20261128/requirements/HANDOFF-REQUIREMENTS-BILINGUAL-20261128.json",
+      "bytes": 27239,
+      "sha256": "1076a5b99125c9fb12063136869b93afa201efc3cb06f9bb89f3c63e25677222"
+    },
+    {
+      "repoRelativePath": "docs/sdk-repair-20261128/execution-20261128/requirements/HANDOFF-EVIDENCE-REFERENCES-20261128.json",
+      "bytes": 13495,
+      "sha256": "45d9de75ad4d751cbd83170bb43b28453bc117bc431e133df4b9732d80461e91"
+    },
+    {
+      "repoRelativePath": "docs/sdk-repair-20261128/CURRENT-STATUS.md",
+      "bytes": 29595,
+      "sha256": "56415b431cb442dc79ba06bbd764549768a2ec42330fb57f848a22bec8d974ae"
+    },
+    {
+      "repoRelativePath": "docs/sdk-repair-20261128/execution-20261128/requirements/HANDOFF-VALIDATION-20261128.json",
+      "bytes": 1936,
+      "sha256": "5b3b28da7329bfd6c01dabf1d2fdf5f989882046c8a9e556014c57d6309b2797"
+    }
+  ],
+  "privateOriginalDraftBaselineLogicalKey": "private.evidence/requirements/r4-before-finalization-20261128T124041175941Z/BASELINE.json"
+}

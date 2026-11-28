@@ -1,0 +1,467 @@
+{
+  "schema": "maplesu-current-status-append-checkpoint/1",
+  "capturedAtUtc": "2026-11-28T09:58:23.646041+00:00",
+  "before": {
+    "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/CURRENT-STATUS-before.md",
+    "bytes": 17364,
+    "sha256": "f114f04fb1597d3d8799abdce28ee455f2332062ec86a5e3ee8495d1dbacbd6e"
+  },
+  "after": {
+    "path": "docs/sdk-repair-20261128/CURRENT-STATUS.md",
+    "bytes": 27180,
+    "sha256": "d62bbbe77631b5d6d43ab3086463c64fa20011e8c6a0d67987ef53476dbb147c"
+  },
+  "afterCapturedCopy": {
+    "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/CURRENT-STATUS-after.md",
+    "bytes": 27180,
+    "sha256": "d62bbbe77631b5d6d43ab3086463c64fa20011e8c6a0d67987ef53476dbb147c"
+  },
+  "diff": {
+    "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-r3.diff",
+    "bytes": 10790,
+    "sha256": "f7c1894b0054cdd4303ebc10a850d02aa2da1b125377c11f0a2c642508199ff8"
+  },
+  "references": [
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PADDING-CAPACITY.json",
+      "bytes": 31263,
+      "sha256": "a177285b9b744ca0c588bc6bd3b63979b3229154275fd3c4a64671ab1e9381d8",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PADDING-CAPACITY.json",
+        "bytes": 31263,
+        "sha256": "a177285b9b744ca0c588bc6bd3b63979b3229154275fd3c4a64671ab1e9381d8"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PAYLOAD-CAPACITY.json",
+      "bytes": 3973,
+      "sha256": "f809205e32ac3845f8ec8228e2264f6680816fe68c7f109daecad6183fa18bfb",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/PAYLOAD-CAPACITY.json",
+        "bytes": 3973,
+        "sha256": "f809205e32ac3845f8ec8228e2264f6680816fe68c7f109daecad6183fa18bfb"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_padding_capacity.py",
+      "bytes": 6893,
+      "sha256": "1e2b534e5b276b91381e0b1e59016c8e8e7c9684b04d94d91a7f7f876697a7ff",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_padding_capacity.py",
+        "bytes": 6893,
+        "sha256": "1e2b534e5b276b91381e0b1e59016c8e8e7c9684b04d94d91a7f7f876697a7ff"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_payload_capacity.py",
+      "bytes": 3092,
+      "sha256": "b9efb4aaa7868027ecf2ffa963c220f0e11872edc3eb28183b16f9d272b4c02b",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/ab/true-boot-readiness-20261128/inspect_payload_capacity.py",
+        "bytes": 3092,
+        "sha256": "b9efb4aaa7868027ecf2ffa963c220f0e11872edc3eb28183b16f9d272b4c02b"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-APK-GRADLE-EXECUTION.json",
+      "bytes": 2705,
+      "sha256": "2df4bb38777a51d9f30eb9f51e5d31fbe4ef9b4565229441f270ec81dfe4c9aa",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-APK-GRADLE-EXECUTION.json",
+        "bytes": 2705,
+        "sha256": "2df4bb38777a51d9f30eb9f51e5d31fbe4ef9b4565229441f270ec81dfe4c9aa"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-DELIVERY.json",
+      "bytes": 986,
+      "sha256": "fe9ae5c4ce3a37e6bdc1e4dcf57b8a3140f59409d281687c6a509c16541c1a3b",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-DELIVERY.json",
+        "bytes": 986,
+        "sha256": "fe9ae5c4ce3a37e6bdc1e4dcf57b8a3140f59409d281687c6a509c16541c1a3b"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-SOURCE-SNAPSHOT.json",
+      "bytes": 4802148,
+      "sha256": "af3f8e8fc45499eb151c9e5beff1ab94a7b11557f8f2a53abed90a38b16696df",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/DEBUG-SOURCE-SNAPSHOT.json",
+        "bytes": 4802148,
+        "sha256": "af3f8e8fc45499eb151c9e5beff1ab94a7b11557f8f2a53abed90a38b16696df"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-ADDITIONAL-INPUTS.json",
+      "bytes": 129681,
+      "sha256": "f903498c0f2396432cfc98603f994e48087e42abc819b90f9958f6f7d14d20c3",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-ADDITIONAL-INPUTS.json",
+        "bytes": 129681,
+        "sha256": "f903498c0f2396432cfc98603f994e48087e42abc819b90f9958f6f7d14d20c3"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-NATIVE-INPUTS-r1.json",
+      "bytes": 6614,
+      "sha256": "c8e26068de33a3191bf344ea197df5749b5f3822b56a23939fecabf28f6f5883",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-NATIVE-INPUTS-r1.json",
+        "bytes": 6614,
+        "sha256": "c8e26068de33a3191bf344ea197df5749b5f3822b56a23939fecabf28f6f5883"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-POLICY-INPUTS-r1.json",
+      "bytes": 715136,
+      "sha256": "13ff186d1e4add7566a05e9006d4ab02b697d6f2a4564e9cf86d340f6af3cbe2",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/MANAGER-POLICY-INPUTS-r1.json",
+        "bytes": 715136,
+        "sha256": "13ff186d1e4add7566a05e9006d4ab02b697d6f2a4564e9cf86d340f6af3cbe2"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/RESULT.json",
+      "bytes": 94916,
+      "sha256": "66124399ae5913af46845c1daceeee12bf2222048c4fd55e3b4bdb405b31c34f",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/apk-audit-r3/RESULT.json",
+        "bytes": 94916,
+        "sha256": "66124399ae5913af46845c1daceeee12bf2222048c4fd55e3b4bdb405b31c34f"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-native-inputs-r1/EXECUTION.json",
+      "bytes": 2463,
+      "sha256": "c20cc83ef7bfddb8bb0a0ce8dac21cf2da8a7762344d99e059f889760644eb8a",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-native-inputs-r1/EXECUTION.json",
+        "bytes": 2463,
+        "sha256": "c20cc83ef7bfddb8bb0a0ce8dac21cf2da8a7762344d99e059f889760644eb8a"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-native-inputs-r1/gradle.log",
+      "bytes": 99660,
+      "sha256": "0f04b628579e84fa80e8af663d10099c3ba12f320a43580b0444256cfb8d084a",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-policy-inputs-r1/EXECUTION.json",
+      "bytes": 2705,
+      "sha256": "2df4bb38777a51d9f30eb9f51e5d31fbe4ef9b4565229441f270ec81dfe4c9aa",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-policy-inputs-r1/EXECUTION.json",
+        "bytes": 2705,
+        "sha256": "2df4bb38777a51d9f30eb9f51e5d31fbe4ef9b4565229441f270ec81dfe4c9aa"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebug-policy-inputs-r1/gradle.log",
+      "bytes": 78923,
+      "sha256": "9b6972c6d63a72b8d0809946bc9cf264d136683627f0021ba2f8cbbc32bb019c",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebugAndroidTest-online-r1/EXECUTION.json",
+      "bytes": 2698,
+      "sha256": "4b51115bfe916f0a4890e4bcfee838a1911b01d43dfad38d882c977ea58a1df4",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/gradle-assembleDebugAndroidTest-online-r1/EXECUTION.json",
+        "bytes": 2698,
+        "sha256": "4b51115bfe916f0a4890e4bcfee838a1911b01d43dfad38d882c977ea58a1df4"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/test-apk-audit-r1/RESULT.json",
+      "bytes": 3964,
+      "sha256": "69735fc1214e1e203daf8fd781009b18a867443a515147f37fa3ef0ba78107e9",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/build-pairing/debug-r2/test-apk-audit-r1/RESULT.json",
+        "bytes": 3964,
+        "sha256": "69735fc1214e1e203daf8fd781009b18a867443a515147f37fa3ef0ba78107e9"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/REPORT.md",
+      "bytes": 9472,
+      "sha256": "27a938af1edd4e3925a228ccdcf9f3f3614ab05bf793027074dcaddb0e0c1e2f",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/REPORT.md",
+        "bytes": 9472,
+        "sha256": "27a938af1edd4e3925a228ccdcf9f3f3614ab05bf793027074dcaddb0e0c1e2f"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/RESULT.json",
+      "bytes": 30312,
+      "sha256": "77524e933a45266efef03cc95cf4e8c01625166b5cb20c1b73ba7eb72e31e0d6",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/RESULT.json",
+        "bytes": 30312,
+        "sha256": "77524e933a45266efef03cc95cf4e8c01625166b5cb20c1b73ba7eb72e31e0d6"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/all-deltas-2099.jsonl",
+      "bytes": 982921,
+      "sha256": "a204f51fda3af9b55b79ffa0fc1921c39e8b0a34f8c5472c831870c6f81a8efb",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/all-deltas-2099.jsonl",
+        "bytes": 982921,
+        "sha256": "a204f51fda3af9b55b79ffa0fc1921c39e8b0a34f8c5472c831870c6f81a8efb"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/members-83.jsonl",
+      "bytes": 49123,
+      "sha256": "ec3457ce58da0bde74329c16e26f1b30755e54643d178b39e3f701eae7797872",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/members-83.jsonl",
+        "bytes": 49123,
+        "sha256": "ec3457ce58da0bde74329c16e26f1b30755e54643d178b39e3f701eae7797872"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/sdk-migration-38.json",
+      "bytes": 95706,
+      "sha256": "d255f3ad18cac402b0eb04286ee6747ffd47cd9d400411fa408a6d21faf7a4c4",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/sdk-migration-38.json",
+        "bytes": 95706,
+        "sha256": "d255f3ad18cac402b0eb04286ee6747ffd47cd9d400411fa408a6d21faf7a4c4"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/t-missing-44.json",
+      "bytes": 114491,
+      "sha256": "d8b129d9e36cbfc3a54e1784233e40131f6b0574b1041bf5056d7efcafd86bd8",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/deadline/sdk/member-gate-followup/t-missing-44.json",
+        "bytes": 114491,
+        "sha256": "d8b129d9e36cbfc3a54e1784233e40131f6b0574b1041bf5056d7efcafd86bd8"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/RESULT.json",
+      "bytes": 5133,
+      "sha256": "65af6edce4337e98d2eb87ffe03243f4dfdd67ef0cafd68d5bc7af860dd0299f",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/boot-after.log",
+      "bytes": 38,
+      "sha256": "23261e216f30f6c9ac71a6dd58a031c631fd2613642d0e0f70c1dafa9fe7dd4f",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/boot-before.log",
+      "bytes": 38,
+      "sha256": "23261e216f30f6c9ac71a6dd58a031c631fd2613642d0e0f70c1dafa9fe7dd4f",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/sdk-snapshot-once.log",
+      "bytes": 896,
+      "sha256": "73b4650a89ef5023629d9ae79422cf11068a30c4dc8e71f14a6c5911cef7420c",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/device-functional/sdk-snapshot-debug-r2-r1/target-logcat.log",
+      "bytes": 48511,
+      "sha256": "a4f7af99a14035f39b4ec185ab9a9f6557ff82ab84d8c4f41145812f9144ec67",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/publication-gate/REGISTRY-BOUNDARY-FOLLOWUP.md",
+      "bytes": 13590,
+      "sha256": "319d603bb4af0141596acfeb75bcf484006b3419be4be9117af449ae9e627e61",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/publication-gate/REGISTRY-BOUNDARY-FOLLOWUP.md",
+        "bytes": 13590,
+        "sha256": "319d603bb4af0141596acfeb75bcf484006b3419be4be9117af449ae9e627e61"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/publication-gate/REGISTRY-BOUNDARY-SOURCES.json",
+      "bytes": 3133,
+      "sha256": "b67e3f9df02095da57ede86a2ab79a5e7731ad25f04fad65fa347da7a96007bf",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/.scratch/sdk-complete-repair-20261128/publication-gate/REGISTRY-BOUNDARY-SOURCES.json",
+        "bytes": 3133,
+        "sha256": "b67e3f9df02095da57ede86a2ab79a5e7731ad25f04fad65fa347da7a96007bf"
+      }
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/BASELINE-ASSESSMENT.json",
+      "bytes": 4431,
+      "sha256": "e4c838a7476881702ec04c197ef9313b3755642bde6bc02ac1b93267732ad0a2",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/BASELINE.json",
+      "bytes": 159068,
+      "sha256": "dd274f929882473e1a7f041f24ed4da2671585c3fcb6364b0558999a3b0d5a08",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/at-five-seconds.png",
+      "bytes": 1491905,
+      "sha256": "c146856eeedb53877abf1fd94de65d5301b88eb6d53afe33916a283f2eb41ba9",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/at-nine-seconds.png",
+      "bytes": 1490532,
+      "sha256": "6a64b906de0a62833150e050f8e145443d58910d59e4db11d5f906fd86917b0a",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/b-health-banner.json",
+      "bytes": 10266,
+      "sha256": "be9936ec83d2541fe9f6e3441459ab96ecee69bf98cd4a96b036e39e66febb71",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/b-return-home.json",
+      "bytes": 5571,
+      "sha256": "346ee03515c80f458428ab8f09e0633c4aa78e47efac3de4989ca01b1083cc7c",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/first-frame.png",
+      "bytes": 946425,
+      "sha256": "6477cf2b2ea060cc3f7a06f31feb2448c20fc8d56edab9e524ff7b30793a2b45",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-B-r1/first-session-logcat.stdout.txt",
+      "bytes": 68471,
+      "sha256": "91d723624221af9b6bbc33ad2b1a485ca76d66a5fcc6c46024456339accaa8c5",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/FIRST-DEBUG-OBSERVATION.json",
+      "bytes": 5052,
+      "sha256": "0e4a194e047a3d0dc256515e9fb89e3f9f0f3632e300b8ead6943be70c71968a",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/INSTALL.json",
+      "bytes": 39762,
+      "sha256": "6dbf3e96ea48d593f7ce7c0737732caee451936cf962085ecb146bcaf46d0a32",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/LAUNCH.json",
+      "bytes": 174977,
+      "sha256": "bcb8e3e547d6f4d1bcafcc71f08d6e4f736be9ce9d7467b519862f37110f7668",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/at-five-seconds.png",
+      "bytes": 1454294,
+      "sha256": "17519b880254786830904c382ab13d02e980043ac1c57ce29a666c22a619fdaa",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/at-nine-seconds.png",
+      "bytes": 1452708,
+      "sha256": "26a5ca9c3ef7de7fb249cb56c4243337d85a88cb1bfdfeb1466f06b594b5cceb",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/first-frame.png",
+      "bytes": 521394,
+      "sha256": "dbd553c8d753da4d6a0ac750d1bee1529e44391ab80b067a6f3625bad1b2a21d",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/first-session-logcat.stdout.txt",
+      "bytes": 75951,
+      "sha256": "1cbc7f20642080c905b864c982ec8bf72cdc40fe1c8fb117b9529ca2a22193a8",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/ui/device-debug/product-debug-r1/installation-and-first-session-logcat.stdout.txt",
+      "bytes": 90001,
+      "sha256": "27e82d1b6a57a20802934495aa26f2de8a222aa5c447a195abb5810fc24c9a30",
+      "retention": "ORIGINAL_ONLY; raw evidence remains at its original path"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/ab/TRUE-BOOT-PADDING-CAPACITY-20261128.md",
+      "bytes": 7137,
+      "sha256": "00de7f43faaaf3f35379a5112c2d55461a52ee684ae1211e773b781c3b0436b2",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/ab/TRUE-BOOT-PADDING-CAPACITY-20261128.md",
+        "bytes": 7137,
+        "sha256": "00de7f43faaaf3f35379a5112c2d55461a52ee684ae1211e773b781c3b0436b2"
+      }
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CHECKPOINT-EVIDENCE-r3.jsonl",
+      "bytes": 13995,
+      "sha256": "0d7240286f295c666bccf6887c2a5c0db562f97693a3e2d2e19a36f83ff0d5f3",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/CHECKPOINT-EVIDENCE-r3.jsonl",
+        "bytes": 13995,
+        "sha256": "0d7240286f295c666bccf6887c2a5c0db562f97693a3e2d2e19a36f83ff0d5f3"
+      }
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-REFERENCES-r2.json",
+      "bytes": 52613,
+      "sha256": "62135c1b4e7751c74dcc46345221cf4c423f3652afcffde4af7053bc61412a24",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-REFERENCES-r2.json",
+        "bytes": 52613,
+        "sha256": "62135c1b4e7751c74dcc46345221cf4c423f3652afcffde4af7053bc61412a24"
+      }
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/EVIDENCE-OVERLAY.jsonl",
+      "bytes": 79327,
+      "sha256": "452ebabcef80a35636adac066f72a61b7f848f6c9d87b1b3450ecee96faf4c12",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/EVIDENCE-OVERLAY.jsonl",
+        "bytes": 79327,
+        "sha256": "452ebabcef80a35636adac066f72a61b7f848f6c9d87b1b3450ecee96faf4c12"
+      }
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+      "bytes": 3235273,
+      "sha256": "de48fe03350b47cf17666d593a10e0214d6e50e1c89d380a2851f0ac13a7221f",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "bytes": 3235273,
+        "sha256": "de48fe03350b47cf17666d593a10e0214d6e50e1c89d380a2851f0ac13a7221f"
+      }
+    },
+    {
+      "path": "docs/sdk-repair-20261128/execution-20261128/requirements/SUMMARY.json",
+      "bytes": 806,
+      "sha256": "5e35b666fc912dca4b9107a59224bfe2ad29e3d3aeaa3887f87b629409c3a4ec",
+      "capturedCopy": {
+        "path": ".scratch/sdk-complete-repair-20261128/requirements/current-status-r3-20261128T095823546294Z/references/docs/sdk-repair-20261128/execution-20261128/requirements/SUMMARY.json",
+        "bytes": 806,
+        "sha256": "5e35b666fc912dca4b9107a59224bfe2ad29e3d3aeaa3887f87b629409c3a4ec"
+      }
+    }
+  ],
+  "oldBytesPreservedExceptNavigationInsertion": true,
+  "publicDocumentDeviceSerialAdded": false,
+  "rawDeviceEvidenceCopiedThisAppend": false,
+  "originalIdCount": 465,
+  "fullOriginalStatusCounts": {
+    "NOT_RUN": 465
+  },
+  "scopedEvidenceRecords": 21,
+  "fullOriginalItemAcceptancesAdded": 0,
+  "productionSourceEdits": 0,
+  "buildCommandsStarted": 0,
+  "deviceCommandsStarted": 0,
+  "oldDiagnosticActionsRetried": 0
+}

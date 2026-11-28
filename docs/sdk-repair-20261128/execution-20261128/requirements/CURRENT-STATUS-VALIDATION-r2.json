@@ -1,0 +1,17 @@
+{
+  "schema": "maplesu-current-status-append-validation/1",
+  "validatedUtc": "2026-11-28T09:28:29.072967+00:00",
+  "passed": true,
+  "originalLines": 21,
+  "originalBytes": 2827,
+  "originalBytesPreserved": true,
+  "onlyNavigationAndAppendAdded": true,
+  "referencesVerified": 51,
+  "originalIdCount": 465,
+  "fullOriginalStatusCounts": {
+    "NOT_RUN": 465
+  },
+  "productActions": 0,
+  "checkpointSha256": "62135c1b4e7751c74dcc46345221cf4c423f3652afcffde4af7053bc61412a24",
+  "currentStatusSha256": "f114f04fb1597d3d8799abdce28ee455f2332062ec86a5e3ee8495d1dbacbd6e"
+}

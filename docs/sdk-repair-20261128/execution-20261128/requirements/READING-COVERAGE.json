@@ -1,0 +1,578 @@
+{
+  "schema": "maplesu-original-reading-coverage/1",
+  "createdUtc": "2026-11-28T09:04:49.850405+00:00",
+  "scope": "Full raw-text reading receipts and whole structured-file parsing; no production or device acceptance",
+  "rawTextSources": [
+    {
+      "path": "docs/sdk-repair-20261128/inputs/SDK-REFACTOR-PROGRESS.md",
+      "bytes": 263035,
+      "sha256": "bc9b643a60b6a37db02754534a2ca1b3317bcfbb85b3716363357a0b6cdfef46",
+      "lines": 1440,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          1440
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/READING-RECEIPT.json",
+          "bytes": 12360,
+          "sha256": "45a5aec0d750dc2bcb0ae74cfbcb4d7f4260ae20fe4416828c31187d4db478c2"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/SDK-REFACTOR-REQUIREMENTS.md",
+      "bytes": 218872,
+      "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19",
+      "lines": 785,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          785
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/READING-RECEIPT.json",
+          "bytes": 12360,
+          "sha256": "45a5aec0d750dc2bcb0ae74cfbcb4d7f4260ae20fe4416828c31187d4db478c2"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/CURRENT-STATUS.md",
+      "bytes": 2827,
+      "sha256": "86c9eeb4788207171ce8477916792df605cc1998126dcb80a59cb3be28986f9d",
+      "lines": 21,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/READING-RECEIPT.json",
+          "bytes": 12360,
+          "sha256": "45a5aec0d750dc2bcb0ae74cfbcb4d7f4260ae20fe4416828c31187d4db478c2"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/SDK-COMPLETE-REPAIR-DEVELOPMENT-20261128.md",
+      "bytes": 5616,
+      "sha256": "afa59e61bd11fdd8d8220a9e54313dc61672d2eb07b9e12ef87afc933bc0310b",
+      "lines": 34,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          34
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/READING-RECEIPT.json",
+          "bytes": 12360,
+          "sha256": "45a5aec0d750dc2bcb0ae74cfbcb4d7f4260ae20fe4416828c31187d4db478c2"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/KEYLESS-DEVELOPMENT.md",
+      "bytes": 45862,
+      "sha256": "eabd44ebb0e4b86bd4113614c3f41195d4d23f93e1882e89048a2cd642e07771",
+      "lines": 217,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          217
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/READING-RECEIPT.json",
+          "bytes": 12360,
+          "sha256": "45a5aec0d750dc2bcb0ae74cfbcb4d7f4260ae20fe4416828c31187d4db478c2"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/KPATCH-NEXT-FUNCTION-MATRIX.json",
+      "bytes": 56417,
+      "sha256": "9399d8c97b19e6e8280797f2bf36d781921161daea7112774337b9c28c884145",
+      "lines": 1245,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          1245
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/READING-RECEIPT.json",
+          "bytes": 12360,
+          "sha256": "45a5aec0d750dc2bcb0ae74cfbcb4d7f4260ae20fe4416828c31187d4db478c2"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/CONTINUOUS-CONDITIONS.json",
+      "bytes": 82503,
+      "sha256": "a4a3ed5cd917262cb209553252ed2f4d8fe0a80270494a3b03a7c5cd6158c7c6",
+      "lines": 2649,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          2649
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/READING-RECEIPT.json",
+          "bytes": 12360,
+          "sha256": "45a5aec0d750dc2bcb0ae74cfbcb4d7f4260ae20fe4416828c31187d4db478c2"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/SDK-REFACTOR-REGRESSION-SUPPLEMENT.md",
+      "bytes": 23495,
+      "sha256": "207c06ba8b5c4468b0520c31361273faa32c7ff1917cb67502d08213be0cfefc",
+      "lines": 198,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          198
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/SUPPLEMENTAL-FULL-READ-RECEIPT-original-reader-20261128.json",
+          "bytes": 9472,
+          "sha256": "41fe2fe19128b88c4d6c797380fd29930003e3387257263646c56b3e0d82cd4a"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FEEDBACK-ISSUES.md",
+      "bytes": 63640,
+      "sha256": "c2fd95238902d8bf75b71ce17f2aba7b45225cf638fc4dbdb2310b211487ee7a",
+      "lines": 552,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          220
+        ],
+        [
+          221,
+          330
+        ],
+        [
+          331,
+          440
+        ],
+        [
+          441,
+          552
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/SUPPLEMENTAL-FULL-READ-RECEIPT-original-reader-20261128.json",
+          "bytes": 9472,
+          "sha256": "41fe2fe19128b88c4d6c797380fd29930003e3387257263646c56b3e0d82cd4a"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FEEDBACK-ACTION.md",
+      "bytes": 18504,
+      "sha256": "8d1df8486253b168cc03f54328c2cbe8e75204c3a0144ba2befba04b80033397",
+      "lines": 234,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          180
+        ],
+        [
+          181,
+          234
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/SUPPLEMENTAL-FULL-READ-RECEIPT-original-reader-20261128.json",
+          "bytes": 9472,
+          "sha256": "41fe2fe19128b88c4d6c797380fd29930003e3387257263646c56b3e0d82cd4a"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FINAL-REQUIREMENTS-REVIEW.md",
+      "bytes": 7760,
+      "sha256": "3651cb95eeec9bef34c7337e66c65f651f52e0e6ccb525a2f9d997e61614efab",
+      "lines": 63,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          63
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/SUPPLEMENTAL-FULL-READ-RECEIPT-original-reader-20261128.json",
+          "bytes": 9472,
+          "sha256": "41fe2fe19128b88c4d6c797380fd29930003e3387257263646c56b3e0d82cd4a"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/parallel/2026-11-17/evidence/mainline-integration/requirement-source-audit/AUDIT.md",
+      "bytes": 778880,
+      "sha256": "035b4b6405c193dfd98f1920e842b8875fbcbe7711fe0eaeb1d4d0d30f84a5c3",
+      "lines": 8336,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          4000
+        ],
+        [
+          4001,
+          8336
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/AUDIT-RANGE-FULL-READ-RECEIPT-original-reader-20261128.json",
+          "bytes": 7103,
+          "sha256": "6868e0741713240f9b6b74c44093365f6d3837bdcc5fe407f55737f160cb339d"
+        },
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-progress/AUDIT-4001-8336-READING-RECEIPT.json",
+          "bytes": 55220,
+          "sha256": "b895a907cdb0471272051370d91da6bd1cfeff47cf8b3d2fc39fd012e7fff2a8"
+        }
+      ],
+      "productAcceptance": false,
+      "truncationRepairs": [
+        {
+          "start": 6391,
+          "end": 6408,
+          "toolChunk": "f94b3f",
+          "repairsOriginalOutputGap": "6393-6406",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/ACCEPTANCE.csv",
+      "bytes": 30780,
+      "sha256": "99cdab0d871bea92a5fd6541e9e7d28d0bba38964cee1b6b3d2499c26145635d",
+      "lines": 143,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          36
+        ],
+        [
+          37,
+          72
+        ],
+        [
+          73,
+          108
+        ],
+        [
+          109,
+          143
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [
+        {
+          "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/ACCEPTANCE-FULL-READ-RECEIPT-original-reader-20261128.json",
+          "bytes": 6547,
+          "sha256": "c93d98009bea41889ddbd718067a0a392e577e2c09c5ae27596d8adebfa5d4d4"
+        }
+      ],
+      "productAcceptance": false
+    },
+    {
+      "path": "docs/sdk-repair-20261128/README.md",
+      "bytes": 2130,
+      "sha256": "65a867802dd8352e6ecaa813e1826c7ac6d09101973e73f7f99202bac7e258b7",
+      "lines": 27,
+      "rawTextFullyRead": true,
+      "coveredLineRanges": [
+        [
+          1,
+          27
+        ]
+      ],
+      "missingRanges": [],
+      "receiptFiles": [],
+      "productAcceptance": false,
+      "directRawToolObservation": {
+        "toolChunk": "8c67e6",
+        "method": "Complete Get-Content -Raw output read in the requirements continuation; no omitted or truncated lines."
+      }
+    }
+  ],
+  "rawTextSourceCount": 14,
+  "portableInputsLoadedAndHashMatched": [
+    {
+      "path": "docs/sdk-repair-20261128/inputs/SDK-REFACTOR-REQUIREMENTS.md",
+      "bytes": 218872,
+      "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19",
+      "format": ".md",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/SDK-REFACTOR-PROGRESS.md",
+      "bytes": 263035,
+      "sha256": "bc9b643a60b6a37db02754534a2ca1b3317bcfbb85b3716363357a0b6cdfef46",
+      "format": ".md",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/DEVELOPMENT-MATRIX.json",
+      "bytes": 1114639,
+      "sha256": "5d15d3c940fae47aa6fb46cd09a315a4131604396edd441597b14c82a4414cb2",
+      "format": ".json",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": false,
+      "completeJsonParse": true,
+      "topLevelType": "dict"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/KEYLESS-DEVELOPMENT.md",
+      "bytes": 45862,
+      "sha256": "eabd44ebb0e4b86bd4113614c3f41195d4d23f93e1882e89048a2cd642e07771",
+      "format": ".md",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/ACCEPTANCE.csv",
+      "bytes": 30780,
+      "sha256": "99cdab0d871bea92a5fd6541e9e7d28d0bba38964cee1b6b3d2499c26145635d",
+      "format": ".csv",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": true,
+      "completeCsvParse": true,
+      "records": 142
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FEEDBACK-ISSUES.md",
+      "bytes": 63640,
+      "sha256": "c2fd95238902d8bf75b71ce17f2aba7b45225cf638fc4dbdb2310b211487ee7a",
+      "format": ".md",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FEEDBACK-ACTION.md",
+      "bytes": 18504,
+      "sha256": "8d1df8486253b168cc03f54328c2cbe8e75204c3a0144ba2befba04b80033397",
+      "format": ".md",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/REQUIREMENTS-LEDGER.jsonl",
+      "bytes": 1092758,
+      "sha256": "9cf968f8767c86ef9d32abab2de998a30c313f5d54cccfe1d4abce13e6468ef8",
+      "format": ".jsonl",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": false,
+      "completeJsonlParse": true,
+      "records": 465
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/ORIGINAL-ID-CHECKS.json",
+      "bytes": 18801,
+      "sha256": "3fd46e35ad179ea034f76b0c2ddb62bf831cc87caff2e71106b2f4a5b6a1fae2",
+      "format": ".json",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": false,
+      "completeJsonParse": true,
+      "topLevelType": "dict"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/ORIGINAL-HASH-COVERAGE.json",
+      "bytes": 24401,
+      "sha256": "c936642c7b25522ea2c39ec5bd3312f017830d9b96de3e9a2e52db10157bbd4e",
+      "format": ".json",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": false,
+      "completeJsonParse": true,
+      "topLevelType": "dict"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/ORIGINAL-ID-SCOPE-MAP.json",
+      "bytes": 9890,
+      "sha256": "1053f9e3798053ba7ba3d9e4b3328cf4a7c1408aa3a2c8e0af9dad9723eff189",
+      "format": ".json",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": false,
+      "completeJsonParse": true,
+      "topLevelType": "dict"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/CONTINUOUS-CONDITIONS.json",
+      "bytes": 82503,
+      "sha256": "a4a3ed5cd917262cb209553252ed2f4d8fe0a80270494a3b03a7c5cd6158c7c6",
+      "format": ".json",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": true,
+      "completeJsonParse": true,
+      "topLevelType": "dict"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FEEDBACK-ORIGINAL.json",
+      "bytes": 29436,
+      "sha256": "f2f60b80429660f72e9e3363d0dfbde168f445db86dce74d2c7f5994b517ba8c",
+      "format": ".json",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": false,
+      "completeJsonParse": true,
+      "topLevelType": "dict"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/KPATCH-NEXT-FUNCTION-MATRIX.json",
+      "bytes": 56417,
+      "sha256": "9399d8c97b19e6e8280797f2bf36d781921161daea7112774337b9c28c884145",
+      "format": ".json",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": true,
+      "completeJsonParse": true,
+      "topLevelType": "dict"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/REQUIREMENT-SOURCE-AUDIT.json",
+      "bytes": 1225480,
+      "sha256": "294d3067a712f0405bb1d8db0dbb3f0bbb7262a6e68e870dab8b731e0ad7f378",
+      "format": ".json",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": false,
+      "completeJsonParse": true,
+      "topLevelType": "dict"
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FINAL-REQUIREMENTS-REVIEW.md",
+      "bytes": 7760,
+      "sha256": "3651cb95eeec9bef34c7337e66c65f651f52e0e6ccb525a2f9d997e61614efab",
+      "format": ".md",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": true
+    },
+    {
+      "path": "docs/sdk-repair-20261128/inputs/FINAL-REQUIREMENTS-REVIEW.json",
+      "bytes": 129161,
+      "sha256": "3b248060de1918c049ac536a0c71c9ea1cc432db82e600644a4e988f10770662",
+      "format": ".json",
+      "wholeFileLoaded": true,
+      "humanFullRawTextRead": false,
+      "completeJsonParse": true,
+      "topLevelType": "dict"
+    }
+  ],
+  "matrixOriginalSources": [
+    {
+      "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+      "bytes": 218872,
+      "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19",
+      "fullTextCoverageBoundByEqualBytesSha256": [
+        "docs/sdk-repair-20261128/inputs/SDK-REFACTOR-REQUIREMENTS.md"
+      ]
+    },
+    {
+      "path": "docs/SDK-REFACTOR-REGRESSION-SUPPLEMENT.md",
+      "bytes": 23495,
+      "sha256": "207c06ba8b5c4468b0520c31361273faa32c7ff1917cb67502d08213be0cfefc",
+      "fullTextCoverageBoundByEqualBytesSha256": [
+        "docs/SDK-REFACTOR-REGRESSION-SUPPLEMENT.md"
+      ]
+    },
+    {
+      "path": "docs/parallel/2026-11-17/evidence/mainline-integration/requirement-source-audit/AUDIT.md",
+      "bytes": 778880,
+      "sha256": "035b4b6405c193dfd98f1920e842b8875fbcbe7711fe0eaeb1d4d0d30f84a5c3",
+      "fullTextCoverageBoundByEqualBytesSha256": [
+        "docs/parallel/2026-11-17/evidence/mainline-integration/requirement-source-audit/AUDIT.md"
+      ]
+    }
+  ],
+  "matrixSourceFullTextCoverageComplete": true,
+  "allRequestedOriginalTextRead": true,
+  "meaningOfRequestedOriginalText": "Fourteen enumerated text documents/CSV, including the full AUDIT, requirements/progress and all 142 procedures/expected. Structured matrix/ledger/JSON sources are separately recorded as complete parses, not independent human line-by-line reads.",
+  "additionalReadingReceiptFiles": [
+    {
+      "path": ".scratch/sdk-complete-repair-20261128/requirements/reader-requirements/FULL-READ-RECEIPT-original-reader-20261128.json",
+      "bytes": 14967,
+      "sha256": "b57e74af9f636b1ca34a5383d8ff94f1aba9461fd4c62ed8aca2bba6300acd54"
+    }
+  ],
+  "sourceAliasResolution": {
+    "requestedPath": "docs/development/SDK-COMPLETE-REPAIR-DEVELOPMENT-20261128.md",
+    "requestedPathExists": false,
+    "actualExistingSource": "docs/sdk-repair-20261128/SDK-COMPLETE-REPAIR-DEVELOPMENT-20261128.md",
+    "fullReadAndHashBound": true
+  },
+  "historicalDigestGapCount": 32,
+  "historicalDigestRederivedFromReading": false,
+  "fullOriginalItemsAcceptedThisRun": 0,
+  "platformStopPreserved": "2026-11-27T18:15:46Z"
+}

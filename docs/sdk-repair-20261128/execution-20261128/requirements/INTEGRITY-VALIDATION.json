@@ -1,0 +1,9 @@
+{
+  "path": ".scratch/sdk-complete-repair-20261128/requirements/integrity-validation-20261128T083031771251Z/RESULT.json",
+  "sha256": "addba1af33c9eeb6d762af5921358a97a17d6b5c60be78e317ea290cd5199692",
+  "allGuardsVerified": true,
+  "controlCases": 1,
+  "negativeCases": 3,
+  "liveInputsUnchanged": true,
+  "qualifiesFullOriginalItem": false
+}

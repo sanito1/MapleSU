@@ -1,0 +1,251 @@
+{
+  "schema": "maplesu-continuation-draft-validation/1",
+  "validatedUtc": "2026-11-28T11:35:48.857493+00:00",
+  "passed": true,
+  "status": "DRAFT_RELEASE_NOT_COMPLETED",
+  "referencesVerified": 119,
+  "liveReferenceDrift": [],
+  "capturedCopiesValid": true,
+  "originalCurrentStatusAndR3ManifestUnchanged": true,
+  "scopedLedgerEvidenceRecords": 21,
+  "fullOriginalStatusCounts": {
+    "NOT_RUN": 465
+  },
+  "fullOriginalItemsAccepted": 0,
+  "deviceSerialAbsentFromPublicOutputs": true,
+  "productActionsStartedByThisBranch": 0,
+  "draftScopedRecords": 33,
+  "draftSourceBindingChecks": [
+    {
+      "evidenceId": "INSTALL-SINGLE-CURRENT-READBACK-HOST-20261128",
+      "sourceBindingsChecked": 4,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "SU-JAVA-SHARED-DEADLINE-HOST-20261128",
+      "sourceBindingsChecked": 3,
+      "changedOrMissingSinceFrozen": [
+        "manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraReceipt.kt"
+      ],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "SDK-REGISTRY-FD-JNI-FINALIZATION-HOST-20261128",
+      "sourceBindingsChecked": 3,
+      "changedOrMissingSinceFrozen": [
+        "runtime/ultra/bridge/native_lib_ultra.cpp"
+      ],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "SDK-LEGACY35-PRODUCTION-ABI-HOST-20261128",
+      "sourceBindingsChecked": 200,
+      "changedOrMissingSinceFrozen": [
+        "runtime/maplesu-sdk/sdk/manifest.jsonl",
+        "runtime/maplesu-sdk/sdk/include/maplesu_request_private.h",
+        "runtime/maplesu-sdk/sdk/src/maplesu/../../../../ultra/parasite/../../maplesu-sdk/sdk/src/module/su_redirect_tu/su_uid_profile_private.h",
+        "runtime/maplesu-sdk/sdk/src/kernel_request/module_base_kernel_request.cpp"
+      ],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "NORMAL-FORMAL-SOURCE-PROVENANCE-REPAIR-20261128",
+      "sourceBindingsChecked": 3,
+      "changedOrMissingSinceFrozen": [
+        "scripts/verify-release-apk.py"
+      ],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "TRUE-BOOT-SOURCE-SUPPORT-EXPORT-HOST-20261128",
+      "sourceBindingsChecked": 1,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "TRUE-BOOT-PROTECTED-SOURCE-STORAGE-GAP-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "UID-READ-WORKER-TYPED-RESULT-HOST-20261128",
+      "sourceBindingsChecked": 19,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "DEVICE-USER-GRANT-PERSISTENCE-DELIVERY-RED-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "DEVICE-SETTINGS-UNKNOWN-REPAIR-RED-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "UI-R5-SCOPED-DIAGNOSTIC-FACTS-SOURCE-20261128",
+      "sourceBindingsChecked": 14,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "MODE-STATUS-READ-EXECUTOR-SOURCE-AUDIT-20261128",
+      "sourceBindingsChecked": 3,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "AUTHORIZATION-DETAIL-FIVE-STAGE-SOURCE-AUDIT-20261128",
+      "sourceBindingsChecked": 3,
+      "changedOrMissingSinceFrozen": [
+        "manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraSelfWhitelist.kt",
+        "manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraAuthorization.kt"
+      ],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "MANAGER-SELECTED117-PRODUCTION-COMPILE-RED-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "HOME-PRIMARY-DETAIL-PUBLICATION-HOST-20261128",
+      "sourceBindingsChecked": 3,
+      "changedOrMissingSinceFrozen": [
+        "manager/src/main/java/dev/maplesu/manager/runtime/ultra/UltraEnvironmentProbe.kt"
+      ],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "AUTHORIZATION-CURRENT-READ-VISIBLE-PROJECTION-RED-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "R2-FULL-SOURCE-PRESERVATION-ARTIFACT-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "MANAGER-MAIN-R2-COMPILATION-PENDING-20261128",
+      "sourceBindingsChecked": 3,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "UID-READ-JNI-SERIALIZATION-HOST-20261128",
+      "sourceBindingsChecked": 15,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "UID-PRODUCER-CLAIM-PAIRING-STATIC-AUDIT-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "SDK-LEGACY35-CURRENT-UID-M023-HOST-20261128",
+      "sourceBindingsChecked": 17,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "MODE-STATUS-OBSERVATION-REAL-BEHAVIOR-RED-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "MODE-STATUS-GREEN-PREPARATION-ERROR-20261128",
+      "sourceBindingsChecked": 3,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "UID-READ-MANAGER-CONSUMER-REAL-RED-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "UID-READ-MANAGER-CONSUMER-FINAL-SOURCE-20261128",
+      "sourceBindingsChecked": 5,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "NORMAL-CURRENT-DELIVERY-HISTORICAL-HOST-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "NORMAL-PROFILE-FRESH-NATIVE-GETTER-HOST-20261128",
+      "sourceBindingsChecked": 5,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "NORMAL-CURRENT-DELIVERY-FINAL25-SOURCE-20261128",
+      "sourceBindingsChecked": 9,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "AUTHORIZATION-TEN-CONSUMERS-FINAL43-SOURCE-20261128",
+      "sourceBindingsChecked": 10,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "AUTHORIZATION-LIST-SHARED-DEADLINE-REMAINING-20261128",
+      "sourceBindingsChecked": 10,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "MANAGER-UNIFIED192-INPUTS-PREPARED-20261128",
+      "sourceBindingsChecked": 48,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "SDK-R3-FULL-DELIVERY-GATE-REAL-RED-20261128",
+      "sourceBindingsChecked": 0,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "evidenceId": "TRUE-BOOT-METADATA-CONSUMER-PENDING-20261128",
+      "sourceBindingsChecked": 2,
+      "changedOrMissingSinceFrozen": [],
+      "qualifiesFullOriginalItem": false
+    }
+  ],
+  "fullOriginalRowsCopiedWithoutChanges": 465,
+  "originalRowsWithScopedReferences": 47,
+  "draft": {
+    "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/FRONTEND-DETECTION-CONTINUATION-20261128.md",
+    "bytes": 35229,
+    "sha256": "6bff563f9857740c9c27a818ebada511ba474312526ce84c6d6a1b30b2cfc5f7"
+  },
+  "candidateAppend": {
+    "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/CURRENT-STATUS-r4-DRAFT.md",
+    "bytes": 11166,
+    "sha256": "dbfaf28cbab79cf214744b2e5b4b56b13454a5d2276189a156ab266d6a580529"
+  },
+  "referenceIndex": {
+    "path": "D:/Maple_Workflow/MapleSU/docs/sdk-repair-20261128/execution-20261128/requirements/CONTINUATION-DRAFT-REFERENCES-r4.json",
+    "bytes": 151583,
+    "sha256": "5d20e74dd606cd6cc77ccd47e1371845a3763fe92e4c8855a41aa47b0d8434e8"
+  }
+}

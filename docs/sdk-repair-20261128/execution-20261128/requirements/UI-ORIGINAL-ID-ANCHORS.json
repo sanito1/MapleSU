@@ -1,0 +1,323 @@
+{
+  "schema": "maplesu-ui-original-id-navigation/1",
+  "scope": "Original anchors and current explicit UI instruction only; complete original procedures remain in the ledger",
+  "records": [
+    {
+      "id": "OWN-02",
+      "originalTitle": "错误码参考 KSU 的可解释处理语义，保留原始原因、阶段和真实返回值，统一 SDK→bridge→Manager 映射。",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 415,
+        "originalRow": "| [ ] | OWN-02 | 错误码参考 KSU 的可解释处理语义，保留原始原因、阶段和真实返回值，统一 SDK→bridge→Manager 映射。 | P3/P6/P7 | 已实现待设备验证：错误分类、typed授权/设置链已主线；新日志query补失败与disabled分离。 验收缺口：新m059归档与JNI同代配对，旧r9不可承载新hidden符号；完整SDK→bridge→Manager错误/阶段执行；同次升级/忙/取消/身份变化设备证据。 |",
+        "originalRowSha256": "14c921a3cae2c5172748dc936ec739635463c0457caca116c2b8ba6b3f548b10",
+        "recordedSha256": "14c921a3cae2c5172748dc936ec739635463c0457caca116c2b8ba6b3f548b10",
+        "recordedHashBasis": [
+          "rawLine",
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": true,
+        "numberedBodySha256": "14c921a3cae2c5172748dc936ec739635463c0457caca116c2b8ba6b3f548b10",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 51
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "API-02",
+      "originalTitle": "环境安装/卸载/升级、状态/版本、恢复和模式切换保留实际语义。覆盖同版本不同构建升级；区分真实授权失败、SDK忙、取消与身份变化，不把准备阶段合成AUTH错误阻断合法升级。",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 444,
+        "originalRow": "| [ ] | API-02 | 环境安装/卸载/升级、状态/版本、恢复和模式切换保留实际语义。覆盖同版本不同构建升级；区分真实授权失败、SDK忙、取消与身份变化，不把准备阶段合成AUTH错误阻断合法升级。 | P1/P6/P8 | 存在阻塞：升级/设置/切换载体恢复源已主线；完整无Manager启动/身份和独立Ultra桥仍缺源。 验收缺口：完整身份/启动/独立桥接线；同版本异构建、重装/忙/取消/身份设备；安装卸载升级恢复/切换实际分区与同代包。 |",
+        "originalRowSha256": "276be88883ae33fafeb88d4720317833f92a8863d741a168cbe05e94b3e8e1e4",
+        "recordedSha256": "276be88883ae33fafeb88d4720317833f92a8863d741a168cbe05e94b3e8e1e4",
+        "recordedHashBasis": [
+          "rawLine",
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": true,
+        "numberedBodySha256": "276be88883ae33fafeb88d4720317833f92a8863d741a168cbe05e94b3e8e1e4",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 68
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "API-05",
+      "originalTitle": "Lite 兜底、寄生/迁移、隐藏模式和其他既有产品能力按当前调用路径盘点，防止清理或改名误删。",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 447,
+        "originalRow": "| [ ] | API-05 | Lite 兜底、寄生/迁移、隐藏模式和其他既有产品能力按当前调用路径盘点，防止清理或改名误删。 | P1/P6/P8 | 已实现待设备验证：Lite兜底、隐藏/寄生/迁移/恢复的现行生产路径已盘点保全。 验收缺口：逐能力backend/选源/产物和实际效果；隐藏寄生迁移自救/恢复生命周期；清理改名后功能保全。 |",
+        "originalRowSha256": "c66bcbb85e72490ab43701e00df2d87d6e8e7aa68c9c6569a1e63883fc4b3e2d",
+        "recordedSha256": "c66bcbb85e72490ab43701e00df2d87d6e8e7aa68c9c6569a1e63883fc4b3e2d",
+        "recordedHashBasis": [
+          "rawLine",
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": true,
+        "numberedBodySha256": "c66bcbb85e72490ab43701e00df2d87d6e8e7aa68c9c6569a1e63883fc4b3e2d",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 71
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CASE-10a",
+      "originalTitle": "SDK与MapleSU身份/安装状态脱节",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 477,
+        "originalRow": "| [ ] | CASE-10a | SDK与MapleSU身份/安装状态脱节 | 权威状态以实际内核/运行时/持久授权为准，处理管理器包身份、SDK/Helper代际、重装和恢复；稳定后实施独立签名绑定。关联TRUST/SU/IPC。 | 存在阻塞：内核/环境/本地身份分账、recovery/签名轮换和owner身份消费者已实施；旧账整项“尚未实施”失真；历史96项trust/recovery控制流有窄证据，原Root/PM为fixture；正式r9与当前owner源码分账；未完成：实际helper/kernel身份与持久授权同代恢复；卸载重装/升级/签名轮换真实运行；resident host/owner producer与旧Key迁移/撤销；无Manager早期初始化与Root |",
+        "originalRowSha256": "8d431b4db7a2149058ffa4ad84c64dff4b2d2d1e9da33995f92777b617dcadf5",
+        "recordedSha256": "8d431b4db7a2149058ffa4ad84c64dff4b2d2d1e9da33995f92777b617dcadf5",
+        "recordedHashBasis": [
+          "rawLine",
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": true,
+        "numberedBodySha256": "8d431b4db7a2149058ffa4ad84c64dff4b2d2d1e9da33995f92777b617dcadf5",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 94
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CASE-10e",
+      "originalTitle": "主页SELinux状态经常缺失或确认缓慢",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 481,
+        "originalRow": "| [ ] | CASE-10e | 主页SELinux状态经常缺失或确认缓慢 | 修复后端状态来源、超时/缓存与并发依赖，测冷/暖启动时延和状态一致性；前端只保留现有布局内必要状态。关联API-04/OWN-02/03。 | 已实现待设备验证：状态producer/checker/scope/cache已主线，隔离描述失效。 验收缺口：首页冷暖状态/延迟分布；多设备并发页面/重建/boot首读；同代APK后端状态。 |",
+        "originalRowSha256": "ab122f7fd247aaccb9c8a6dada3f292b75ac65538228425da15ee4185a2da098",
+        "recordedSha256": "ab122f7fd247aaccb9c8a6dada3f292b75ac65538228425da15ee4185a2da098",
+        "recordedHashBasis": [
+          "rawLine",
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": true,
+        "numberedBodySha256": "ab122f7fd247aaccb9c8a6dada3f292b75ac65538228425da15ee4185a2da098",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 98
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CASE-15",
+      "originalTitle": "Ultra模块列表偶发加载失败、策略设置读取不可靠、SDK频繁Busy",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 488,
+        "originalRow": "| [ ] | CASE-15 | Ultra模块列表偶发加载失败、策略设置读取不可靠、SDK频繁Busy | 从页面操作、应用入场锁/读槽位、JNI入场、子进程/IPC、SDK执行到回执、缓存与状态刷新逐段定位，区分未提交、真实执行错误及超时后仍在运行。取得同一次故障的请求关联证据，修复锁/生命周期/串并行契约根因，不以延长等待、盲重试、空列表或旧缓存冒充成功。覆盖冷/暖启动、模块/策略并发读取、授权与安装/卸载交叉、Manager重建及开机后首次读取；保留真实失败结果与现有UI。关联INIT-01、OWN-02/03、API-03/04、CASE-10d/e、FINAL-09。 | 已实现待设备验证：列表/状态repository/checker、typed回执和双层锁生命周期修复已主线。 验收缺口：同次请求关联/最早阻塞/未提交/超时后仍跑；冷暖读取及授权安装卸载交叉/重建首读；同代产物设备与时延分布。 |",
+        "originalRowSha256": "d5d5a380343f065f7e692bf0dea962f1b5fc9bb2a43eabab3355707f46256e82",
+        "recordedSha256": "d5d5a380343f065f7e692bf0dea962f1b5fc9bb2a43eabab3355707f46256e82",
+        "recordedHashBasis": [
+          "rawLine",
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": true,
+        "numberedBodySha256": "d5d5a380343f065f7e692bf0dea962f1b5fc9bb2a43eabab3355707f46256e82",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 105
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "FINAL-04",
+      "originalTitle": "每个既有SDK功能都有MapleSU实际调用入口、打包产物身份和验收用例；验证真实发布产物，重点闭合Ultra重修补、授权、隐藏模式、SELinux状态、越狱入口、模块安装及Manager未打开时的开机运行。功能不通过回退到另一旧通道冒充保全。",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 535,
+        "originalRow": "| [ ] | FINAL-04 | 每个既有SDK功能都有MapleSU实际调用入口、打包产物身份和验收用例；验证真实发布产物，重点闭合Ultra重修补、授权、隐藏模式、SELinux状态、越狱入口、模块安装及Manager未打开时的开机运行。功能不通过回退到另一旧通道冒充保全。 | P1–P8 | 存在阻塞：r9基础功能与当前镜像/签名等实际入口有分层证据；完整API/caller/pack/case映射工作已保存，映射本身不是功能通过。 已验证范围：历史r9五读/single与18boot/14签名限定范围；原48项cred/task/dentry/inode来源映射不等于48功能实测。 实际签名14份中12份直供输入精确恢复，2份历史仅生成baseline；28次文件安装/恢复读回，不证明OEM信任或启动。 待闭合：全部既有API实际当前调用/最终打包/真实用例；P3/P4/P7及Hook/初始化等核心源缺口；Ultra重修补、授权、隐藏/SELinux、越狱/模块及Manager未打开冷启动逐功能验收。 |",
+        "originalRowSha256": "6ab20029bb5b33dcce2a4a7d7554592d39bbddf9e113228f52bcb751c2f367da",
+        "recordedSha256": "6ab20029bb5b33dcce2a4a7d7554592d39bbddf9e113228f52bcb751c2f367da",
+        "recordedHashBasis": [
+          "rawLine",
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": true,
+        "numberedBodySha256": "6ab20029bb5b33dcce2a4a7d7554592d39bbddf9e113228f52bcb751c2f367da",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 114
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CONSTRAINT-02",
+      "originalTitle": "先评估、明确调用链与验收，再改代码。修改以 SDK、后端、构建、修补、模块和授权为主；UI 布局固定，局部逻辑调整限本需求所必需。",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 306,
+        "originalRow": "2. 先评估、明确调用链与验收，再改代码。修改以 SDK、后端、构建、修补、模块和授权为主；UI 布局固定，局部逻辑调整限本需求所必需。",
+        "originalRowSha256": "548b0e35a3319065594cd9cd545b2645122e66246040460f2c2e8b2e8839cc1d",
+        "recordedSha256": "7751048393d1e3bcd8a09a959ed5dd1c34bc9ecc4473119b59f5b61537bba89c",
+        "recordedHashBasis": [
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": false,
+        "numberedBodySha256": "7751048393d1e3bcd8a09a959ed5dd1c34bc9ecc4473119b59f5b61537bba89c",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 403
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CONSTRAINT-03",
+      "originalTitle": "前端只显示必要状态、可执行操作和结果；调用链、SDK 诊断、兼容明细、开发证据进入开发日志。日志清晰，以 KSU 的使用流程为参考。",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 307,
+        "originalRow": "3. 前端只显示必要状态、可执行操作和结果；调用链、SDK 诊断、兼容明细、开发证据进入开发日志。日志清晰，以 KSU 的使用流程为参考。",
+        "originalRowSha256": "d207c5dc3352dbd6ef69422af58a2602a9ac9b64c1ddc8cb0a926f031220c428",
+        "recordedSha256": "fb371379086beef2dee16c0b34a948252907a45ff67132e9988e70aeb7364e8a",
+        "recordedHashBasis": [
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": false,
+        "numberedBodySha256": "fb371379086beef2dee16c0b34a948252907a45ff67132e9988e70aeb7364e8a",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 404
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CONSTRAINT-05",
+      "originalTitle": "移除镜像修补、安装事务的独立前置检查和阻断，对齐KSU实际执行流程，不新增“安装检查尚未完成”式门槛；目标解析和执行错误由执行链当场返回，保留回读与失败恢复。文件修补不依赖Root服务、已安装环境或安装事务就绪。",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 309,
+        "originalRow": "5. 移除镜像修补、安装事务的独立前置检查和阻断，对齐KSU实际执行流程，不新增“安装检查尚未完成”式门槛；目标解析和执行错误由执行链当场返回，保留回读与失败恢复。文件修补不依赖Root服务、已安装环境或安装事务就绪。",
+        "originalRowSha256": "0eeb0170bf99ef3e43e5aa425f201e84ab402775ef45971548e7ed4866017442",
+        "recordedSha256": "2d0426fd76c358a8cf45a7af58655f66cf0a9f9b65e8f0ea65d29b1f5a1f5cca",
+        "recordedHashBasis": [
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": false,
+        "numberedBodySha256": "2d0426fd76c358a8cf45a7af58655f66cf0a9f9b65e8f0ea65d29b1f5a1f5cca",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 406
+      },
+      "qualifiesFullOriginalItem": false
+    },
+    {
+      "id": "CONSTRAINT-17",
+      "originalTitle": "模式切换入口点击后立即进入切换页；页面导航不等待安装事务连接、Root/Manager就绪、原件或完整备份。切换执行按实际载体选择最少恢复步骤，不把完整boot/init_boot baseline作为所有切换的统一前提：Ultra载体在init_boot且格式已识别时复用KSU式ramdisk精确恢复/再修补；Ultra载体在boot时先用适用原备份，再尝试源码支持的精确还原。缺少整图备份本身不阻断可证明的原地恢复；真实目标格式/执行错误由操作链返回，写后回读和失败补偿保留。覆盖备份存在/缺失、两种载体、已修补图与第三方SU，分别验收实际分区和启动结果；独立Ultra init_boot内核桥尚未闭合的事实继续记账，不据此虚报支持。关联IMG-03/04/07/08/09、API-02、CASE-06a。",
+      "authority": {
+        "source": {
+          "path": "docs/SDK-REFACTOR-REQUIREMENTS.md",
+          "exists": true,
+          "bytes": 218872,
+          "sha256": "adc0f7e551b6c7d6b3f707a99370b366518528767aa38bd836bd4a05282b3d19"
+        },
+        "sourceLine": 322,
+        "originalRow": "17. 模式切换入口点击后立即进入切换页；页面导航不等待安装事务连接、Root/Manager就绪、原件或完整备份。切换执行按实际载体选择最少恢复步骤，不把完整boot/init_boot baseline作为所有切换的统一前提：Ultra载体在init_boot且格式已识别时复用KSU式ramdisk精确恢复/再修补；Ultra载体在boot时先用适用原备份，再尝试源码支持的精确还原。缺少整图备份本身不阻断可证明的原地恢复；真实目标格式/执行错误由操作链返回，写后回读和失败补偿保留。覆盖备份存在/缺失、两种载体、已修补图与第三方SU，分别验收实际分区和启动结果；独立Ultra init_boot内核桥尚未闭合的事实继续记账，不据此虚报支持。关联IMG-03/04/07/08/09、API-02、CASE-06a。",
+        "originalRowSha256": "7bca3bd3457e6bf82ad8e089fa8f464c71d47e7988bcf25a015d42d7ee507942",
+        "recordedSha256": "6d245202121d09f0924c6c07d97e40c33ef33a1c9253b57160c72718c954097d",
+        "recordedHashBasis": [
+          "numberedBody"
+        ],
+        "rawLineMatchesRecorded": false,
+        "numberedBodySha256": "6d245202121d09f0924c6c07d97e40c33ef33a1c9253b57160c72718c954097d",
+        "matchesRecorded": true
+      },
+      "currentUiSteering": "USER-UI-OPTIMIZATION-20261128-03",
+      "fullOriginalRecordReference": {
+        "path": "docs/sdk-repair-20261128/execution-20261128/requirements/REQUIREMENTS-EXECUTION.jsonl",
+        "line": 418
+      },
+      "qualifiesFullOriginalItem": false
+    }
+  ],
+  "originalIdCountUnchanged": 465,
+  "deviceVisualAcceptance": false
+}

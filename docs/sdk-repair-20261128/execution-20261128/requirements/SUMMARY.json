@@ -1,0 +1,25 @@
+{
+  "schema": "maplesu-repair-execution-overlay/1",
+  "date": "2026-11-28",
+  "rows": 465,
+  "axisCounts": {
+    "requirements": 119,
+    "feedback": 90,
+    "acceptance": 142,
+    "kpatchNextFunctions": 50,
+    "constraints": 20,
+    "conditionGroups": 20,
+    "additionalConditions": 12,
+    "currentWork": 12
+  },
+  "original80": 80,
+  "continuousIncludedIn465": 64,
+  "fullOriginalItemsAcceptedThisRun": 0,
+  "fullOriginalStatusCounts": {
+    "NOT_RUN": 465
+  },
+  "scopedEvidenceRecords": 21,
+  "inputIntegrity": "17 portable input hashes and all ordered IDs verified; seven direct-comparison source variants explicitly retained and independently explained",
+  "productOrDevicePassInferred": false,
+  "platformStop": "2026-11-27T18:15:46Z; blocked authorization/SELinux action is not re-submitted."
+}
